@@ -1,19 +1,19 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 111876
+   "last_id": 111880
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 136739
+   "last_id": 136740
   },
   "TelNews_Magazine": {
-   "last_id": 104781
+   "last_id": 104782
   },
   "NE_WG": {
-   "last_id": 120020
+   "last_id": 120021
   }
  },
  "fails": {},
@@ -1332,7 +1332,7 @@
  ],
  "usage": {
   "date": "2026-11-29",
-  "requests": 155
+  "requests": 156
  },
  "flip": 5812,
  "quote_n": 2949,
