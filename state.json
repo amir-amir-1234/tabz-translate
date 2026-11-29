@@ -10,7 +10,7 @@
    "last_id": 136703
   },
   "TelNews_Magazine": {
-   "last_id": 104762
+   "last_id": 104763
   },
   "NE_WG": {
    "last_id": 119987
@@ -298,7 +298,8 @@
     "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot",
     "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
     "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
-    "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue"
+    "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue",
+    "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel"
    ]
   },
   "WSJ": {
@@ -1331,7 +1332,7 @@
  ],
  "usage": {
   "date": "2026-11-29",
-  "requests": 109
+  "requests": 110
  },
  "flip": 5784,
  "quote_n": 2940,
@@ -1738,11 +1739,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1795887367.4425173,
-   "s": 3,
-   "p": 20
-  },
   {
    "t": 1795887677.837148,
    "s": 4,
