@@ -1,13 +1,13 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 111853
+   "last_id": 111855
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 136693
+   "last_id": 136694
   },
   "TelNews_Magazine": {
    "last_id": 104756
@@ -297,7 +297,8 @@
     "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution",
     "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot",
     "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
-    "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him"
+    "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
+    "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue"
    ]
   },
   "WSJ": {
@@ -1329,7 +1330,7 @@
  ],
  "usage": {
   "date": "2026-11-29",
-  "requests": 99
+  "requests": 100
  },
  "flip": 5778,
  "quote_n": 2936,
@@ -1736,11 +1737,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1795883168.4693418,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1795883486.442727,
    "s": 3,
