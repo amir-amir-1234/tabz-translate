@@ -299,7 +299,8 @@
     "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
     "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
     "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue",
-    "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel"
+    "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+    "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election"
    ]
   },
   "WSJ": {
@@ -1739,11 +1740,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1795906280.6808598,
-   "s": 4,
-   "p": 35
-  },
   {
    "t": 1795906892.307408,
    "s": 3,
