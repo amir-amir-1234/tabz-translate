@@ -293,12 +293,12 @@
     "https://www.foxnews.com/world/taliban-strips-women-names-afghan-province-called-goat-grandmother",
     "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
     "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
-    "https://www.foxnews.com/world/us-forces-repel-suspected-iranian-drone-incursion-british-air-base"
+    "https://www.foxnews.com/world/us-forces-repel-suspected-iranian-drone-incursion-british-air-base",
+    "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution"
    ]
   },
   "WSJ": {
    "seen": [
-    "WP-WSJ-0004029524",
     "WP-WSJ-0004029681",
     "WP-WSJ-0004026334",
     "WP-WSJ-0003423576",
@@ -697,7 +697,8 @@
     "WP-WSJ-0004098274",
     "WP-WSJ-0004091940",
     "WP-WSJ-0004099291",
-    "WP-WSJ-0004097421"
+    "WP-WSJ-0004097421",
+    "WP-WSJ-0004099592"
    ]
   },
   "NYT": {
@@ -1319,7 +1320,7 @@
  ],
  "usage": {
   "date": "2026-11-29",
-  "requests": 5
+  "requests": 6
  },
  "flip": 5722,
  "quote_n": 2916,
