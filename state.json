@@ -13,7 +13,7 @@
    "last_id": 104720
   },
   "NE_WG": {
-   "last_id": 119920
+   "last_id": 119921
   }
  },
  "fails": {},
@@ -1024,11 +1024,6 @@
  },
  "recent": [
   {
-   "t": 1795895615.0,
-   "n": "هواپیمای سوخت رسان آمریکایی kc 46a که در قطر مستقر شده است پس از پرواز در ارتفاع پایین کد اضطراری 7700 را ارسال کرد",
-   "fa": "🇺🇸🇶🇦🚨هواپیمای سوخت‌رسان آمریکایی KC-46A که در قطر مستقر شده است، پس از پرواز در ارتفاع پایین، کد اضطراری 7700 را ارسال کرد."
-  },
-  {
    "t": 1795895732.0,
    "n": "ansarallah announces conducting 5 military operations against ksa over the past 48 hours in response to saudi strikes against energy and civilian infrastructure in sana a and several other governorates of ansarallah controlled yemen king khalid int l airport riyadh central ksa claiming a direct hit two radars in the abha and khamis mushait governorates southwestern ksa claiming to disable both jaz",
    "fa": "🇾🇪❌🇸🇦 — انصارالله از انجام ۵ عملیات نظامی علیه عربستان سعودی طی ۴۸ ساعت گذشته در پاسخ به حملات سعودی به زیرساخت‌های انرژی و غیرنظامی در صنعا و چندین استان دیگر تحت کنترل انصارالله خبر داد: - فرودگاه بین‌المللی ملک خالد، ریاض، مرکز عربستان سعودی، با ادعای اصابت مستقیم - دو رادار در استان‌های أبها و خمیس مشیط، جنوب غربی عربستان سعودی، با ادعای از کار انداختن هر دو - پالایشگاه نفت جازان، با ادعای آتش"
@@ -1211,7 +1206,7 @@
  ],
  "usage": {
   "date": "2026-11-29",
-  "requests": 26
+  "requests": 27
  },
  "flip": 5732,
  "quote_n": 2921,
