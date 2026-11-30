@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 136763
+   "last_id": 136764
   },
   "TelNews_Magazine": {
    "last_id": 104795
@@ -1038,16 +1038,6 @@
  },
  "recent": [
   {
-   "t": 1795988614.0,
-   "n": "president trump on the spanish election pedro sánchez lost oh that s a good thing he did a terrible job he deserves to lose sánchez lost eh that s great news",
-   "fa": "🇺🇸🇪🇸⚡️ — رئیس‌جمهور ترامپ درباره انتخابات اسپانیا: پدرو سانچز باخت؟ اوه، این چیز خوبی است. او کار افتضاحی انجام داد. او سزاوار باخت است. سانچز باخت؟ هان؟ این خبر عالی است."
-  },
-  {
-   "t": 1795988692.0,
-   "n": "reporter do you have any comment on the reports that iran may have accessed starlink at the beginning of the war to conduct attacks trump it s possible that they would yeah and we have access to everything that everybody has",
-   "fa": "🇺🇸🇮🇷⚡️ — خبرنگار: آیا نظری درباره گزارش‌های مربوط به احتمال دسترسی ایران به استارلینک در آغاز جنگ برای انجام حملات دارید؟ ترامپ: بله، ممکن است این کار را کرده باشند. و ما به هر چیزی که همه دارند دسترسی داریم."
-  },
-  {
    "t": 1795989457.0,
    "n": "spanish pm pedro sánchez has phoned popular party pp leader alberto núñez feijóo to congratulate him on his victory in the election",
    "fa": "🇪🇸⚡️ — پدرو سانچز، نخست‌وزیر اسپانیا، طی تماسی تلفنی با آلبرتو نونیز فئیخو، رهبر حزب مردمی (PP)، پیروزی او در انتخابات را تبریک گفت."
@@ -1210,7 +1200,7 @@
  ],
  "usage": {
   "date": "2026-11-30",
-  "requests": 43
+  "requests": 44
  },
  "flip": 5836,
  "quote_n": 2956,
