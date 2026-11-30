@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 136765
+   "last_id": 136766
   },
   "TelNews_Magazine": {
    "last_id": 104800
@@ -1040,11 +1040,6 @@
  },
  "recent": [
   {
-   "t": 1795990930.0,
-   "n": "israel s foreign minister gideon sa ar congratulated spain s right wing parties on their victory in the election",
-   "fa": "🇮🇱🇪🇸⚡️ — گیدعون صاعر، وزیر امور خارجه اسرائیل, پیروزی احزاب راست‌گرا در انتخابات اسپانیا را تبریک گفت."
-  },
-  {
    "t": 1795991628.0,
    "n": "گزارش پرتاب موشک کروز از قشم",
    "fa": "🚨گزارش پرتاب موشک کروز از قشم"
@@ -1217,7 +1212,7 @@
  ],
  "usage": {
   "date": "2026-11-30",
-  "requests": 50
+  "requests": 51
  },
  "flip": 5842,
  "quote_n": 2958,
