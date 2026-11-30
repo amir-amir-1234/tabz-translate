@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 111902
+   "last_id": 111905
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,7 +10,7 @@
    "last_id": 136773
   },
   "TelNews_Magazine": {
-   "last_id": 104810
+   "last_id": 104811
   },
   "NE_WG": {
    "last_id": 120057
@@ -307,7 +307,8 @@
     "https://www.foxnews.com/world/iran-confirms-troops-positioned-strategic-islands-coast-awaiting-order",
     "https://www.foxnews.com/world/toronto-police-make-arrests-shut-down-conference-allegedly-organized-designated-terrorist-group",
     "https://www.foxnews.com/world/medvedev-suggests-boris-johnson-should-hanged-warns-nato-war-over-ukraine-troop-proposal",
-    "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says"
+    "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
+    "https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election"
    ]
   },
   "WSJ": {
@@ -1298,23 +1299,25 @@
    "t": 1796044568.0,
    "n": "تست موشکی در اصفهان",
    "fa": "⭕️ 〰️💢تست موشکی در اصفهان"
+  },
+  {
+   "t": 1796044803.0,
+   "n": "israeli prime minister benjamin netanyahu has renewed efforts to resume strikes against iran partly targeting its alleged chemical weapons capabilities axios reports netanyahu told gadi eisenkot he was prepared to hand him the premiership under a power sharing agreement but only after he finishes the job with iran and the situation calms down eisenkot said he would oppose any military action again",
+   "fa": "🇮🇱🇺🇸🇮🇷⚡️ — به گزارش آکسیوس، بنیامین نتانیاهو، نخست‌وزیر اسرائیل، تلاش‌ها برای از سرگیری حملات علیه ایران، از جمله با ادعای هدف قرار دادن توانمندی‌های تسلیحات شیمیایی آن را از سر گرفته است. نتانیاهو به گادی آیزنکوت گفت که آماده است پس از «پایان دادن به کار» با ایران و «آرام شدن اوضاع»، پست نخست‌وزیری را طی توافقی بر اساس تقسیم قدرت به او واگذار کند. آیزنکوت گفت که با هرگونه اقدام نظامی علیه ایران ت"
+  },
+  {
+   "t": 1796044990.0,
+   "n": "iraq is considering suspending its opec membership or withdrawing entirely after saudi arabia rejected its request to increase its oil production quota to 5 9 million barrels per day reuters reports baghdad favors suspension over a permanent withdrawal",
+   "fa": "🇮🇶🇸🇦⚡️ — به گزارش رویترز، عراق پس از رد درخواست این کشور توسط عربستان سعودی برای افزایش سهمیه تولید نفت به ۵.۹ میلیون بشکه در روز، در حال بررسی تعلیق عضویت خود در اوپک یا خروج کامل از آن است. بغداد تعلیق را به خروج دائم ترجیح می‌دهد."
   }
  ],
  "usage": {
   "date": "2026-11-30",
-  "requests": 71
+  "requests": 72
  },
- "flip": 5856,
+ "flip": 5857,
  "quote_n": 2965,
  "feed": [
-  {
-   "t": 1795970099.0,
-   "tx": "🔴 تصویر تازه ثبت شده در خصب، عمان."
-  },
-  {
-   "t": 1795970370.0,
-   "tx": "⭕️عراقچی:\n\nهیچ تحول جدیدی در خصوص مذاکرات میان ایران و آمریکا صورت نگرفته است."
-  },
   {
    "t": 1795970470.0,
    "tx": "🇮🇶🇺🇸🇮🇷یک روزنامه نگار عراقی فاش کرد:\n\nدر رویدادی بسیار عجیب، دولت عراق نظارت بر مرز های خود با ایران را به پیمانکاران امنیتی آمریکایی مرتبط با فرماندهی مرکزی ارتش آمریکا، سنتکام واگذار کرده است."
@@ -1706,6 +1709,14 @@
   {
    "t": 1796044568.0,
    "tx": "⭕️ 〰️💢تست موشکی در اصفهان"
+  },
+  {
+   "t": 1796044803.0,
+   "tx": "🇮🇱🇺🇸🇮🇷⚡️ — به گزارش آکسیوس، بنیامین نتانیاهو، نخست‌وزیر اسرائیل، تلاش‌ها برای از سرگیری حملات علیه ایران، از جمله با ادعای هدف قرار دادن توانمندی‌های تسلیحات شیمیایی آن را از سر گرفته است.\n\nنتانیاهو به گادی آیزنکوت گفت که آماده است پس از «پایان دادن به کار» با ایران و «آرام شدن اوضاع»، پست نخست‌وزیری را طی توافقی بر اساس تقسیم قدرت به او واگذار کند.\n\nآیزنکوت گفت که با هرگونه اقدام نظامی علیه ایران توسط دولت رو به پایان مخالفت خواهد کرد، مگر اینکه بخشی از یک عملیات گسترده‌تر به رهبری ترامپ باشد.\n\nآیزنکوت که امیدوار است تا پایان هفته دولت جدیدی را سوگند دهد، بیم آن دارد که نتانیاهو برای بر هم زدن روند تشکیل ائتلاف، دست به حملاتی علیه ایران بزند."
+  },
+  {
+   "t": 1796044990.0,
+   "tx": "🇮🇶🇸🇦⚡️ — به گزارش رویترز، عراق پس از رد درخواست این کشور توسط عربستان سعودی برای افزایش سهمیه تولید نفت به ۵.۹ میلیون بشکه در روز، در حال بررسی تعلیق عضویت خود در اوپک یا خروج کامل از آن است.\n\nبغداد تعلیق را به خروج دائم ترجیح می‌دهد."
   }
  ],
  "signals": [
@@ -2308,21 +2319,31 @@
    "t": 1796044882.9274604,
    "s": 4,
    "p": 40
+  },
+  {
+   "t": 1796045170.4299102,
+   "s": 5,
+   "p": 75
+  },
+  {
+   "t": 1796045174.8530858,
+   "s": 3,
+   "p": 40
   }
  ],
  "risk": {
-  "base": 49,
-  "ts": 1796038288.669055,
+  "base": 58,
+  "ts": 1796045177.8570294,
   "attack": false,
   "decay": false,
   "n": 122,
-  "raw": 50.3,
+  "raw": 55.7,
   "shares": {
    "1": 0,
    "2": 7,
-   "3": 40,
-   "4": 50,
-   "5": 2
+   "3": 39,
+   "4": 49,
+   "5": 4
   }
  },
  "attack_ts": 1794422166.7186296,
