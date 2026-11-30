@@ -304,7 +304,8 @@
     "https://www.foxnews.com/world/trump-celebrates-spanish-voters-boot-longtime-socialist-pm-sanchez-he-deserves-lose",
     "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port",
     "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
-    "https://www.foxnews.com/world/iran-confirms-troops-positioned-strategic-islands-coast-awaiting-order"
+    "https://www.foxnews.com/world/iran-confirms-troops-positioned-strategic-islands-coast-awaiting-order",
+    "https://www.foxnews.com/world/toronto-police-make-arrests-shut-down-conference-allegedly-organized-designated-terrorist-group"
    ]
   },
   "WSJ": {
@@ -1035,11 +1036,6 @@
  },
  "recent": [
   {
-   "t": 1795966555.0,
-   "n": "هم اکنون گزارش ها از حملات پهپادی شدید و پی در پی به شمال صنعا پایتخت حوثی های یمن",
-   "fa": "⭕️هم اکنون گزارش ها از حملات پهپادی شدید و پی در پی به شمال صنعا، پایتخت حوثی های یمن"
-  },
-  {
    "t": 1795966954.0,
    "n": "عراقچی تلاش های قطر و پاکستان ادامه دارد هنوز به مرحله اجرای طرح ایران نرسیده ایم",
    "fa": "🎥عراقچی: تلاش‌های قطر و پاکستان ادامه دارد/ هنوز به مرحله اجرای طرح ایران نرسیده‌ایم"
@@ -1337,7 +1333,7 @@
  ],
  "usage": {
   "date": "2026-11-30",
-  "requests": 13
+  "requests": 14
  },
  "flip": 5817,
  "quote_n": 2951,
