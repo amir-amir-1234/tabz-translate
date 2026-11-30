@@ -310,7 +310,8 @@
     "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
     "https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election",
     "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles",
-    "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti"
+    "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti",
+    "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit"
    ]
   },
   "WSJ": {
@@ -1754,21 +1755,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1795989689.4207003,
-   "s": 4,
-   "p": 35
-  },
-  {
-   "t": 1795989694.9099321,
-   "s": 4,
-   "p": 45
-  },
-  {
-   "t": 1795989699.1147845,
-   "s": 4,
-   "p": 30
-  },
   {
    "t": 1795991169.1079776,
    "s": 4,
