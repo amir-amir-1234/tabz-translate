@@ -309,7 +309,8 @@
     "https://www.foxnews.com/world/medvedev-suggests-boris-johnson-should-hanged-warns-nato-war-over-ukraine-troop-proposal",
     "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
     "https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election",
-    "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles"
+    "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles",
+    "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti"
    ]
   },
   "WSJ": {
@@ -1003,7 +1004,8 @@
     "https://home.treasury.gov/news/press-releases/sb0696/",
     "https://home.treasury.gov/news/press-releases/sb0697/",
     "https://home.treasury.gov/news/press-releases/sb0698/",
-    "https://home.treasury.gov/news/press-releases/sb0699/"
+    "https://home.treasury.gov/news/press-releases/sb0699/",
+    "https://home.treasury.gov/news/press-releases/sb0700/"
    ]
   },
   "OFAC": {
@@ -1345,7 +1347,7 @@
  ],
  "usage": {
   "date": "2026-11-30",
-  "requests": 140
+  "requests": 141
  },
  "flip": 5902,
  "quote_n": 2989,
@@ -1752,16 +1754,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1795983968.8232484,
-   "s": 4,
-   "p": 40
-  },
-  {
-   "t": 1795983973.362556,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1795984876.1482813,
    "s": 4,
@@ -2435,16 +2427,16 @@
  ],
  "risk": {
   "base": 70,
-  "ts": 1796069480.8834774,
+  "ts": 1796070697.3060315,
   "attack": false,
   "decay": false,
-  "n": 135,
-  "raw": 70.7,
+  "n": 134,
+  "raw": 73.9,
   "shares": {
    "1": 0,
    "2": 4,
    "3": 33,
-   "4": 52,
+   "4": 53,
    "5": 10
   }
  },
