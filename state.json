@@ -944,7 +944,8 @@
     "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
     "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
     "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
-    "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
+    "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+    "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
    ]
   },
   "Treasury": {
@@ -1344,7 +1345,7 @@
  ],
  "usage": {
   "date": "2026-11-30",
-  "requests": 131
+  "requests": 132
  },
  "flip": 5898,
  "quote_n": 2986,
