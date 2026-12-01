@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 111983
+   "last_id": 111985
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,7 +10,7 @@
    "last_id": 136867
   },
   "TelNews_Magazine": {
-   "last_id": 104881
+   "last_id": 104882
   },
   "NE_WG": {
    "last_id": 120159
@@ -319,7 +319,6 @@
   },
   "WSJ": {
    "seen": [
-    "WP-WSJ-0004031216",
     "WP-WSJ-0004032429",
     "WP-WSJ-0004033016",
     "SB11825639143596914238204593552880414863370",
@@ -718,7 +717,8 @@
     "WP-WSJ-0004103113",
     "WP-WSJ-0003988062",
     "WP-WSJ-0004103662",
-    "WP-WSJ-0004103802"
+    "WP-WSJ-0004103802",
+    "WP-WSJ-0004101000"
    ]
   },
   "NYT": {
@@ -952,7 +952,8 @@
     "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
     "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
     "https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html",
-    "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html"
+    "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+    "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
    ]
   },
   "Treasury": {
@@ -1233,7 +1234,7 @@
  ],
  "usage": {
   "date": "2026-12-01",
-  "requests": 59
+  "requests": 60
  },
  "flip": 5950,
  "quote_n": 3016,
