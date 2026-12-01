@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 111982
+   "last_id": 111983
   },
   "khabarfouri": {
    "last_id": 569949
@@ -951,7 +951,8 @@
     "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
     "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
     "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-    "https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html"
+    "https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html",
+    "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html"
    ]
   },
   "Treasury": {
@@ -1049,11 +1050,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796082677.0,
-   "n": "امیت سگال خبرنگار اسرائیلی احمد تیبی امروز در یک مصاحبه به زبان عربی گفت ایزنکوت از من به خاطر این که در متن پیشنهاد حماس به عنوان یک سازمان تروریستی تعریف شده بود عذرخواهی کرد",
-   "fa": "🇮🇱امیت سگال خبرنگار اسرائیلی: ‼️احمد تیبی امروز در یک مصاحبه به زبان عربی گفت: \"ایزنکوت از من به خاطر این که در متن پیشنهاد، حماس به عنوان یک سازمان تروریستی تعریف شده بود، عذرخواهی کرد."
-  },
   {
    "t": 1796086800.0,
    "n": "iran is now attacking the fleet of tugboats keeping hormuz open tehran is broadening its set of targets beyond tankers and cargo vessels to go after the nuts and bolts of the operation",
@@ -1237,7 +1233,7 @@
  ],
  "usage": {
   "date": "2026-12-01",
-  "requests": 58
+  "requests": 59
  },
  "flip": 5950,
  "quote_n": 3016,
