@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 136897
+   "last_id": 136899
   },
   "TelNews_Magazine": {
    "last_id": 104899
@@ -1359,7 +1359,7 @@
  ],
  "usage": {
   "date": "2026-12-01",
-  "requests": 104
+  "requests": 105
  },
  "flip": 5973,
  "quote_n": 3031,
