@@ -13,7 +13,7 @@
    "last_id": 104851
   },
   "NE_WG": {
-   "last_id": 120133
+   "last_id": 120134
   }
  },
  "fails": {},
@@ -1351,7 +1351,7 @@
  ],
  "usage": {
   "date": "2026-12-01",
-  "requests": 7
+  "requests": 8
  },
  "flip": 5923,
  "quote_n": 3000,
