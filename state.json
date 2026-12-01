@@ -315,12 +315,12 @@
     "https://www.foxnews.com/world/iran-unveils-new-troop-killer-drones-including-one-resembling-us-weapon-expert-warns",
     "https://www.foxnews.com/world/chile-arrests-14-french-athletes-accused-desecrating-protected-archaeological-site",
     "https://www.foxnews.com/world/jordanian-student-arrested-serious-threat-forces-german-christmas-market-close",
-    "https://www.foxnews.com/world/netanyahu-step-away-striking-iran-failing-get-us-support-report-says"
+    "https://www.foxnews.com/world/netanyahu-step-away-striking-iran-failing-get-us-support-report-says",
+    "https://www.foxnews.com/world/germany-battles-new-gen-z-mafia-linked-migrant-backgrounds-amid-shootings-arson-attacks"
    ]
   },
   "WSJ": {
    "seen": [
-    "WP-WSJ-0004034159",
     "WP-WSJ-0004034455",
     "WP-WSJ-0004032947",
     "WP-WSJ-0004036137",
@@ -719,7 +719,8 @@
     "WP-WSJ-0004101000",
     "WP-WSJ-0004102499",
     "WP-WSJ-0004103727",
-    "WP-WSJ-0004104213"
+    "WP-WSJ-0004104213",
+    "WP-WSJ-0004104316"
    ]
   },
   "NYT": {
@@ -955,7 +956,8 @@
     "https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html",
     "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
     "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-    "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html"
+    "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+    "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
    ]
   },
   "Treasury": {
@@ -1356,7 +1358,7 @@
  ],
  "usage": {
   "date": "2026-12-01",
-  "requests": 90
+  "requests": 91
  },
  "flip": 5964,
  "quote_n": 3027,
@@ -1763,11 +1765,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796050286.9816186,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1796050571.1042273,
    "s": 4,
