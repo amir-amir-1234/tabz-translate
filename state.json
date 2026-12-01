@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 136844
+   "last_id": 136845
   },
   "TelNews_Magazine": {
    "last_id": 104855
   },
   "NE_WG": {
-   "last_id": 120137
+   "last_id": 120138
   }
  },
  "fails": {},
@@ -1256,7 +1256,7 @@
  ],
  "usage": {
   "date": "2026-12-01",
-  "requests": 16
+  "requests": 17
  },
  "flip": 5927,
  "quote_n": 3002,
