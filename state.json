@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112147
+   "last_id": 112148
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,10 +10,10 @@
    "last_id": 137054
   },
   "TelNews_Magazine": {
-   "last_id": 104987
+   "last_id": 104988
   },
   "NE_WG": {
-   "last_id": 120334
+   "last_id": 120335
   }
  },
  "fails": {},
@@ -972,7 +972,8 @@
     "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
     "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
     "https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html",
-    "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+    "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+    "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html"
    ]
   },
   "Treasury": {
@@ -1073,16 +1074,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796221988.0,
-   "n": "شلیک موشک از جاسک",
-   "fa": "❌شلیک موشک از جاسک"
-  },
-  {
-   "t": 1796222365.0,
-   "n": "افزایش دوباره ۲۰ تا ۵۰ درصدی قیمت دارو",
-   "fa": "💢افزایش دوباره ۲۰ تا ۵۰ درصدی قیمت دارو!"
-  },
   {
    "t": 1796222472.9005435,
    "n": "iran related designation specially designated nationals list updates butt omer farooq a k a butt umar farooq dubai united arab emirates dob 17 mar 1977 pob pakistan nationality pakistan gender male secondary sanctions risk see section 2 of e o 13902 passport ah3493624 pakistan expires 19 jun 2031 individual iran eo13902 none",
@@ -1372,23 +1363,25 @@
    "t": 1796244009.0,
    "n": "تام باراک سفیر آمریکا در ترکیه کمک های نظامی آمریکا به سوریه عملیات آن ها علیه حزب الله و متحدان جمهوری اسلامی را تقویت خواهد کرد",
    "fa": "🇺🇸🇹🇷🇮🇷🇸🇾🇱🇧تام باراک، سفیر آمریکا در ترکیه: 💢کمک‌های نظامی آمریکا به سوریه، عملیات آن‌ها علیه حزب‌الله و متحدان جمهوری اسلامی را تقویت خواهد کرد."
+  },
+  {
+   "t": 1796244022.0,
+   "n": "یک کامیون طرفداران حزب الله در بیروت را زیر گرفت",
+   "fa": "❌یک کامیون، طرفداران حزب الله در بیروت را زیر گرفت ."
+  },
+  {
+   "t": 1796244152.0,
+   "n": "iran is hitting ships and u s drones as hormuz fighting escalates american officials have described the situation in the strait of hormuz as under control and have said little about the drone losses",
+   "fa": "🔴 تشدید درگیری‌ها در تنگه هرمز و هدف قرار گرفتن کشتی‌ها و پهپادهای آمریکایی به گزارش نیویورک تایمز مقامات آمریکایی وضعیت تنگه هرمز را تحت کنترل توصیف کرده و درباره خسارت‌های پهپادی سخن چندانی به میان نیاورده‌اند."
   }
  ],
  "usage": {
   "date": "2026-12-02",
-  "requests": 179
+  "requests": 181
  },
- "flip": 6118,
- "quote_n": 3085,
+ "flip": 6119,
+ "quote_n": 3086,
  "feed": [
-  {
-   "t": 1796204927.0,
-   "tx": "🇮🇱❌🇮🇷یسرائیل کاتز، وزیر دفاع اسرائیل:\n\n💢دقایقی پیش وزیردفاع در بیانیه ای\nحمله ای فوری به ایران،\nعملیاتی ضروری و حیاتی برای امنیت اسرائیل است."
-  },
-  {
-   "t": 1796205443.0,
-   "tx": "⭕️قیمت هر شانه تخم مرغ به ۷۰۰ هزار تومان رسید"
-  },
   {
    "t": 1796205743.0,
    "tx": "🔴 بهره‌مندی چین از تلاش‌های ایالات متحده برای باز نگه داشتن تنگه هرمز\n\nبه گزارش نیویورک تایمز واردات نفت چین از طریق تنگه هرمز بیشتر از میزان پیش از جنگ بوده است. جریان‌های نفتی به مقصد هند و کره جنوبی نیز دوباره احیا شده‌اند."
@@ -1780,14 +1773,17 @@
   {
    "t": 1796244009.0,
    "tx": "🇺🇸🇹🇷🇮🇷🇸🇾🇱🇧تام باراک، سفیر آمریکا در ترکیه:\n\n💢کمک‌های نظامی آمریکا به سوریه، عملیات آن‌ها علیه حزب‌الله و متحدان جمهوری اسلامی را تقویت خواهد کرد."
+  },
+  {
+   "t": 1796244022.0,
+   "tx": "❌یک کامیون، طرفداران حزب الله در بیروت را زیر گرفت ."
+  },
+  {
+   "t": 1796244152.0,
+   "tx": "🔴 تشدید درگیری‌ها در تنگه هرمز و هدف قرار گرفتن کشتی‌ها و پهپادهای آمریکایی\n\nبه گزارش نیویورک تایمز مقامات آمریکایی وضعیت تنگه هرمز را تحت کنترل توصیف کرده و درباره خسارت‌های پهپادی سخن چندانی به میان نیاورده‌اند."
   }
  ],
  "signals": [
-  {
-   "t": 1796157730.9944637,
-   "s": 4,
-   "p": 50
-  },
   {
    "t": 1796157961.5430462,
    "s": 4,
@@ -2502,6 +2498,16 @@
    "t": 1796244074.6727226,
    "s": 4,
    "p": 45
+  },
+  {
+   "t": 1796244362.7042139,
+   "s": 4,
+   "p": 55
+  },
+  {
+   "t": 1796244366.1919906,
+   "s": 4,
+   "p": 70
   }
  ],
  "risk": {
