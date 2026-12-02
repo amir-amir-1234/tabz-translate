@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137029
+   "last_id": 137031
   },
   "TelNews_Magazine": {
    "last_id": 104980
   },
   "NE_WG": {
-   "last_id": 120316
+   "last_id": 120317
   }
  },
  "fails": {},
@@ -327,7 +327,8 @@
     "https://www.foxnews.com/world/christmas-markets-holiday-crowds-terror-targets-europe-uk-officials-warn",
     "https://www.foxnews.com/world/ukrainian-commander-says-russian-missiles-hitting-civilians-trump-pushes-peace",
     "https://www.foxnews.com/world/uk-faces-backlash-over-powers-seize-vacant-private-homes-house-migrants",
-    "https://www.foxnews.com/world/state-dept-slams-uns-anti-american-rhetoric-calls-lebanon-war-crimes-report-biased-against-israel"
+    "https://www.foxnews.com/world/state-dept-slams-uns-anti-american-rhetoric-calls-lebanon-war-crimes-report-biased-against-israel",
+    "https://www.foxnews.com/world/conservatives-notch-another-big-win-europe-expert-eyes-where-political-winds-could-shift-next"
    ]
   },
   "WSJ": {
@@ -1374,7 +1375,7 @@
  ],
  "usage": {
   "date": "2026-12-02",
-  "requests": 153
+  "requests": 154
  },
  "flip": 6095,
  "quote_n": 3075,
@@ -1781,16 +1782,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796148358.31242,
-   "s": 4,
-   "p": 75
-  },
-  {
-   "t": 1796148373.407627,
-   "s": 4,
-   "p": 70
-  },
   {
    "t": 1796149554.8216262,
    "s": 4,
