@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 136961
+   "last_id": 136962
   },
   "TelNews_Magazine": {
-   "last_id": 104931
+   "last_id": 104932
   },
   "NE_WG": {
-   "last_id": 120254
+   "last_id": 120255
   }
  },
  "fails": {},
@@ -1064,26 +1064,6 @@
  },
  "recent": [
   {
-   "t": 1796147735.0,
-   "n": "trump iran having a nuclear weapon how do you feel about that azerbaijan s aliyev it is unacceptable for the world",
-   "fa": "🇺🇸🇦🇿🇮🇷⚡️ — ترامپ: ایران به سلاح هسته‌ای دست پیدا کند، حس شما نسبت به این موضوع چیست؟ الهام علی‌اف، رئیس‌جمهور آذربایجان: این برای جهان غیرقابل قبول است."
-  },
-  {
-   "t": 1796147833.0,
-   "n": "trump would you like to say how iran is doing azerbaijan s aliyev i can only refer to the recent statement of the president of iran who said that they re running out of money",
-   "fa": "🇺🇸🇦🇿🇮🇷⚡️ — ترامپ: آیا مایلید بگویید اوضاع ایران چگونه است؟ الهام علی‌اف: من فقط می‌توانم به بیانیه اخیر رئیس‌جمهور ایران ارجاع دهم که گفت پولشان تمام شده است."
-  },
-  {
-   "t": 1796147930.0,
-   "n": "قیمت نفت برنت به 95 12 دلار برای هر بشکه افزایش یافت",
-   "fa": "🔄 به‌روزرسانی 🛢قیمت نفت برنت به 95.12 دلار برای هر بشکه افزایش یافت💢"
-  },
-  {
-   "t": 1796147963.0,
-   "n": "president trump on iran i was never about replacement of regime as you know but if that happened that d be fine in a way we have replaced regimes we ve knocked out two of them",
-   "fa": "🇺🇸🇮🇷⚡️ — رئیس‌جمهور ترامپ درباره ایران: همان‌طور که می‌دانید، من هرگز به دنبال تغییر رژیم نبودم، اما اگر این اتفاق می‌افتاد، اشکالی نداشت. به نوعی، ما رژیم‌ها را تغییر داده‌ایم. ما دو تا از آن‌ها را از بین برده‌ایم."
-  },
-  {
    "t": 1796148111.0,
    "n": "president trump on iran we re not looking really for an agreement we don t think we need an agreement any longer they haven t lived up to what they were supposed to be doing",
    "fa": "🇺🇸🇮🇷⚡️ — رئیس‌جمهور ترامپ درباره ایران: ما واقعاً به دنبال توافق نیستیم. دیگر فکر نمی‌کنیم به توافق نیازی داشته باشیم. آن‌ها به تعهدات خود عمل نکرده‌اند."
@@ -1356,7 +1336,7 @@
  ],
  "usage": {
   "date": "2026-12-02",
-  "requests": 11
+  "requests": 12
  },
  "flip": 6033,
  "quote_n": 3045,
@@ -1763,11 +1743,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796104566.679235,
-   "s": 5,
-   "p": 85
-  },
   {
    "t": 1796104896.2996972,
    "s": 4,
