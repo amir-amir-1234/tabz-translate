@@ -329,7 +329,8 @@
     "https://www.foxnews.com/world/uk-faces-backlash-over-powers-seize-vacant-private-homes-house-migrants",
     "https://www.foxnews.com/world/state-dept-slams-uns-anti-american-rhetoric-calls-lebanon-war-crimes-report-biased-against-israel",
     "https://www.foxnews.com/world/conservatives-notch-another-big-win-europe-expert-eyes-where-political-winds-could-shift-next",
-    "https://www.foxnews.com/world/jewish-communities-prepare-public-hanukkah-celebrations-annual-security-spending-tops-1-billion"
+    "https://www.foxnews.com/world/jewish-communities-prepare-public-hanukkah-celebrations-annual-security-spending-tops-1-billion",
+    "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning"
    ]
   },
   "WSJ": {
@@ -974,7 +975,8 @@
     "https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html",
     "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
     "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
-    "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html"
+    "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
+    "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html"
    ]
   },
   "Treasury": {
@@ -1785,21 +1787,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796162148.7430096,
-   "s": 4,
-   "p": 45
-  },
-  {
-   "t": 1796162152.093093,
-   "s": 4,
-   "p": 35
-  },
-  {
-   "t": 1796162158.9114227,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1796163055.4249475,
    "s": 3,
