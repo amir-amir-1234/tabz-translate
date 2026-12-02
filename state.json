@@ -323,7 +323,8 @@
     "https://www.foxnews.com/world/chinese-national-arrested-after-19-year-old-woman-fatally-pushed-onto-train-tracks",
     "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home",
     "https://www.foxnews.com/world/us-nato-intel-base-uk-alert-suspicious-package-tests-positive-chemicals",
-    "https://www.foxnews.com/world/armenia-pitches-new-trump-trade-route-iran-opportunity-amid-war-trust-us"
+    "https://www.foxnews.com/world/armenia-pitches-new-trump-trade-route-iran-opportunity-amid-war-trust-us",
+    "https://www.foxnews.com/world/christmas-markets-holiday-crowds-terror-targets-europe-uk-officials-warn"
    ]
   },
   "WSJ": {
@@ -2419,17 +2420,17 @@
   }
  ],
  "risk": {
-  "base": 70,
-  "ts": 1796167865.695336,
+  "base": 61,
+  "ts": 1796178670.3098738,
   "attack": false,
   "decay": false,
-  "n": 127,
-  "raw": 64.0,
+  "n": 129,
+  "raw": 58.3,
   "shares": {
    "1": 0,
-   "2": 3,
+   "2": 4,
    "3": 43,
-   "4": 46,
+   "4": 47,
    "5": 7
   }
  },
