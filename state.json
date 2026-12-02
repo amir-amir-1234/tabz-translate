@@ -330,12 +330,12 @@
     "https://www.foxnews.com/world/state-dept-slams-uns-anti-american-rhetoric-calls-lebanon-war-crimes-report-biased-against-israel",
     "https://www.foxnews.com/world/conservatives-notch-another-big-win-europe-expert-eyes-where-political-winds-could-shift-next",
     "https://www.foxnews.com/world/jewish-communities-prepare-public-hanukkah-celebrations-annual-security-spending-tops-1-billion",
-    "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning"
+    "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning",
+    "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy"
    ]
   },
   "WSJ": {
    "seen": [
-    "WP-WSJ-0004040883",
     "WP-WSJ-0004041083",
     "SB10548293642020543367804593552132137153430",
     "WP-WSJ-0004041821",
@@ -734,7 +734,8 @@
     "SB12235076071078073574604593606630774704900",
     "WP-WSJ-0004108934",
     "WP-WSJ-0004108273",
-    "SB12420425648992173993504593606900235983078"
+    "SB12420425648992173993504593606900235983078",
+    "SB12420425648992173993504593610494115688994"
    ]
   },
   "NYT": {
@@ -1380,7 +1381,7 @@
  ],
  "usage": {
   "date": "2026-12-02",
-  "requests": 190
+  "requests": 191
  },
  "flip": 6130,
  "quote_n": 3091,
