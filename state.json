@@ -324,7 +324,8 @@
     "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home",
     "https://www.foxnews.com/world/us-nato-intel-base-uk-alert-suspicious-package-tests-positive-chemicals",
     "https://www.foxnews.com/world/armenia-pitches-new-trump-trade-route-iran-opportunity-amid-war-trust-us",
-    "https://www.foxnews.com/world/christmas-markets-holiday-crowds-terror-targets-europe-uk-officials-warn"
+    "https://www.foxnews.com/world/christmas-markets-holiday-crowds-terror-targets-europe-uk-officials-warn",
+    "https://www.foxnews.com/world/ukrainian-commander-says-russian-missiles-hitting-civilians-trump-pushes-peace"
    ]
   },
   "WSJ": {
@@ -1680,11 +1681,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796127078.8006208,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1796127675.1024184,
    "s": 3,
