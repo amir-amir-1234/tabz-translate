@@ -1,19 +1,19 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112210
+   "last_id": 112213
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137124
+   "last_id": 137125
   },
   "TelNews_Magazine": {
    "last_id": 105056
   },
   "NE_WG": {
-   "last_id": 120405
+   "last_id": 120406
   }
  },
  "fails": {},
@@ -1089,11 +1089,6 @@
  },
  "recent": [
   {
-   "t": 1796292506.0,
-   "n": "house foreign affairs committee chairman brian mast told axios that the nvidia scandal extends far beyond ceo jensen huang s affair with a suspected chinese spy and reaches into the trump administration mast alleged that huang maintained longstanding relationships with individuals involved in chinese computing projects linked to military research he also accused commerce undersecretary jeff kessle",
-   "fa": "🇺🇸🇨🇳⚡️ — برایان مست، رئیس کمیته امور خارجی مجلس نمایندگان آمریکا، به وب‌سایت اکسیوس گفت که رسوایی انویدیا فراتر از رابطه جنسن هوانگ، مدیرعامل این شرکت، با یک جاسوس مظنون چینی است و به دولت ترامپ نیز کشیده می‌شود. مست مدعی شد که هوانگ روابط طولانی‌مدتی با افراد دخیل در پروژه‌های محاسباتی چین که با تحقیقات نظامی مرتبط هستند، داشته است. او همچنین جف کسلر، معاون وزیر بازرگانی را متهم کرد که به انویدیا"
-  },
-  {
    "t": 1796292808.0,
    "n": "armenian prime minister nikol pashinyan announced that armenia and russia have reached an agreement to fully transfer responsibility for guarding armenia s borders with iran and türkiye to the armenian border guard service by january 1 2029",
    "fa": "🇦🇲🇷🇺🇹🇷🇮🇷⚡️ — نیکول پاشینیان، نخست‌وزیر ارمنستان اعلام کرد که ارمنستان و روسیه به توافقی دست یافته‌اند تا مسئولیت حراست از مرزهای ارمنستان با ایران و ترکیه تا اول ژانویه ۲۰۲۹ به طور کامل به سرویس مرزبانی ارمنستان واگذار شود."
@@ -1387,19 +1382,20 @@
    "t": 1796329856.0,
    "n": "امروز امام جمعه مسجد ائمه بقیع تهران در خیابان شوش توسط افراد ناشناس مورد حمله قرار گرفته و الان تو کماس",
    "fa": "⭕️امروز امام جمعه مسجد «ائمه بقیع» تهران در خیابان شوش توسط افراد ناشناس مورد حمله قرار گرفته و الان تو کماس"
+  },
+  {
+   "t": 1796330259.0,
+   "n": "around 10 minutes ago two iranian anti ship cruise missiles were launched from sirik southern iran towards the strait of hormuz",
+   "fa": "🇮🇷⚡️ — حدود ۱۰ دقیقه پیش، دو موشک کروز ضدکشتی ایران از سیریک در جنوب ایران به سمت تنگه هرمز شلیک شد."
   }
  ],
  "usage": {
   "date": "2026-12-03",
-  "requests": 176
+  "requests": 177
  },
  "flip": 6195,
- "quote_n": 3124,
+ "quote_n": 3125,
  "feed": [
-  {
-   "t": 1796244699.0,
-   "tx": "🔴 تلاش گادی آیزنکت برای برکناری بنیامین نتانیاهو به توافق با یک حزب یهودی ارتدکس افراطی وابسته است\n\nبه گزارش نیویورک تایمز تلاش گادی آیزنکت برای برکناری بنیامین نتانیاهو از سمت نخست‌وزیری ممکن است به دستیابی به توافق با یک حزب یهودی ارتدکس افراطی بستگی داشته باشد."
-  },
   {
    "t": 1796245587.0,
    "tx": "🇺🇸🚀🇮🇷🇷🇺📰💢دیلی‌میل: ایران داره از روسیه ساخت قاره پیما یاد میگیره تا بتونه آمریکا رو بزنه!"
@@ -1795,14 +1791,13 @@
   {
    "t": 1796329856.0,
    "tx": "⭕️امروز امام جمعه مسجد «ائمه بقیع» تهران در خیابان شوش توسط افراد ناشناس مورد حمله قرار گرفته و الان تو کماس"
+  },
+  {
+   "t": 1796330259.0,
+   "tx": "🇮🇷⚡️ — حدود ۱۰ دقیقه پیش، دو موشک کروز ضدکشتی ایران از سیریک در جنوب ایران به سمت تنگه هرمز شلیک شد."
   }
  ],
  "signals": [
-  {
-   "t": 1796243757.1635618,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1796244057.6799371,
    "s": 3,
@@ -2307,6 +2302,11 @@
    "t": 1796330166.8884737,
    "s": 3,
    "p": 60
+  },
+  {
+   "t": 1796330470.5354228,
+   "s": 5,
+   "p": 75
   }
  ],
  "risk": {
