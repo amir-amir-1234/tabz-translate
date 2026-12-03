@@ -980,7 +980,8 @@
     "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
     "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
     "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
-    "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html"
+    "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+    "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennet.html"
    ]
   },
   "Treasury": {
@@ -1264,7 +1265,7 @@
  ],
  "usage": {
   "date": "2026-12-03",
-  "requests": 68
+  "requests": 69
  },
  "flip": 6159,
  "quote_n": 3103,
