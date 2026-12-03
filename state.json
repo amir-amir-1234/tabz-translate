@@ -10,7 +10,7 @@
    "last_id": 137073
   },
   "TelNews_Magazine": {
-   "last_id": 105004
+   "last_id": 105005
   },
   "NE_WG": {
    "last_id": 120357
@@ -1081,11 +1081,6 @@
  },
  "recent": [
   {
-   "t": 1796243384.0,
-   "n": "معاون اجرایی رئیس جمهور مردم صداقت در عمل را درک می کنند",
-   "fa": "📲معاون اجرایی رئیس‌جمهور : مردم صداقت در عمل را درک می‌کنند"
-  },
-  {
    "t": 1796243631.0,
    "n": "former israeli pm naftali bennett we need to replace a government of horrors a government responsible for the october 7 failure a government of draft evasion after three years of war the israeli public that serves is collapsing the burden of military service whether in regular service career service or the reserves has become a moral injustice that can no longer be accepted",
    "fa": "🇮🇱⚡️ — نفتالی بنت، نخست‌وزیر پیشین اسرائیل: ما باید دولت وحشت، دولتی که مسئول شکست ۷ اکتبر است و دولتی که از خدمت سربازی فرار می‌کند را جایگزین کنیم. پس از سه سال جنگ، جامعه خدمت‌رسان اسرائیل در حال فروپاشی است. بار خدمت نظامی، چه در خدمت نظام‌وظیفه، چه خدمت کادر و چه در نیروهای ذخیره، به یک بی عدالتی اخلاقی تبدیل شده که دیگر قابل پذیرش نیست."
@@ -1273,7 +1268,7 @@
  ],
  "usage": {
   "date": "2026-12-03",
-  "requests": 33
+  "requests": 34
  },
  "flip": 6144,
  "quote_n": 3097,
@@ -1680,11 +1675,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796199958.8199975,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1796200548.990848,
    "s": 4,
@@ -2338,16 +2328,16 @@
  ],
  "risk": {
   "base": 70,
-  "ts": 1796275864.32872,
+  "ts": 1796286663.7059023,
   "attack": false,
   "decay": false,
-  "n": 138,
-  "raw": 74.8,
+  "n": 130,
+  "raw": 71.0,
   "shares": {
    "1": 0,
    "2": 1,
-   "3": 39,
-   "4": 49,
+   "3": 37,
+   "4": 52,
    "5": 11
   }
  },
