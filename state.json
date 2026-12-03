@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112175
+   "last_id": 112177
   },
   "khabarfouri": {
    "last_id": 569949
@@ -1085,11 +1085,6 @@
  },
  "recent": [
   {
-   "t": 1796268664.0,
-   "n": "nyt citing u s officials with direct knowledge of the hormuz campaign of the iran war reports that fighting between iran and the united states has reached its highest intensity since this summer when iran and the united states were trading daily strikes iranian uavs and missiles have struck at least 15 vessels transiting out of the strait of hormuz causing some to become adriftz u s forces have in",
-   "fa": "🇺🇸🇮🇷⚡️ — نیویورک تایمز به نقل از مقامات آمریکایی مطلع از کمپین تنگه هرمز در جنگ ایران گزارش داد که درگیری میان ایران و ایالات متحده به بالاترین شدت خود از تابستان امسال رسیده است؛ زمانی که ایران و ایالات متحده حملات روزانه‌ای را مبادله می‌کردند. پهپادها و موشک‌های ایرانی دستکم ۱۵ فروند کشتی در حال تردد از تنگه هرمز را هدف قرار داده و باعث سرگردانی برخی از آن‌ها شده‌اند. نیروهای آمریکایی به طور میا"
-  },
-  {
    "t": 1796269048.0,
    "n": "nyt citing u s and israeli officials reports that israeli prime minister benjamin netanyahu are lobbying president trump for a new round of large scale strikes against iran by arguing it is needed to stop iran by using chemical weapons it allegedly has against israel the gulf states europe and the united states netanyahu s war plans include strikes on suspected nuclear sites suspected chemical wea",
    "fa": "🇺🇸🇮🇱🇮🇷⚡️ — نیویورک تایمز به نقل از مقامات آمریکایی و اسرائیلی گزارش داد که بنیامین نتانیاهو، نخست‌وزیر اسرائیل، در حال رایزنی با دونالد ترامپ برای انجام دور جدیدی از حملات گسترده علیه ایران است و استدلال می‌کند که این اقدام برای متوقف کردن استفاده ادعایی ایران از تسلیحات شیمیایی علیه اسرائیل، کشورهای حوزه خلیج فارس، اروپا و ایالات متحده ضروری است. برنامه‌های جنگی نتانیاهو شامل حملات به سایت‌های هس"
@@ -1357,7 +1352,7 @@
  ],
  "usage": {
   "date": "2026-12-03",
-  "requests": 113
+  "requests": 114
  },
  "flip": 6172,
  "quote_n": 3110,
