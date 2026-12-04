@@ -341,7 +341,8 @@
     "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
     "https://www.foxnews.com/world/china-targets-humanoid-robot-romance-proposed-one-click-emotional-shutoff-standard",
     "https://www.foxnews.com/world/two-us-army-soldiers-killed-deadly-noncombat-vehicle-rollover-deployed-jordan",
-    "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center"
+    "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+    "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government"
    ]
   },
   "WSJ": {
@@ -1398,7 +1399,7 @@
  ],
  "usage": {
   "date": "2026-12-04",
-  "requests": 158
+  "requests": 159
  },
  "flip": 6280,
  "quote_n": 3160,
