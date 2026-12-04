@@ -10,7 +10,7 @@
    "last_id": 137217
   },
   "TelNews_Magazine": {
-   "last_id": 105128
+   "last_id": 105129
   },
   "NE_WG": {
    "last_id": 120502
@@ -1057,7 +1057,8 @@
     "https://home.treasury.gov/news/press-releases/sb0700/",
     "https://home.treasury.gov/news/press-releases/sb0701/",
     "https://home.treasury.gov/news/press-releases/sb0702/",
-    "https://home.treasury.gov/news/press-releases/sb0703/"
+    "https://home.treasury.gov/news/press-releases/sb0703/",
+    "https://home.treasury.gov/news/press-releases/sb0704/"
    ]
   },
   "OFAC": {
@@ -1097,11 +1098,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796392667.0,
-   "n": "reporter were you surprised that so many republican senators were so tough on jensen huang yesterday trump no i think they want to put out their feelings we all want national security but at some point we re going to have to get back to making chips",
-   "fa": "🇺🇸⚡️ — خبرنگار: آیا تعجب کردید که این تعداد از سناتورهای جمهوری‌خواه دیروز با جنسن هوانگ این‌قدر سخت‌گیرانه برخورد کردند؟ ترامپ: خیر. فکر می‌کنم آن‌ها می‌خواهند احساسات خود را ابراز کنند. همه ما امنیت ملی را می‌خواهیم. اما در مقطعی باید دوباره به ساخت تراشه‌ها بازگردیم."
-  },
   {
    "t": 1796392723.0,
    "n": "president trump on nvidia you take jensen huang out you re not gonna have any chips i hope that they can get everything out we can learn something and jensen huang can get back to business because without him i don t believe you have much of a company",
@@ -1396,19 +1392,20 @@
    "t": 1796417881.0,
    "n": "عباس عراقچی به سفر قطر کرد",
    "fa": "🇮🇷✈️عباس عراقچی به سفر قطر کرد."
+  },
+  {
+   "t": 1796418311.0,
+   "n": "بابک زنجانی افزایش قیمت دلار پشتوانه واقعی ندارد و بازی برخی افراد مشخص و حاصل نفوذ در داخل ایران است و به بیرون هم ربطی ندارد",
+   "fa": "⭕️بابک زنجانی: افزایش قیمت دلار پشتوانه واقعی ندارد و بازی برخی افراد مشخص و حاصل نفوذ در داخل ایران است و‌ به بیرون هم ربطی ندارد."
   }
  ],
  "usage": {
   "date": "2026-12-04",
-  "requests": 184
+  "requests": 185
  },
- "flip": 6290,
+ "flip": 6291,
  "quote_n": 3167,
  "feed": [
-  {
-   "t": 1796370820.0,
-   "tx": "💢اسکورت سنگین سران اکو در خیابان‌های تهران"
-  },
   {
    "t": 1796371141.0,
    "tx": "📱محسن رضایی: تنگه بسته خواهند ماند؛ تا تحقق همه هفت شرط ایران\n\n💢ترامپ ادعا می‌کند که نیازی به توافق با ایران ندارد؛ اما همان‌طور که پیش‌تر گفته‌ام، تمام این موضع‌گیری‌های نمایشی نمی‌تواند یک واقعیت را پنهان کند: او شجاعت پذیرش شکست را ندارد.\n\n💢تنگه هرمز تا زمانی که هر هفت شرط ایران به‌طور کامل محقق نشود، بسته باقی خواهد ماند.\n\n💢بدون هیچ استثنایی و بدون هیچ تخفیفی."
@@ -1804,6 +1801,10 @@
   {
    "t": 1796417881.0,
    "tx": "🇮🇷✈️عباس عراقچی به سفر قطر کرد."
+  },
+  {
+   "t": 1796418311.0,
+   "tx": "⭕️بابک زنجانی:\n\nافزایش قیمت دلار پشتوانه واقعی ندارد و بازی برخی افراد مشخص و حاصل نفوذ در داخل ایران است و‌ به بیرون هم ربطی ندارد."
   }
  ],
  "signals": [
@@ -2341,6 +2342,11 @@
    "t": 1796418097.5097861,
    "s": 2,
    "p": 65
+  },
+  {
+   "t": 1796418359.6075377,
+   "s": 3,
+   "p": 40
   }
  ],
  "risk": {
