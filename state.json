@@ -338,7 +338,8 @@
     "https://www.foxnews.com/world/germany-eyes-dramatic-reversal-merkels-open-door-migration-policy-amid-crime-security-concerns",
     "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened",
     "https://www.foxnews.com/world/nepal-declares-nearly-4000-missing-flood-victims-dead-survivors-face-bitter-himalayan-winter",
-    "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission"
+    "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
+    "https://www.foxnews.com/world/china-targets-humanoid-robot-romance-proposed-one-click-emotional-shutoff-standard"
    ]
   },
   "WSJ": {
@@ -1780,11 +1781,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796259672.9190538,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1796259677.2476308,
    "s": 4,
