@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112279
+   "last_id": 112281
   },
   "khabarfouri": {
    "last_id": 569949
@@ -13,7 +13,7 @@
    "last_id": 105134
   },
   "NE_WG": {
-   "last_id": 120506
+   "last_id": 120507
   }
  },
  "fails": {},
@@ -1401,7 +1401,7 @@
  ],
  "usage": {
   "date": "2026-12-04",
-  "requests": 195
+  "requests": 196
  },
  "flip": 6291,
  "quote_n": 3168,
