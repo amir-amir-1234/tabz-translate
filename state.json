@@ -340,12 +340,12 @@
     "https://www.foxnews.com/world/nepal-declares-nearly-4000-missing-flood-victims-dead-survivors-face-bitter-himalayan-winter",
     "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
     "https://www.foxnews.com/world/china-targets-humanoid-robot-romance-proposed-one-click-emotional-shutoff-standard",
-    "https://www.foxnews.com/world/two-us-army-soldiers-killed-deadly-noncombat-vehicle-rollover-deployed-jordan"
+    "https://www.foxnews.com/world/two-us-army-soldiers-killed-deadly-noncombat-vehicle-rollover-deployed-jordan",
+    "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center"
    ]
   },
   "WSJ": {
    "seen": [
-    "WP-WSJ-0004045757",
     "WP-WSJ-0004046245",
     "WP-WSJ-0004046697",
     "WP-WSJ-0004046131",
@@ -744,7 +744,8 @@
     "WP-WSJ-0004114762",
     "WP-WSJ-0004040519",
     "SB12420425648992173993504593610631470750270",
-    "WP-WSJ-0004114385"
+    "WP-WSJ-0004114385",
+    "WP-WSJ-0004115719"
    ]
   },
   "NYT": {
@@ -1397,7 +1398,7 @@
  ],
  "usage": {
   "date": "2026-12-04",
-  "requests": 141
+  "requests": 143
  },
  "flip": 6271,
  "quote_n": 3155,
