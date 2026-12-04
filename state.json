@@ -13,7 +13,7 @@
    "last_id": 105061
   },
   "NE_WG": {
-   "last_id": 120423
+   "last_id": 120424
   }
  },
  "fails": {},
@@ -1093,11 +1093,6 @@
  },
  "recent": [
   {
-   "t": 1796309340.0,
-   "n": "hezbollah protests spark violence in standoff with lebanon supporters of the iran backed militia clashed with soldiers in demonstrations against the prosecution of members charged with transporting explosives",
-   "fa": "⭕️ تظاهرات هواداران حزب‌الله در لبنان به خشونت کشیده شد به گزارش وال‌استریت ژورنال حامیان شبه‌نظامیان وابسته به ایران در جریان تظاهراتی علیه پیگرد قضایی اعضای متهم به حمل مواد منفجره، با سربازان درگیر شدند."
-  },
-  {
    "t": 1796309508.0,
    "n": "footage of the other side of the tawuniya towers office building in riyadh central ksa showing an ansarallah cruise missile impact not debris as claimed",
    "fa": "🇾🇪🇸🇦⚡️ — تصاویری از سوی دیگر ساختمان اداری الطاونویه در ریاض، مرکز عربستان سعودی، که اصابت موشک کروز انصارالله را نشان می‌دهد ( برخلاف ادعاهای مطرح‌شده، ناشی از بقایای موشک نیست)."
@@ -1325,7 +1320,7 @@
  ],
  "usage": {
   "date": "2026-12-04",
-  "requests": 5
+  "requests": 6
  },
  "flip": 6203,
  "quote_n": 3130,
