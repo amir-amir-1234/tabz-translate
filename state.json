@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137198
+   "last_id": 137199
   },
   "TelNews_Magazine": {
    "last_id": 105115
   },
   "NE_WG": {
-   "last_id": 120475
+   "last_id": 120477
   }
  },
  "fails": {},
@@ -990,7 +990,8 @@
     "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennet.html",
     "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
     "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-    "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"
+    "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+    "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html"
    ]
   },
   "Treasury": {
@@ -1395,7 +1396,7 @@
  ],
  "usage": {
   "date": "2026-12-04",
-  "requests": 135
+  "requests": 136
  },
  "flip": 6269,
  "quote_n": 3154,
@@ -1802,11 +1803,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796319070.95112,
-   "s": 4,
-   "p": 35
-  },
   {
    "t": 1796319361.8720906,
    "s": 3,
