@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137283
+   "last_id": 137285
   },
   "TelNews_Magazine": {
    "last_id": 105181
   },
   "NE_WG": {
-   "last_id": 120569
+   "last_id": 120572
   }
  },
  "fails": {},
@@ -1109,11 +1109,6 @@
  },
  "recent": [
   {
-   "t": 1796466785.0,
-   "n": "mi6 chief blaise metreweli to iran to iran i recall persian poet rumi s wise words out beyond ideas of wrongdoing and rightdoing there is a field i ll meet you there",
-   "fa": "🇬🇧🇮🇷⚡️ — رئیس ام‌آی۶، بلِیز متروولی، خطاب به ایران: به ایران، سخنان حکیمانه شاعر پارسی، مولانا را یادآور می‌شوم: «فراتر از ایده‌های درستکاری و نادرستکاری، مزارعی وجود دارد. آنجا یکدیگر را ملاقات خواهیم کرد.»"
-  },
-  {
    "t": 1796466839.0,
    "n": "mi6 chief blaise metreweli on ai a year ago i said that control of technology was shifting from states to corporations with power shifting to individuals and even algorithms for all its incredible life enhancing potential it is clear that ai is also being used to accelerate conflict and drive mistrust",
    "fa": "🇬🇧⚡️ — رئیس ام‌آی۶، بلِیز متروولی، درباره هوش مصنوعی: یک سال پیش گفتم که کنترل فناوری از دولت‌ها به شرکت‌ها در حال انتقال است و قدرت به افراد و حتی الگوریتم‌ها منتقل می‌شود. با وجود تمام پتانسیل‌های شگفت‌انگیز بهبود زندگی، واضح است که هوش مصنوعی همچنین برای تسریع درگیری و ایجاد بی‌اعتمادی مورد استفاده قرار می‌گیرد."
@@ -1407,19 +1402,20 @@
    "t": 1796488394.0,
    "n": "the fbi has warned that threat actors are exploiting ai to conduct largely automated cyberattacks against government agencies law enforcement and critical infrastructure worldwide since at least october 2026 attackers are using artex and other frameworks to rapidly scan networks test credentials and steal sensitive data",
    "fa": "🇺🇸⚡️ — اف‌بی‌آی هشدار داد که «عوامل تهدید» از حداقل اکتبر ۲۰۲۶ از هوش مصنوعی برای انجام حملات سایبری تا حد زیادی خودکار علیه سازمان‌های دولتی، مجریان قانون و زیرساخت‌های حیاتی در سراسر جهان بهره‌برداری می‌کنند. مهاجمان از چارچوب ARTEX و سایر ابزارها برای اسکن سریع شبکه‌ها، آزمایش اعتبارنامه‌ها و سرقت داده‌های حساس استفاده می‌کنند."
+  },
+  {
+   "t": 1796489033.0,
+   "n": "رئیس جمهور پزشکیان به دروغ می گویند اقتصاد ایران ویران شده است و دیگر پولی نداریم",
+   "fa": "🇮🇷 رئیس‌جمهور پزشکیان: به‌دروغ می‌گویند اقتصاد ایران ویران شده است و دیگر پولی نداریم"
   }
  ],
  "usage": {
   "date": "2026-12-05",
-  "requests": 131
+  "requests": 132
  },
- "flip": 6374,
+ "flip": 6375,
  "quote_n": 3202,
  "feed": [
-  {
-   "t": 1796448068.0,
-   "tx": "✅محسن رضایی: ایران نشان داد محور نظم منطقه‌ای است"
-  },
   {
    "t": 1796448121.0,
    "tx": "🔄 به‌روزرسانی\n❌قیمت بیت کوین به ۴۴ هزار دلار رسید"
@@ -1815,14 +1811,13 @@
   {
    "t": 1796488394.0,
    "tx": "🇺🇸⚡️ — اف‌بی‌آی هشدار داد که «عوامل تهدید» از حداقل اکتبر ۲۰۲۶ از هوش مصنوعی برای انجام حملات سایبری تا حد زیادی خودکار علیه سازمان‌های دولتی، مجریان قانون و زیرساخت‌های حیاتی در سراسر جهان بهره‌برداری می‌کنند.\n\nمهاجمان از چارچوب ARTEX و سایر ابزارها برای اسکن سریع شبکه‌ها، آزمایش اعتبارنامه‌ها و سرقت داده‌های حساس استفاده می‌کنند."
+  },
+  {
+   "t": 1796489033.0,
+   "tx": "🇮🇷 رئیس‌جمهور پزشکیان:\n\nبه‌دروغ می‌گویند اقتصاد ایران ویران شده است و دیگر پولی نداریم"
   }
  ],
  "signals": [
-  {
-   "t": 1796402168.8145149,
-   "s": 5,
-   "p": 90
-  },
   {
    "t": 1796404559.143952,
    "s": 4,
@@ -2506,6 +2501,11 @@
   {
    "t": 1796487965.6074598,
    "s": 4,
+   "p": 40
+  },
+  {
+   "t": 1796489157.9899092,
+   "s": 3,
    "p": 40
   }
  ],
