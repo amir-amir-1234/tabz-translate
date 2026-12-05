@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137286
+   "last_id": 137287
   },
   "TelNews_Magazine": {
-   "last_id": 105182
+   "last_id": 105183
   },
   "NE_WG": {
-   "last_id": 120572
+   "last_id": 120573
   }
  },
  "fails": {},
@@ -1109,11 +1109,6 @@
  },
  "recent": [
   {
-   "t": 1796466961.0,
-   "n": "mi6 chief blaise metreweli on ai with many partners mi6 is also tracking emerging potentially catastrophic risks where ai might accelerate access to or the development of chemical biological or autonomous weapons attacks on cni and the cryptography which underpins our economy we re tracking too the unprecedented leaps in capability with imminent recursive self improvement we must have the mechanis",
-   "fa": "🇬🇧⚡️ — رئیس ام‌آی۶، بلِیز متروولی، درباره هوش مصنوعی: با شرکای زیادی، ام‌آی۶ همچنین در حال رصد خطرات نوظهور و بالقوه فاجعه‌باری است که در آن‌ها هوش مصنوعی ممکن است دسترسی به سلاح‌های شیمیایی، بیولوژیکی یا خودمختار یا توسعه آن‌ها، حملات به زیرساخت‌های حیاتی ملی و رمزنگاریِ زیربنای اقتصاد ما را تسریع کند. ما جهش‌های بی‌سابقه در قابلیت‌ها را نیز رصد می‌کنیم. با بهبود خودکارِ قریب‌الوقوع و بازگشتی، ما"
-  },
-  {
    "t": 1796467043.0,
    "n": "mi6 chief blaise metreweli the peril is real in recent weeks we ve seen the impact on cybersecurity as defenders race to patch vulnerabilities discovered by ai before they are exposed and exploited we should expect a period of broad complex cyber disruption ahead act now whether a state business or individual please follow your national cybersecurity guidance",
    "fa": "🇬🇧⚡️ — رئیس ام‌آی۶، بلِیز متروولی: خطر واقعی است. در هفته‌های اخیر، تأثیر آن را بر امنیت سایبری دیده‌ایم؛ در حالی که مدافعان برای رفع آسیب‌پذیری‌های کشف‌شده توسط هوش مصنوعی پیش از افشا و سوءاستفاده از آن‌ها مسابقه می‌دهند. ما باید انتظار دوره‌ای از اختلال سایبری گسترده و پیچیده را در پیش داشته باشیم. هم‌اکنون اقدام کنید! چه یک دولت، کسب‌وکار یا فرد باشید، لطفاً از توصیه‌های امنیت سایبری ملی خود پی"
@@ -1407,19 +1402,20 @@
    "t": 1796489250.0,
    "n": "جابه جایی شهپاد کورسیر آمریکایی گیر کرده در گل توسط مردم محلی در سواحل جنوبی قشم",
    "fa": "‼️جابه‌جایی شهپاد کورسیر آمریکایی گیر کرده در گل توسط مردم محلی در سواحل جنوبی قشم"
+  },
+  {
+   "t": 1796490008.0,
+   "n": "رسانه های اسرائیلی آیزنکوت فردا تشکیل دولت را اعلام می کند",
+   "fa": "⭕️رسانه‌های اسرائیلی: آیزنکوت فردا تشکیل دولت را اعلام می‌کند"
   }
  ],
  "usage": {
   "date": "2026-12-05",
-  "requests": 133
+  "requests": 134
  },
- "flip": 6376,
- "quote_n": 3202,
+ "flip": 6377,
+ "quote_n": 3203,
  "feed": [
-  {
-   "t": 1796448557.0,
-   "tx": "⭕️ترامپ: جنگ ایران هیچ تأثیری روی انتخابات به ضرر من نداشت؛ چون نامزد انتخابات نبودم. مردم از خیلی از نامزدها خوششون نمی‌اومد"
-  },
   {
    "t": 1796450277.0,
    "tx": "🇺🇸🇮🇷⚡️ — دونالد ترامپ درباره ایران گفت:\nایران در وضعیت بسیار بدی قرار دارد.\n\nآن‌ها از ما تقاضای لطف دارند. «آیا می‌توانیم این یا آن چیز را تأمین کنیم؟»"
@@ -1815,6 +1811,10 @@
   {
    "t": 1796489250.0,
    "tx": "‼️جابه‌جایی شهپاد کورسیر آمریکایی گیر کرده در گل توسط مردم محلی در سواحل جنوبی قشم"
+  },
+  {
+   "t": 1796490008.0,
+   "tx": "⭕️رسانه‌های اسرائیلی: آیزنکوت فردا تشکیل دولت را اعلام می‌کند"
   }
  ],
  "signals": [
@@ -2511,6 +2511,11 @@
   {
    "t": 1796489462.8631086,
    "s": 4,
+   "p": 30
+  },
+  {
+   "t": 1796490071.747426,
+   "s": 3,
    "p": 30
   }
  ],
