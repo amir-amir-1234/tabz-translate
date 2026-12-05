@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112283
+   "last_id": 112285
   },
   "khabarfouri": {
    "last_id": 569949
@@ -996,7 +996,8 @@
     "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
     "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
     "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
-    "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
+    "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+    "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
    ]
   },
   "Treasury": {
@@ -1099,11 +1100,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796396541.0,
-   "n": "an israeli air force helicopter sustained minor damage from small arms fire during the operation that killed six gunmen in southern syria the idf said the helicopter completed its mission before landing safely in the golan heights with no injuries to the crew",
-   "fa": "🔄 به‌روزرسانی 🇮🇱🇸🇾⚡️ — ارتش اسرائیل اعلام کرد که یک فروند هلیکوپتر نیروی هوایی این رژیم در جریان عملیاتی که منجر به کشته شدن شش فرد مسلح در جنوب سوریه شد، بر اثر تیراندازی با سلاح سبک دچار آسیب جزئی شده است. این هلیکوپتر پیش از فرود ایمن در بلندی‌های جولان، ماموریت خود را به پایان رساند و هیچ آسیبی به خدمه آن وارد نشد."
-  },
   {
    "t": 1796396547.0,
    "n": "فارس مدارس تهران شنبه و یکشنبه غیرحضوری شد",
@@ -1398,19 +1394,20 @@
    "t": 1796428854.0,
    "n": "ترامپ به شبکه فاکس نیوز گفت هیچ کس دقیقا نمی داند چه اتفاقی برای جنگنده f16 در نزدیکی تنگه هرمز افتاده است خداروشکر خلبان جت جنگنده f16 در وضعیت بسیار خوبی است",
    "fa": "🇺🇸🇮🇷ترامپ به شبکه فاکس نیوز گفت: 💢هیچ‌کس دقیقاً نمی‌داند چه اتفاقی برای جنگنده F16 در نزدیکی تنگه هرمز افتاده است. 💢خداروشکر خلبان جت جنگنده F16 در وضعیت بسیار خوبی است."
+  },
+  {
+   "t": 1796429701.0,
+   "n": "additional footage of the interception of the u s air force f 16c fighting falcon fighter jet by iranian air defenses at the strait of hormuz",
+   "fa": "🔄 به‌روزرسانی 🇮🇷❌🇺🇸 — تصاویری اضافی از رهگیری جنگنده F-16C Fighting Falcon نیروی هوایی ایالات متحده توسط پدافند هوایی ایران در تنگه هرمز."
   }
  ],
  "usage": {
   "date": "2026-12-05",
-  "requests": 4
+  "requests": 5
  },
  "flip": 6292,
  "quote_n": 3172,
  "feed": [
-  {
-   "t": 1796380261.0,
-   "tx": "⭕️نمایش یه مین‌ دریایی تو تجمعات شبانه اراک"
-  },
   {
    "t": 1796380538.0,
    "tx": "🇮🇷ورود مقامات ارشد ۷ کشور به تهران برای شرکت در اجلاس اکو\n\n💢تا ساعت ۱۲:۳۸ امروز جمعه ۱۳ آذر ۱۴۰۵، ورود مقامات ارشد دست‌کم هفت کشور به تهران برای شرکت در هجدهمین اجلاس سران سازمان همکاری اقتصادی (اکو) گزارش شده است.\n\nمقام‌هایی که تاکنون وارد تهران شده‌اند:\nامامعلی رحمان، رئیس‌جمهور تاجیکستان.\nنزار آمیدی، رئیس‌جمهور عراق (مهمان ویژه)\nشهباز شریف، نخست‌وزیر پاکستان.\nعلی اسدوف، نخست‌وزیر جمهوری آذربایجان.\nعادل‌بیک قاسم‌علی‌اف، نخست‌وزیر قرقیزستان.\nجودت ییلماز، معاون رئیس‌جمهور ترکیه.\nامیرخان متقی، وزیر خارجه افغانستان."
@@ -1806,6 +1803,10 @@
   {
    "t": 1796428854.0,
    "tx": "🇺🇸🇮🇷ترامپ به شبکه فاکس نیوز گفت:\n\n💢هیچ‌کس دقیقاً نمی‌داند چه اتفاقی برای جنگنده F16 در نزدیکی تنگه هرمز افتاده است.\n\n💢خداروشکر خلبان جت جنگنده F16 در وضعیت بسیار خوبی است."
+  },
+  {
+   "t": 1796429701.0,
+   "tx": "🔄 به‌روزرسانی\n🇮🇷❌🇺🇸 — تصاویری اضافی از رهگیری جنگنده F-16C Fighting Falcon نیروی هوایی ایالات متحده توسط پدافند هوایی ایران در تنگه هرمز."
   }
  ],
  "signals": [
@@ -2358,6 +2359,11 @@
    "t": 1796429162.183654,
    "s": 5,
    "p": 75
+  },
+  {
+   "t": 1796430057.6255405,
+   "s": 5,
+   "p": 85
   }
  ],
  "risk": {
