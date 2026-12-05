@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112359
+   "last_id": 112360
   },
   "khabarfouri": {
    "last_id": 569949
@@ -1109,11 +1109,6 @@
  },
  "recent": [
   {
-   "t": 1796466593.0,
-   "n": "mi6 chief blaise metreweli on iran we have mutual interest in a settlement in which regional balance and security are respected and all can live without fear the central problem is not a shortage of proposals it is a shortage of trust and given iran s nuclear ambitions of the means to verify",
-   "fa": "🇬🇧🇮🇷🇺🇸⚡️ — رئیس ام‌آی۶، بلِیز متروولی، درباره ایران: ما منافع مشترکی در یک توافق داریم که در آن تعادل و امنیت منطقه‌ای رعایت شود و همه بتوانند بدون ترس زندگی کنند. مشکل اصلی کمبود پیشنهاد نیست. کمبود اعتماد است و با توجه به جاه‌طلبی‌های هسته‌ای ایران، کمبود ابزار راستی‌آزمایی است."
-  },
-  {
    "t": 1796466785.0,
    "n": "mi6 chief blaise metreweli to iran to iran i recall persian poet rumi s wise words out beyond ideas of wrongdoing and rightdoing there is a field i ll meet you there",
    "fa": "🇬🇧🇮🇷⚡️ — رئیس ام‌آی۶، بلِیز متروولی، خطاب به ایران: به ایران، سخنان حکیمانه شاعر پارسی، مولانا را یادآور می‌شوم: «فراتر از ایده‌های درستکاری و نادرستکاری، مزارعی وجود دارد. آنجا یکدیگر را ملاقات خواهیم کرد.»"
@@ -1407,19 +1402,20 @@
    "t": 1796487824.0,
    "n": "ساکنان جزیره قشم گزارش می دهند که صدای فعالیت هواپیماهای جنگنده را شنیده اند",
    "fa": "‼️ساکنان جزیره قشم گزارش می‌دهند که صدای فعالیت هواپیماهای جنگنده را شنیده‌اند."
+  },
+  {
+   "t": 1796488394.0,
+   "n": "the fbi has warned that threat actors are exploiting ai to conduct largely automated cyberattacks against government agencies law enforcement and critical infrastructure worldwide since at least october 2026 attackers are using artex and other frameworks to rapidly scan networks test credentials and steal sensitive data",
+   "fa": "🇺🇸⚡️ — اف‌بی‌آی هشدار داد که «عوامل تهدید» از حداقل اکتبر ۲۰۲۶ از هوش مصنوعی برای انجام حملات سایبری تا حد زیادی خودکار علیه سازمان‌های دولتی، مجریان قانون و زیرساخت‌های حیاتی در سراسر جهان بهره‌برداری می‌کنند. مهاجمان از چارچوب ARTEX و سایر ابزارها برای اسکن سریع شبکه‌ها، آزمایش اعتبارنامه‌ها و سرقت داده‌های حساس استفاده می‌کنند."
   }
  ],
  "usage": {
   "date": "2026-12-05",
-  "requests": 130
+  "requests": 131
  },
- "flip": 6373,
+ "flip": 6374,
  "quote_n": 3202,
  "feed": [
-  {
-   "t": 1796446981.0,
-   "tx": "⭕️ترامپ در مورد ایران:\n\nتلاش می‌کنیم با آن‌ها با ملایمت رفتار کنیم. اما معمولاً ملایمت جواب نمی‌دهد."
-  },
   {
    "t": 1796448068.0,
    "tx": "✅محسن رضایی: ایران نشان داد محور نظم منطقه‌ای است"
@@ -1815,6 +1811,10 @@
   {
    "t": 1796487824.0,
    "tx": "‼️ساکنان جزیره قشم گزارش می‌دهند که صدای فعالیت هواپیماهای جنگنده را شنیده‌اند."
+  },
+  {
+   "t": 1796488394.0,
+   "tx": "🇺🇸⚡️ — اف‌بی‌آی هشدار داد که «عوامل تهدید» از حداقل اکتبر ۲۰۲۶ از هوش مصنوعی برای انجام حملات سایبری تا حد زیادی خودکار علیه سازمان‌های دولتی، مجریان قانون و زیرساخت‌های حیاتی در سراسر جهان بهره‌برداری می‌کنند.\n\nمهاجمان از چارچوب ARTEX و سایر ابزارها برای اسکن سریع شبکه‌ها، آزمایش اعتبارنامه‌ها و سرقت داده‌های حساس استفاده می‌کنند."
   }
  ],
  "signals": [
