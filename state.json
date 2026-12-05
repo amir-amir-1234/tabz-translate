@@ -1000,7 +1000,8 @@
     "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
     "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
     "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
-    "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html"
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
+    "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html"
    ]
   },
   "Treasury": {
@@ -1351,7 +1352,7 @@
  ],
  "usage": {
   "date": "2026-12-05",
-  "requests": 20
+  "requests": 21
  },
  "flip": 6295,
  "quote_n": 3176,
@@ -1758,11 +1759,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796360749.9431663,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1796364661.2463493,
    "s": 4,
