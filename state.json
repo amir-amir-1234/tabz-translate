@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137267
+   "last_id": 137268
   },
   "TelNews_Magazine": {
    "last_id": 105161
   },
   "NE_WG": {
-   "last_id": 120549
+   "last_id": 120550
   }
  },
  "fails": {},
@@ -1001,7 +1001,8 @@
     "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
     "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
     "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
-    "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html"
+    "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+    "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html"
    ]
   },
   "Treasury": {
@@ -1407,7 +1408,7 @@
  ],
  "usage": {
   "date": "2026-12-05",
-  "requests": 90
+  "requests": 91
  },
  "flip": 6339,
  "quote_n": 3189,
