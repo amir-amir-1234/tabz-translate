@@ -7,10 +7,10 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137285
+   "last_id": 137286
   },
   "TelNews_Magazine": {
-   "last_id": 105181
+   "last_id": 105182
   },
   "NE_WG": {
    "last_id": 120572
@@ -1109,11 +1109,6 @@
  },
  "recent": [
   {
-   "t": 1796466839.0,
-   "n": "mi6 chief blaise metreweli on ai a year ago i said that control of technology was shifting from states to corporations with power shifting to individuals and even algorithms for all its incredible life enhancing potential it is clear that ai is also being used to accelerate conflict and drive mistrust",
-   "fa": "🇬🇧⚡️ — رئیس ام‌آی۶، بلِیز متروولی، درباره هوش مصنوعی: یک سال پیش گفتم که کنترل فناوری از دولت‌ها به شرکت‌ها در حال انتقال است و قدرت به افراد و حتی الگوریتم‌ها منتقل می‌شود. با وجود تمام پتانسیل‌های شگفت‌انگیز بهبود زندگی، واضح است که هوش مصنوعی همچنین برای تسریع درگیری و ایجاد بی‌اعتمادی مورد استفاده قرار می‌گیرد."
-  },
-  {
    "t": 1796466961.0,
    "n": "mi6 chief blaise metreweli on ai with many partners mi6 is also tracking emerging potentially catastrophic risks where ai might accelerate access to or the development of chemical biological or autonomous weapons attacks on cni and the cryptography which underpins our economy we re tracking too the unprecedented leaps in capability with imminent recursive self improvement we must have the mechanis",
    "fa": "🇬🇧⚡️ — رئیس ام‌آی۶، بلِیز متروولی، درباره هوش مصنوعی: با شرکای زیادی، ام‌آی۶ همچنین در حال رصد خطرات نوظهور و بالقوه فاجعه‌باری است که در آن‌ها هوش مصنوعی ممکن است دسترسی به سلاح‌های شیمیایی، بیولوژیکی یا خودمختار یا توسعه آن‌ها، حملات به زیرساخت‌های حیاتی ملی و رمزنگاریِ زیربنای اقتصاد ما را تسریع کند. ما جهش‌های بی‌سابقه در قابلیت‌ها را نیز رصد می‌کنیم. با بهبود خودکارِ قریب‌الوقوع و بازگشتی، ما"
@@ -1407,19 +1402,20 @@
    "t": 1796489033.0,
    "n": "رئیس جمهور پزشکیان به دروغ می گویند اقتصاد ایران ویران شده است و دیگر پولی نداریم",
    "fa": "🇮🇷 رئیس‌جمهور پزشکیان: به‌دروغ می‌گویند اقتصاد ایران ویران شده است و دیگر پولی نداریم"
+  },
+  {
+   "t": 1796489250.0,
+   "n": "جابه جایی شهپاد کورسیر آمریکایی گیر کرده در گل توسط مردم محلی در سواحل جنوبی قشم",
+   "fa": "‼️جابه‌جایی شهپاد کورسیر آمریکایی گیر کرده در گل توسط مردم محلی در سواحل جنوبی قشم"
   }
  ],
  "usage": {
   "date": "2026-12-05",
-  "requests": 132
+  "requests": 133
  },
- "flip": 6375,
+ "flip": 6376,
  "quote_n": 3202,
  "feed": [
-  {
-   "t": 1796448121.0,
-   "tx": "🔄 به‌روزرسانی\n❌قیمت بیت کوین به ۴۴ هزار دلار رسید"
-  },
   {
    "t": 1796448557.0,
    "tx": "⭕️ترامپ: جنگ ایران هیچ تأثیری روی انتخابات به ضرر من نداشت؛ چون نامزد انتخابات نبودم. مردم از خیلی از نامزدها خوششون نمی‌اومد"
@@ -1815,6 +1811,10 @@
   {
    "t": 1796489033.0,
    "tx": "🇮🇷 رئیس‌جمهور پزشکیان:\n\nبه‌دروغ می‌گویند اقتصاد ایران ویران شده است و دیگر پولی نداریم"
+  },
+  {
+   "t": 1796489250.0,
+   "tx": "‼️جابه‌جایی شهپاد کورسیر آمریکایی گیر کرده در گل توسط مردم محلی در سواحل جنوبی قشم"
   }
  ],
  "signals": [
@@ -2507,6 +2507,11 @@
    "t": 1796489157.9899092,
    "s": 3,
    "p": 40
+  },
+  {
+   "t": 1796489462.8631086,
+   "s": 4,
+   "p": 30
   }
  ],
  "risk": {
