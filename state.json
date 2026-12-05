@@ -347,7 +347,8 @@
     "https://www.foxnews.com/world/nayib-bukele-salvadoran-troops-haitian-forces-stormed-coastal-gang-stronghold-sea-raid",
     "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
     "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report",
-    "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts"
+    "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts",
+    "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage"
    ]
   },
   "WSJ": {
@@ -1410,7 +1411,7 @@
  ],
  "usage": {
   "date": "2026-12-05",
-  "requests": 129
+  "requests": 130
  },
  "flip": 6373,
  "quote_n": 3202,
@@ -1817,11 +1818,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796401568.0154476,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1796402168.8145149,
    "s": 5,
