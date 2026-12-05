@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137306
+   "last_id": 137308
   },
   "TelNews_Magazine": {
    "last_id": 105199
@@ -348,7 +348,8 @@
     "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
     "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report",
     "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts",
-    "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage"
+    "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
+    "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base"
    ]
   },
   "WSJ": {
@@ -1411,7 +1412,7 @@
  ],
  "usage": {
   "date": "2026-12-05",
-  "requests": 168
+  "requests": 169
  },
  "flip": 6396,
  "quote_n": 3217,
@@ -1818,11 +1819,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796415676.4171507,
-   "s": 5,
-   "p": 80
-  },
   {
    "t": 1796416859.5922399,
    "s": 3,
