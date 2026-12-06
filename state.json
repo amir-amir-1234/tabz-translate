@@ -10,7 +10,7 @@
    "last_id": 137375
   },
   "TelNews_Magazine": {
-   "last_id": 105255
+   "last_id": 105256
   },
   "NE_WG": {
    "last_id": 120663
@@ -1112,11 +1112,6 @@
  },
  "recent": [
   {
-   "t": 1796541778.0,
-   "n": "iran s civil aviation administration has issued a notam for airspace effective now until january 10 2027 at an altitude of sea level to 10000 feet above the gulf of oman and the northern arabian sea warning of a hazardous situation in the area due to increased military air defense activity and electronic warfare iran s caa specifically warns of an increased risk of misidentification of civilian ai",
-   "fa": "🇮🇷⚡️ — سازمان هواپیمایی کشوری ایران برای حریم هوایی خلیج عمان و شمال دریای عرب از سطح دریا تا ارتفاع ۱۰ هزار پا اطلاعیه هوانوردی (نوتام) صادر کرد و نسبت به وضعیت خطرناک ناشی از افزایش فعالیت‌های نظامی، پدافندی و جنگ الکترونیک هشدار داد. سازمان هواپیمایی کشوری ایران به‌طور مشخص درباره افزایش خطر اشتباه گرفتن هواپیماهای غیرنظامی، افزایش رهگیری‌های نظامی و محدودیت‌ها یا مسدود شدن ناگهانی حریم هوایی ه"
-  },
-  {
    "t": 1796541897.0,
    "n": "secretary of war pete hegseth on iran speaking of islamist terrorists one of the worst of our generation was just executed by firing squad at fort hood the first military firing squad since world war ii justice and we like these comparisons to world war ii back when we won wars",
    "fa": "🇺🇸🇮🇷⚡️ — پیت هگست، وزیر جنگ آمریکا، درباره ایران گفت: درباره تروریست‌های اسلام‌گرا، یکی از بدترین‌های نسل ما همین الان در فورت هود با تیرباران اعدام شد. اولین جوخه آتش نظامی از زمان جنگ جهانی دوم. عدالت. و ما این مقایسه‌ها را با جنگ جهانی دوم دوست داریم، زمانی که ما در جنگ‌ها پیروز می‌شدیم."
@@ -1410,19 +1405,20 @@
    "t": 1796580077.0,
    "n": "ایران خودرو دوباره گرون کرد دنا اپشنال به ۳ میلیارد و ۸۰۰ میلیون تومن رسید",
    "fa": "⭕️ایران خودرو دوباره گرون کرد؛ دنا اپشنال به ۳ میلیارد و ۸۰۰ میلیون تومن رسید."
+  },
+  {
+   "t": 1796580883.0,
+   "n": "ترامپ هرکس به آمریکا حمله کند او را پیدا می کنیم و می کشیم",
+   "fa": "⭕️ترامپ: هرکس به آمریکا حمله کند، او را پیدا می‌کنیم و می‌کشیم"
   }
  ],
  "usage": {
   "date": "2026-12-06",
-  "requests": 109
+  "requests": 110
  },
- "flip": 6454,
+ "flip": 6455,
  "quote_n": 3250,
  "feed": [
-  {
-   "t": 1796493578.0,
-   "tx": "🔴 — 🇮🇷/🇱🇧 خبرنگار: «چرا اینجا اعتراض می‌کنید، مطالبات شما چیست؟»\n\nحامی حزب‌الله: «کریسمس مبارک لبنان!»"
-  },
   {
    "t": 1796494458.0,
    "tx": "⭕️فرمانده نیروی دریایی سپاه:\n\nمطمئن باشید بزودی محاصره رو میشکنیم"
@@ -1818,6 +1814,10 @@
   {
    "t": 1796580077.0,
    "tx": "⭕️ایران خودرو دوباره گرون کرد؛ دنا اپشنال به ۳ میلیارد و ۸۰۰ میلیون تومن رسید."
+  },
+  {
+   "t": 1796580883.0,
+   "tx": "⭕️ترامپ: هرکس به آمریکا حمله کند، او را پیدا می‌کنیم و می‌کشیم"
   }
  ],
  "signals": [
@@ -2305,6 +2305,11 @@
    "t": 1796580359.2835622,
    "s": 3,
    "p": 40
+  },
+  {
+   "t": 1796580955.7192864,
+   "s": 4,
+   "p": 30
   }
  ],
  "risk": {
