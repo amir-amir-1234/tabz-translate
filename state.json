@@ -1016,7 +1016,8 @@
     "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
     "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
     "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
-    "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
+    "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+    "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
    ]
   },
   "Treasury": {
@@ -1119,11 +1120,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796577330.0,
-   "n": "خبرنگار اسرائیلی خطاب به رئیس جمهور اسرائیل اسحق هرتزوگ ساعتی پیش اسحاق هرتزوگ رئیس جمهور دولت اسرائیل تو می توانی نقش ماندگار خود را ایفا کنی و اسرائیل را نجات دهی به آیزنکوت که در تشکیل دولت ناکام مانده است مهلت اضافه نده و مأموریت تشکیل کابینه را به رهبر مردم یهود نخست وزیر بنیامین نتانیاهو واگذار کن",
-   "fa": "🇮🇱 خبرنگار اسرائیلی خطاب به رئیس‌جمهور اسرائیل، اسحق هرتزوگ، ساعتی پیش: “اسحاق هرتزوگ، رئیس‌جمهور دولت اسرائیل، تو می‌توانی نقش ماندگار خود را ایفا کنی و اسرائیل را نجات دهی. به آیزنکوت که در تشکیل دولت ناکام مانده است مهلت اضافه نده و مأموریت تشکیل کابینه را به رهبر مردم یهود، نخست‌وزیر بنیامین نتانیاهو، واگذار کن”."
-  },
   {
    "t": 1796577568.0,
    "n": "fox news reports a pair of u s air force f 16c fighting falcon fighter jets were airborne in the strait of hormuz to counter an ongoing iranian attack in the strait of hormuz and their specific mission was likely to intercept iranian uavs multiple u s senior military officials were initially told that the f 16c was shot down by iranian air defense due to confusion resulting from an irgc navy ascm ",
@@ -1418,19 +1414,20 @@
    "t": 1796598080.0,
    "n": "بن گویر آیزنکوت هیچ مشروعیت یا اختیاری برای تشکیل دولتی که شامل حامیان تروریسم باشد ندارد و ما اجازه چنین کاری را نخواهیم داد و مبارزه خواهیم کرد",
    "fa": "🇮🇱‼️بن‌گویر: آیزنکوت هیچ مشروعیت یا اختیاری برای تشکیل دولتی که شامل حامیان تروریسم باشد، ندارد و ما اجازه چنین کاری را نخواهیم داد و مبارزه خواهیم کرد."
+  },
+  {
+   "t": 1796598931.0,
+   "n": "gadi eisenkot says he is ready to form new government in israel the opposition leader could replace prime minister benjamin netanyahu within days if he can keep a fragile coalition together for a parliamentary vote",
+   "fa": "🔴 گادی آیزنکوت از آمادگی خود برای تشکیل دولت جدید در اسرائیل خبر داد به گزارش نیویورک تایمز این رهبر اپوزیسیون می‌تواند در صورت توانایی برای حفظ یک ائتلاف شکننده جهت رأی‌گیری پارلمانی، ظرف چند روز جایگزین بنیامین نتانیاهو، نخست‌وزیر اسرائیل شود."
   }
  ],
  "usage": {
   "date": "2026-12-06",
-  "requests": 159
+  "requests": 161
  },
- "flip": 6496,
- "quote_n": 3269,
+ "flip": 6497,
+ "quote_n": 3270,
  "feed": [
-  {
-   "t": 1796555507.0,
-   "tx": "🇹🇷🇺🇸هاکان فیدان، وزیر امور خارجه ترکیه، گفت:\n\n«همه ما دوستان آمریکا هستیم و به روابط نظامی و دفاعی بسیار خوبی با این کشور نیاز داریم.\n\nبا این حال، نباید تمام بار مسئولیت را بر دوش آمریکا بگذاریم و اجازه دهیم این کشور به‌تنهایی برای منطقه ما برنامه‌ریزی راهبردی کند.\n\nما باید راهبرد اساسی خودمان را داشته باشیم و بر همان مبنا با آمریکا همکاری کنیم.»"
-  },
   {
    "t": 1796555540.0,
    "tx": "🇮🇷🌊 محمدجواد ظریف، وزیر امور خارجه پیشین ایران، درباره نام خلیج فارس گفت:\n\n💢«من این منطقه را «منطقه هرمز» می‌نامم؛ یا اگر بخواهید، خلیج فارس و دریای عمان.برای جلوگیری از هرگونه اختلاف میان خودمان، بیایید آن را «منطقه هرمز» بنامیم.»"
@@ -1826,6 +1823,10 @@
   {
    "t": 1796598080.0,
    "tx": "🇮🇱‼️بن‌گویر: آیزنکوت هیچ مشروعیت یا اختیاری برای تشکیل دولتی که شامل حامیان تروریسم باشد، ندارد و ما اجازه چنین کاری را نخواهیم داد و مبارزه خواهیم کرد."
+  },
+  {
+   "t": 1796598931.0,
+   "tx": "🔴 گادی آیزنکوت از آمادگی خود برای تشکیل دولت جدید در اسرائیل خبر داد\n\nبه گزارش نیویورک تایمز این رهبر اپوزیسیون می‌تواند در صورت توانایی برای حفظ یک ائتلاف شکننده جهت رأی‌گیری پارلمانی، ظرف چند روز جایگزین بنیامین نتانیاهو، نخست‌وزیر اسرائیل شود."
   }
  ],
  "signals": [
@@ -2443,6 +2444,11 @@
    "t": 1796598359.69764,
    "s": 4,
    "p": 35
+  },
+  {
+   "t": 1796599255.9160023,
+   "s": 4,
+   "p": 45
   }
  ],
  "risk": {
