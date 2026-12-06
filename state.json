@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112421
+   "last_id": 112423
   },
   "khabarfouri": {
    "last_id": 569949
@@ -1112,11 +1112,6 @@
  },
  "recent": [
   {
-   "t": 1796541897.0,
-   "n": "secretary of war pete hegseth on iran speaking of islamist terrorists one of the worst of our generation was just executed by firing squad at fort hood the first military firing squad since world war ii justice and we like these comparisons to world war ii back when we won wars",
-   "fa": "🇺🇸🇮🇷⚡️ — پیت هگست، وزیر جنگ آمریکا، درباره ایران گفت: درباره تروریست‌های اسلام‌گرا، یکی از بدترین‌های نسل ما همین الان در فورت هود با تیرباران اعدام شد. اولین جوخه آتش نظامی از زمان جنگ جهانی دوم. عدالت. و ما این مقایسه‌ها را با جنگ جهانی دوم دوست داریم، زمانی که ما در جنگ‌ها پیروز می‌شدیم."
-  },
-  {
    "t": 1796542645.0,
    "n": "acting navy secretary hung cao on iran it does take a toll and it takes a toll on the navy every month that we stay out at sea it s an extra week of maintenance however we have an obligation to protect this country and our interests as well and we will work around it to make sure our ships are ready",
    "fa": "🇺🇸🇮🇷⚡️ — هانگ کائو، سرپرست وزارت نیروی دریایی آمریکا درباره ایران: این وضعیت فشار زیادی وارد می‌کند و به نیروی دریایی لطمه می‌زند. هر ماهی که در دریا می‌مانیم، یک هفته تعمیرات اضافه نیاز دارد. با این حال، ما وظیفه داریم از این کشور و منافع خود محافظت کنیم و برای اطمینان از آمادگی کشتی‌هایمان تلاش خواهیم کرد."
@@ -1410,19 +1405,20 @@
    "t": 1796580883.0,
    "n": "ترامپ هرکس به آمریکا حمله کند او را پیدا می کنیم و می کشیم",
    "fa": "⭕️ترامپ: هرکس به آمریکا حمله کند، او را پیدا می‌کنیم و می‌کشیم"
+  },
+  {
+   "t": 1796581424.0,
+   "n": "president trump via truth social we don t need a little rate cut we need a giant one so that the money made can be used to pay down debt not more and more interest accumulation the fed must act quickly time is of the essence",
+   "fa": "🇺🇸⚡️ — رئیس‌جمهور ترامپ در پلتفرم سوشال تروث: ما به یک کاهش نرخ بهره کوچک نیاز نداریم، ما به یک کاهش بزرگ نیاز داریم تا پول به دست آمده برای بازپرداخت بدهی استفاده شود، نه انباشت سودهای بیشتر و بیشتر. فدرال رزرو باید سریعاً اقدام کند. وقت تنگ است!"
   }
  ],
  "usage": {
   "date": "2026-12-06",
-  "requests": 111
+  "requests": 113
  },
- "flip": 6455,
+ "flip": 6456,
  "quote_n": 3250,
  "feed": [
-  {
-   "t": 1796494458.0,
-   "tx": "⭕️فرمانده نیروی دریایی سپاه:\n\nمطمئن باشید بزودی محاصره رو میشکنیم"
-  },
   {
    "t": 1796494497.0,
    "tx": "🚨باراک راوید: ارتش آمریکا قصد دارد به برخی مناطق جنوب ایران حمله کند"
@@ -1818,6 +1814,10 @@
   {
    "t": 1796580883.0,
    "tx": "⭕️ترامپ: هرکس به آمریکا حمله کند، او را پیدا می‌کنیم و می‌کشیم"
+  },
+  {
+   "t": 1796581424.0,
+   "tx": "🇺🇸⚡️ — رئیس‌جمهور ترامپ در پلتفرم سوشال تروث:\nما به یک کاهش نرخ بهره کوچک نیاز نداریم، ما به یک کاهش بزرگ نیاز داریم تا پول به دست آمده برای بازپرداخت بدهی استفاده شود، نه انباشت سودهای بیشتر و بیشتر.\n\nفدرال رزرو باید سریعاً اقدام کند. وقت تنگ است!"
   }
  ],
  "signals": [
