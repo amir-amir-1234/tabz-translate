@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137387
+   "last_id": 137388
   },
   "TelNews_Magazine": {
    "last_id": 105271
@@ -351,7 +351,8 @@
     "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
     "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
     "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline",
-    "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition"
+    "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition",
+    "https://www.foxnews.com/world/22-year-old-surfer-killed-suspected-shark-attack-australian-beach-searchers-find-broken-board"
    ]
   },
   "WSJ": {
@@ -1117,11 +1118,6 @@
  },
  "recent": [
   {
-   "t": 1796568964.0,
-   "n": "مخبر نه جنگ و نه تحریم ها هیچکدوم نمیتونن پیشرفت ایران به سمت قله رو متوقف کنن",
-   "fa": "⭕️مخبر: نه جنگ و نه تحریم‌ها، هیچکدوم نمیتونن پیشرفت ایران به سمت قله رو متوقف کنن"
-  },
-  {
    "t": 1796570002.0,
    "n": "سنتکام ناو آبی خاکی ماکین آیلند وارد منطقه شد",
    "fa": "⭕️سنتکام: ناو آبی خاکی ماکین آیلند وارد منطقه شد"
@@ -1415,19 +1411,20 @@
    "t": 1796590898.0,
    "n": "germany s president frank walter steinmeier israel and germany our friendship will live on and i will remain a friend of israel the country and its wonderful people will always be dear to me",
    "fa": "🇩🇪🇮🇱⚡️ — فرانک والتر اشتاین‌مایر، رئیس‌جمهور آلمان: اسرائیل و آلمان، دوستی ما زنده خواهد ماند و من دوست اسرائیل باقی خواهم ماند. این کشور و مردم فوق‌العاده‌اش همیشه برای من عزیز خواهند بود."
+  },
+  {
+   "t": 1796591407.0,
+   "n": "نیروی دریایی بریتانیا از یک حادثه امنیتی دریایی مرتبط با یک تانکر حامل گاز مایع و نیروهای نظامی خبر داد",
+   "fa": "🚨نیروی دریایی بریتانیا از یک حادثه امنیتی دریایی مرتبط با یک تانکر حامل گاز مایع و نیروهای نظامی خبر داد."
   }
  ],
  "usage": {
   "date": "2026-12-06",
-  "requests": 139
+  "requests": 140
  },
  "flip": 6482,
  "quote_n": 3267,
  "feed": [
-  {
-   "t": 1796538541.0,
-   "tx": "⭕️هگست:\n\nاسلام‌گرایان با شلیک گلوله، اژدر یا موشک‌های تاماهاوک کشته می‌شوند. درست مانند جنگ جهانی دوم، اکنون برای پیروزی می‌جنگیم و در این نبرد هیچ محدودیتی برای خود قائل نیستیم"
-  },
   {
    "t": 1796540322.0,
    "tx": "🇺🇸🇮🇷🚨مخابرهٔ کد اضطراری توسط اف-۱۶ آمریکایی بر فراز امارات\n\n〰️یک فروند جنگنده اف-۱۶ فالکون نیروی هوایی آمریکا با شناسه پروازی «VR41» ساعاتی پیش در حال پرواز بر فراز منطقه شارجه امارات متحده عربی، کد اضطراری ۷۷۰۰ را مخابره کرد.\n\n〰️مخابرهٔ کد اضطراری ۷۷۰۰ به معنای وجود یک وضعیت اضطراری و فوری است که نیاز به فرود دارد."
@@ -1823,6 +1820,10 @@
   {
    "t": 1796590898.0,
    "tx": "🇩🇪🇮🇱⚡️ — فرانک والتر اشتاین‌مایر، رئیس‌جمهور آلمان:\nاسرائیل و آلمان، دوستی ما زنده خواهد ماند و من دوست اسرائیل باقی خواهم ماند.\n\nاین کشور و مردم فوق‌العاده‌اش همیشه برای من عزیز خواهند بود."
+  },
+  {
+   "t": 1796591407.0,
+   "tx": "🚨نیروی دریایی بریتانیا از یک حادثه امنیتی دریایی مرتبط با یک تانکر حامل گاز مایع و نیروهای نظامی خبر داد."
   }
  ],
  "signals": [
@@ -2420,6 +2421,11 @@
    "t": 1796591171.5394554,
    "s": 3,
    "p": 30
+  },
+  {
+   "t": 1796591457.1487892,
+   "s": 4,
+   "p": 40
   }
  ],
  "risk": {
