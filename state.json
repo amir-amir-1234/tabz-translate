@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112397
+   "last_id": 112401
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,7 +10,7 @@
    "last_id": 137335
   },
   "TelNews_Magazine": {
-   "last_id": 105212
+   "last_id": 105213
   },
   "NE_WG": {
    "last_id": 120620
@@ -1267,7 +1267,7 @@
  ],
  "usage": {
   "date": "2026-12-06",
-  "requests": 27
+  "requests": 28
  },
  "flip": 6417,
  "quote_n": 3230,
@@ -2352,14 +2352,14 @@
  ],
  "risk": {
   "base": 70,
-  "ts": 1796540481.0618386,
+  "ts": 1796545861.8225925,
   "attack": false,
   "decay": false,
-  "n": 134,
-  "raw": 69.5,
+  "n": 135,
+  "raw": 66.3,
   "shares": {
    "1": 1,
-   "2": 12,
+   "2": 11,
    "3": 25,
    "4": 53,
    "5": 10
