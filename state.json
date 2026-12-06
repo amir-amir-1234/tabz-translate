@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137384
+   "last_id": 137385
   },
   "TelNews_Magazine": {
    "last_id": 105269
@@ -1012,7 +1012,8 @@
     "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
     "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
     "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
-    "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister"
+    "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+    "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
    ]
   },
   "Treasury": {
@@ -1418,7 +1419,7 @@
  ],
  "usage": {
   "date": "2026-12-06",
-  "requests": 133
+  "requests": 134
  },
  "flip": 6474,
  "quote_n": 3265,
@@ -1825,11 +1826,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796502951.8608398,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1796504149.3380325,
    "s": 3,
