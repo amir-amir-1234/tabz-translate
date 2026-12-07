@@ -10,7 +10,7 @@
    "last_id": 137401
   },
   "TelNews_Magazine": {
-   "last_id": 105277
+   "last_id": 105278
   },
   "NE_WG": {
    "last_id": 120692
@@ -1123,11 +1123,6 @@
  },
  "recent": [
   {
-   "t": 1796580883.0,
-   "n": "ترامپ هرکس به آمریکا حمله کند او را پیدا می کنیم و می کشیم",
-   "fa": "⭕️ترامپ: هرکس به آمریکا حمله کند، او را پیدا می‌کنیم و می‌کشیم"
-  },
-  {
    "t": 1796581424.0,
    "n": "president trump via truth social we don t need a little rate cut we need a giant one so that the money made can be used to pay down debt not more and more interest accumulation the fed must act quickly time is of the essence",
    "fa": "🇺🇸⚡️ — رئیس‌جمهور ترامپ در پلتفرم سوشال تروث: ما به یک کاهش نرخ بهره کوچک نیاز نداریم، ما به یک کاهش بزرگ نیاز داریم تا پول به دست آمده برای بازپرداخت بدهی استفاده شود، نه انباشت سودهای بیشتر و بیشتر. فدرال رزرو باید سریعاً اقدام کند. وقت تنگ است!"
@@ -1425,7 +1420,7 @@
  ],
  "usage": {
   "date": "2026-12-07",
-  "requests": 9
+  "requests": 10
  },
  "flip": 6501,
  "quote_n": 3272,
