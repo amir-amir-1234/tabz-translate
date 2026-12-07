@@ -13,7 +13,7 @@
    "last_id": 105316
   },
   "NE_WG": {
-   "last_id": 120744
+   "last_id": 120745
   }
  },
  "fails": {},
@@ -1123,7 +1123,8 @@
     "https://ofac.treasury.gov/recent-actions/20261119",
     "https://ofac.treasury.gov/recent-actions/20261120",
     "https://ofac.treasury.gov/recent-actions/20261123",
-    "https://ofac.treasury.gov/recent-actions/20261202"
+    "https://ofac.treasury.gov/recent-actions/20261202",
+    "https://ofac.treasury.gov/recent-actions/20261207"
    ]
   }
  },
@@ -1431,7 +1432,7 @@
  ],
  "usage": {
   "date": "2026-12-07",
-  "requests": 136
+  "requests": 138
  },
  "flip": 6559,
  "quote_n": 3294,
