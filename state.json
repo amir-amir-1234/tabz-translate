@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137428
+   "last_id": 137430
   },
   "TelNews_Magazine": {
    "last_id": 105305
   },
   "NE_WG": {
-   "last_id": 120722
+   "last_id": 120723
   }
  },
  "fails": {},
@@ -356,7 +356,8 @@
     "https://www.foxnews.com/world/iran-warns-civilian-planes-could-mistaken-military-aircraft-new-missile-debuts",
     "https://www.foxnews.com/world/cia-chief-warns-irans-irgc-could-oust-mojtaba-khamenei-army-clerics-rally-behind-him",
     "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
-    "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub"
+    "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub",
+    "https://www.foxnews.com/world/search-malaysia-airlines-jet-restarts-12-years-after-airliner-disappeared-239-board"
    ]
   },
   "WSJ": {
@@ -1359,7 +1360,7 @@
  ],
  "usage": {
   "date": "2026-12-07",
-  "requests": 83
+  "requests": 84
  },
  "flip": 6540,
  "quote_n": 3289,
@@ -1766,16 +1767,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796560865.2252247,
-   "s": 4,
-   "p": 35
-  },
-  {
-   "t": 1796560870.5181935,
-   "s": 3,
-   "p": 20
-  },
   {
    "t": 1796561750.5077374,
    "s": 4,
