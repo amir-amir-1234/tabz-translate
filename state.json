@@ -10,7 +10,7 @@
    "last_id": 137409
   },
   "TelNews_Magazine": {
-   "last_id": 105288
+   "last_id": 105289
   },
   "NE_WG": {
    "last_id": 120698
@@ -1123,26 +1123,6 @@
  },
  "recent": [
   {
-   "t": 1796589979.0,
-   "n": "islamic republic of iran air defense force announces intercepting a u s air force mqm 170 outlaw reconnaissance uav south of qeshm island causing it to crash into the ocean",
-   "fa": "🇮🇷❌🇺🇸 — پدافند هوایی ارتش جمهوری اسلامی ایران از رهگیری و سرنگونی یک فروند پهپاد شناسایی MQM-170 Outlaw نیروی هوایی ایالات متحده در جنوب جزیره قشم و سقوط آن به داخل دریا خبر داد."
-  },
-  {
-   "t": 1796589989.0,
-   "n": "تنش ها میان ارتش لبنان و هواداران حزب الله در جاده اصلی فرودگاه بیروت همچنان رو به افزایش است",
-   "fa": "🏴🇱🇧❌تنش‌ها میان ارتش لبنان و هواداران حزب‌الله در جاده اصلی فرودگاه بیروت همچنان رو به افزایش است."
-  },
-  {
-   "t": 1796590142.0,
-   "n": "pentagon spokesman sean parnell announced that the department of war will replace the term friendly fire with incorrect targeting to describe incidents in which u s or allied forces are mistakenly targeted by friendly units",
-   "fa": "🇺🇸⚡️ — شان پارنل، سخنگوی پنتاگون اعلام کرد که وزارت جنگ اصطلاح «آتش خودی» را با «هدف‌گیری نادرست» جایگزین خواهد کرد تا حوادثی را توصیف کند که در آن نیروهای آمریکایی یا متحد به اشتباه توسط واحدهای خودی هدف قرار می‌گیرند."
-  },
-  {
-   "t": 1796590233.0,
-   "n": "israel s gadi eisenkot while we extended our hand and were willing to wait others chose to stall for time and weave conspiracies conspiracies aimed at tearing israeli society apart undermining democracy conducting a campaign of delegitimization against parts of israeli society and dragging israel into another election an election that would most likely produce the same results but allow a caretake",
-   "fa": "🇮🇱⚡️ — گادی آیزنکوت، از مقام‌های ارشد اسرائیل: در حالی که ما دست خود را دراز کردیم و مایل به صبر بودیم، دیگران ترجیح دادند وقت‌کشی کنند و توطئه ببافند. توطئه‌هایی با هدف از هم پاشیدن جامعه اسرائیل، تضعیف دموکراسی، انجام کمپین مشروعیت‌زدایی علیه بخش‌هایی از جامعه اسرائیل، و کشاندن اسرائیل به انتخاباتی دیگر. انتخاباتی که احتمالاً همان نتایج را به بار خواهد آورد اما به یک دولت موقت که اعتماد مردم را "
-  },
-  {
    "t": 1796590245.0,
    "n": "عراقچی نتانیاهو کوچک تر از آن است که بخواهد خواهان سقوط نظام ایران باشد",
    "fa": "⭕️عراقچی : نتانیاهو کوچک‌تر از آن است که بخواهد خواهان سقوط نظام ایران باشد"
@@ -1752,11 +1732,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796546757.608548,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1796547673.1861992,
    "s": 3,
