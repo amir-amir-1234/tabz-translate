@@ -1019,7 +1019,8 @@
     "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
     "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
     "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-    "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
+    "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+    "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html"
    ]
   },
   "Treasury": {
@@ -1296,19 +1297,20 @@
    "t": 1796635901.0,
    "n": "سازمان بورس مژده به مردم ایران سود سهام عدالت تا آخر ماه پرداخت می شود",
    "fa": "⭕️سازمان بورس: مژده به مردم ایران، سود سهام‌عدالت تا آخر ماه پرداخت می‌شود"
+  },
+  {
+   "t": 1796637310.0,
+   "n": "the deadly business of fishing in yemen since iran backed houthis took control of the bab al mandab strait every trip to sea has become a gamble for fishermen in the port city of aden even if they return without being shot at there s no guarantee anyone can afford their catch",
+   "fa": "🔴 خطر مرگبار صید ماهی در یمن و چالش‌های صیادان در تنگه باب‌المندب به گزارش نیویورک تایمز از زمان تسلط حوثی‌های تحت حمایت ایران بر تنگه باب‌المندب، هر بار رفتن به دریا برای صیادان در شهر بندری عدن به یک قمار تبدیل شده است. حتی اگر آن‌ها بدون اینکه به سمتشان تیراندازی شود بازگردند، هیچ تضمینی وجود ندارد که کسی بتواند هزینه صید آن‌ها را بپردازد."
   }
  ],
  "usage": {
   "date": "2026-12-07",
-  "requests": 38
+  "requests": 41
  },
- "flip": 6520,
- "quote_n": 3278,
+ "flip": 6521,
+ "quote_n": 3279,
  "feed": [
-  {
-   "t": 1796571653.0,
-   "tx": "🇩🇪🇺🇸🇮🇷رئیس‌جمهور آلمان: برجام می‌توانست مانع جنگ شود\n\nاشتاین‌مایر با اشاره به تجربه توافق هسته‌ای گفت اگر به برجام فرصت داده می‌شد، جنگ کنونی قابل اجتناب بود."
-  },
   {
    "t": 1796572409.0,
    "tx": "🇺🇸❌〰️🇮🇷 درحال حاضر دو ناو هواپیمابر جورج بوش و روزولت و دو ناو آبی خاکی باکستر و ماکین آیلند در خاورمیانه مستقر هستند"
@@ -1704,6 +1706,10 @@
   {
    "t": 1796635901.0,
    "tx": "⭕️سازمان بورس:\n\nمژده به مردم ایران، سود سهام‌عدالت تا آخر ماه پرداخت می‌شود"
+  },
+  {
+   "t": 1796637310.0,
+   "tx": "🔴 خطر مرگبار صید ماهی در یمن و چالش‌های صیادان در تنگه باب‌المندب\n\nبه گزارش نیویورک تایمز از زمان تسلط حوثی‌های تحت حمایت ایران بر تنگه باب‌المندب، هر بار رفتن به دریا برای صیادان در شهر بندری عدن به یک قمار تبدیل شده است. حتی اگر آن‌ها بدون اینکه به سمتشان تیراندازی شود بازگردند، هیچ تضمینی وجود ندارد که کسی بتواند هزینه صید آن‌ها را بپردازد."
   }
  ],
  "signals": [
@@ -2356,6 +2362,11 @@
    "t": 1796636159.7037697,
    "s": 3,
    "p": 30
+  },
+  {
+   "t": 1796637676.6641994,
+   "s": 4,
+   "p": 40
   }
  ],
  "risk": {
