@@ -1020,7 +1020,8 @@
     "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
     "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
     "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
-    "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html"
+    "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+    "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
    ]
   },
   "Treasury": {
@@ -1301,7 +1302,7 @@
  ],
  "usage": {
   "date": "2026-12-07",
-  "requests": 42
+  "requests": 43
  },
  "flip": 6522,
  "quote_n": 3280,
