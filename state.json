@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112586
+   "last_id": 112587
   },
   "khabarfouri": {
    "last_id": 569949
@@ -1453,7 +1453,7 @@
  ],
  "usage": {
   "date": "2026-12-08",
-  "requests": 290
+  "requests": 291
  },
  "flip": 6761,
  "quote_n": 3384,
@@ -2617,12 +2617,12 @@
   }
  ],
  "risk": {
-  "base": 64,
-  "ts": 1796770566.5871615,
+  "base": 67,
+  "ts": 1796772669.1035943,
   "attack": false,
   "decay": false,
-  "n": 150,
-  "raw": 60.3,
+  "n": 151,
+  "raw": 61.8,
   "shares": {
    "1": 1,
    "2": 3,
