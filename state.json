@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112526
+   "last_id": 112528
   },
   "khabarfouri": {
    "last_id": 569949
@@ -1138,11 +1138,6 @@
  },
  "recent": [
   {
-   "t": 1796671477.0,
-   "n": "iranian foreign minister abbas araghchi every time we communicated they interpreted it in another way they used it as a kind of propaganda against us that look iranians are calling us every day iranians are begging for negotiations for a deal so we decided to stop communicating with them directly everything through the mediators",
-   "fa": "🇮🇷🇺🇸⚡️ — وزیر امور خارجه ایران، عباس عراقچی: هر بار که ارتباط برقرار کردیم، آن‌ها آن را به شکل دیگری تعبیر کردند. آن‌ها از آن به عنوان نوعی تبلیغات علیه ما استفاده کردند که «نگاه کنید، ایرانی‌ها هر روز با ما تماس می‌گیرند. ایرانی‌ها التماس مذاکره و توافق می‌کنند.» بنابراین تصمیم گرفتیم ارتباط مستقیم با آن‌ها را متوقف کنیم. همه‌چیز از طریق میانجی‌ها انجام می‌شود."
-  },
-  {
    "t": 1796671547.0,
    "n": "tucker carlson other than president trump who do you believe is influencing american decisions on iran do you have any idea iran s fm araghchi i have some ideas but i prefer not to talk about this in this place",
    "fa": "🇮🇷🇺🇸⚡️ — تاکر کارلسون: به جز رئیس‌جمهور ترامپ، چه کسی به نظر شما بر تصمیمات آمریکا درباره ایران تأثیر می‌گذارد؟ آیا تصوری دارید؟ عراقچی، وزیر خارجه ایران: من تصوراتی دارم، اما ترجیح می‌دهم در این مورد در این مکان صحبت نکنم."
@@ -1440,7 +1435,7 @@
  ],
  "usage": {
   "date": "2026-12-08",
-  "requests": 34
+  "requests": 35
  },
  "flip": 6652,
  "quote_n": 3329,
