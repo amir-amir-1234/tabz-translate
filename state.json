@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137595
+   "last_id": 137596
   },
   "TelNews_Magazine": {
    "last_id": 105418
@@ -368,7 +368,8 @@
     "https://www.foxnews.com/world/british-spy-chief-under-scrutiny-over-report-she-fears-far-right-more-than-islamist-terrorism",
     "https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor",
     "https://www.foxnews.com/world/us-israel-question-un-official-urging-gaza-rebuilding-without-saying-hamas-must-disarm",
-    "https://www.foxnews.com/world/india-touts-advanced-stage-trade-talks-us-new-threat-25-tariff-looms"
+    "https://www.foxnews.com/world/india-touts-advanced-stage-trade-talks-us-new-threat-25-tariff-looms",
+    "https://www.foxnews.com/world/nato-ally-digs-cold-war-style-trenches-russia-border-fears-war-2028-mount"
    ]
   },
   "WSJ": {
@@ -1451,7 +1452,7 @@
  ],
  "usage": {
   "date": "2026-12-08",
-  "requests": 268
+  "requests": 269
  },
  "flip": 6753,
  "quote_n": 3380,
