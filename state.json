@@ -364,7 +364,8 @@
     "https://www.foxnews.com/world/nigerian-president-warned-unpredictable-trump-g20-attacks-christians-mount",
     "https://www.foxnews.com/world/heart-stopping-video-captures-gym-owner-narrowly-escaping-car-crashing-through-storefront-glass",
     "https://www.foxnews.com/world/south-africa-scrambles-restore-operations-major-port-cyberattack-terminals",
-    "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes"
+    "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes",
+    "https://www.foxnews.com/world/british-spy-chief-under-scrutiny-over-report-she-fears-far-right-more-than-islamist-terrorism"
    ]
   },
   "WSJ": {
@@ -1346,7 +1347,7 @@
  ],
  "usage": {
   "date": "2026-12-08",
-  "requests": 69
+  "requests": 70
  },
  "flip": 6669,
  "quote_n": 3340,
@@ -1753,16 +1754,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796641575.4417608,
-   "s": 3,
-   "p": 30
-  },
-  {
-   "t": 1796641578.885054,
-   "s": 4,
-   "p": 60
-  },
   {
    "t": 1796641866.8042734,
    "s": 3,
