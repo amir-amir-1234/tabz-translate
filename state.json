@@ -1032,7 +1032,8 @@
     "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
     "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
     "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
-    "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html"
+    "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+    "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html"
    ]
   },
   "Treasury": {
@@ -1350,7 +1351,7 @@
  ],
  "usage": {
   "date": "2026-12-08",
-  "requests": 65
+  "requests": 67
  },
  "flip": 6669,
  "quote_n": 3340,
@@ -1757,11 +1758,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796640356.2700987,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1796640656.4360201,
    "s": 3,
