@@ -1,19 +1,19 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112520
+   "last_id": 112522
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137514
+   "last_id": 137515
   },
   "TelNews_Magazine": {
-   "last_id": 105355
+   "last_id": 105356
   },
   "NE_WG": {
-   "last_id": 120832
+   "last_id": 120833
   }
  },
  "fails": {},
@@ -1138,11 +1138,6 @@
  },
  "recent": [
   {
-   "t": 1796671045.0,
-   "n": "around 90 minutes ago a u s strike was conducted against an ascm launcher at bandar e jask port coastal southern iran",
-   "fa": "🇺🇸❌🇮🇷 — حدود ۹۰ دقیقه پیش، یک حمله ایالات متحده علیه یک پرتابگر موشک کروز ضدکشتی در بندر جاسک، واقع در سواحل جنوبی ایران انجام شد."
-  },
-  {
    "t": 1796671339.0,
    "n": "iranian foreign minister abbas araghchi we don t care about israeli internal politics netanyahu is a criminal he should be held accountable for the killing of 80 000 people in gaza at least 10 000 people in iran in two wars and many other people around us only in the past two or three years",
    "fa": "🇮🇷🇮🇱⚡️ — وزیر امور خارجه ایران، عباس عراقچی: ما به سیاست داخلی اسرائیل اهمیتی نمی‌دهیم. نتانیاهو یک جنایتکار است. او باید در قبال کشته شدن ۸۰,۰۰۰ نفر در غزه، حداقل ۱۰,۰۰۰ نفر در ایران در جریان دو جنگ، و بسیاری افراد دیگر در اطراف ما تنها در دو یا سه سال گذشته پاسخگو باشد."
@@ -1436,19 +1431,20 @@
    "t": 1796712439.0,
    "n": "palantir co founder peter thiel has in private pledged financial support for vice president jd vance if he runs for president in 2028 cnn reports",
    "fa": "🇺🇸⚡️ — به گزارش CNN، پیتر تیل، هم‌بنیان‌گذار پالانتیر، در محافل خصوصی متعهد به حمایت مالی از جی‌دی ونس، معاون رئیس‌جمهور، در صورت نامزدی در انتخابات ریاست‌جمهوری ۲۰۲۸ شده است."
+  },
+  {
+   "t": 1796712834.0,
+   "n": "chuck schumer on iran the war is a disgrace plain and simple we weren t under threat this illegal war was of choice naively started clumsily led congress has the power to end trump s blunder in iran starting january 3rd we will use it",
+   "fa": "🔄 به‌روزرسانی 🇺🇸🇮🇷⚡️ — چاک شومر درباره ایران: این جنگ یک رسوایی است، ساده و صریح. ما تحت تهدید نبودیم. این جنگ غیرقانونی انتخابی بود که ساده‌لوحانه آغاز شد و ناشیانه هدایت شد. کنگره از ۳ ژانویه قدرت پایان دادن به اشتباه ترامپ در ایران را دارد. ما از آن استفاده خواهیم کرد!"
   }
  ],
  "usage": {
   "date": "2026-12-08",
-  "requests": 27
+  "requests": 29
  },
  "flip": 6650,
  "quote_n": 3328,
  "feed": [
-  {
-   "t": 1796662201.0,
-   "tx": "🏴🇱🇧💢ارتش لبنان در مرکز بیروت مستقر شده است تا بر تحرکات حامیان حزب‌الله نظارت کند و امنیت این منطقه را تأمین کند."
-  },
   {
    "t": 1796662734.0,
    "tx": "🏴🇱🇧💢کاروان حزب‌الله به بزرگراه زیاد الرحبانی رسیده است و در مسیر فرودگاه بین‌المللی بیروت در حرکت است."
@@ -1844,6 +1840,10 @@
   {
    "t": 1796712439.0,
    "tx": "🇺🇸⚡️ — به گزارش CNN، پیتر تیل، هم‌بنیان‌گذار پالانتیر، در محافل خصوصی متعهد به حمایت مالی از جی‌دی ونس، معاون رئیس‌جمهور، در صورت نامزدی در انتخابات ریاست‌جمهوری ۲۰۲۸ شده است."
+  },
+  {
+   "t": 1796712834.0,
+   "tx": "🔄 به‌روزرسانی\n🇺🇸🇮🇷⚡️ — چاک شومر درباره ایران:\nاین جنگ یک رسوایی است، ساده و صریح. ما تحت تهدید نبودیم. این جنگ غیرقانونی انتخابی بود که ساده‌لوحانه آغاز شد و ناشیانه هدایت شد.\n\nکنگره از ۳ ژانویه قدرت پایان دادن به اشتباه ترامپ در ایران را دارد. ما از آن استفاده خواهیم کرد!"
   }
  ],
  "signals": [
@@ -2706,20 +2706,25 @@
    "t": 1796710861.8973272,
    "s": 4,
    "p": 45
+  },
+  {
+   "t": 1796712970.7202363,
+   "s": 4,
+   "p": 60
   }
  ],
  "risk": {
-  "base": 49,
-  "ts": 1796707862.407765,
+  "base": 51,
+  "ts": 1796712973.7239616,
   "attack": false,
   "decay": false,
-  "n": 169,
-  "raw": 50.2,
+  "n": 171,
+  "raw": 51.1,
   "shares": {
    "1": 2,
    "2": 6,
-   "3": 28,
-   "4": 56,
+   "3": 27,
+   "4": 57,
    "5": 7
   }
  },
