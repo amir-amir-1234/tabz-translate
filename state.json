@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137540
+   "last_id": 137541
   },
   "TelNews_Magazine": {
    "last_id": 105382
   },
   "NE_WG": {
-   "last_id": 120862
+   "last_id": 120863
   }
  },
  "fails": {},
@@ -365,12 +365,12 @@
     "https://www.foxnews.com/world/heart-stopping-video-captures-gym-owner-narrowly-escaping-car-crashing-through-storefront-glass",
     "https://www.foxnews.com/world/south-africa-scrambles-restore-operations-major-port-cyberattack-terminals",
     "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes",
-    "https://www.foxnews.com/world/british-spy-chief-under-scrutiny-over-report-she-fears-far-right-more-than-islamist-terrorism"
+    "https://www.foxnews.com/world/british-spy-chief-under-scrutiny-over-report-she-fears-far-right-more-than-islamist-terrorism",
+    "https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor"
    ]
   },
   "WSJ": {
    "seen": [
-    "WP-WSJ-0004054049",
     "WP-WSJ-0004055867",
     "WP-WSJ-0004038043",
     "WP-WSJ-0004055939",
@@ -769,7 +769,8 @@
     "WP-WSJ-0004122264",
     "WP-WSJ-0004119758",
     "WP-WSJ-0004123037",
-    "WP-WSJ-0004123308"
+    "WP-WSJ-0004123308",
+    "WP-WSJ-0004122698"
    ]
   },
   "NYT": {
@@ -1143,16 +1144,6 @@
  },
  "recent": [
   {
-   "t": 1796710183.0,
-   "n": "reporter if the fed raises interest rates how will you respond trump unhappily",
-   "fa": "🇺🇸⚡️ — خبرنگار: اگر فدرال رزرو نرخ بهره را افزایش دهد، چگونه واکنش نشان خواهید داد؟ ترامپ: با ناراحتی."
-  },
-  {
-   "t": 1796710795.0,
-   "n": "سخنگوی سپاه آمادگی ما در رزم زمینی بیش از سایر حوزه هاست بی صبرانه منتظر اشتباه دشمن در سواحل و جزایر ایران هستیم",
-   "fa": "🎬سخنگوی سپاه: آمادگی ما در رزم زمینی بیش از سایر حوزه‌هاست؛ بی‌صبرانه منتظر اشتباه دشمن در سواحل و جزایر ایران هستیم."
-  },
-  {
    "t": 1796712439.0,
    "n": "palantir co founder peter thiel has in private pledged financial support for vice president jd vance if he runs for president in 2028 cnn reports",
    "fa": "🇺🇸⚡️ — به گزارش CNN، پیتر تیل، هم‌بنیان‌گذار پالانتیر، در محافل خصوصی متعهد به حمایت مالی از جی‌دی ونس، معاون رئیس‌جمهور، در صورت نامزدی در انتخابات ریاست‌جمهوری ۲۰۲۸ شده است."
@@ -1441,23 +1432,25 @@
    "t": 1796738801.0,
    "n": "خط فقر در ایران به 120میلیون تومان رسید",
    "fa": "⭕️خط فقر در ایران به 120میلیون تومان رسید"
+  },
+  {
+   "t": 1796739120.0,
+   "n": "oil prices rebound as traders weigh middle east shipping risks supply outlook oil prices rebounded with brent crude climbing back above 90 a barrel as traders weighed continued threats to energy shipments from the middle east against expectations of a growing global supply surplus",
+   "fa": "⭕️ بازگشت قیمت نفت به روند صعودی با ارزیابی ریسک‌های کشتیرانی در خاورمیانه به گزارش وال‌استریت ژورنال قیمت نفت پس از ارزیابی تهدیدهای مداوم علیه محموله‌های انرژی در خاورمیانه در برابر انتظارات مربوط به افزایش مازاد عرضه جهانی، دوباره افزایش یافت و نفت برنت بار دیگر به بالای ۹۰ دلار در هر بشکه صعود کرد."
+  },
+  {
+   "t": 1796739137.0,
+   "n": "طبق آمارهای جدید اکثریت مردم ایران بی دین شدن و دیگه اکثریت جمعیت ایرانو مسلمون تشکیل نمیده چون بیشتر متولدین 1376 تا 1391 دیگه به اسلام اعتقاد ندارن",
+   "fa": "💢طبق آمارهای جدید اکثریت مردم ایران بی‌دین شدن و دیگه اکثریت جمعیت ایرانو مسلمون تشکیل نمیده. چون بیشتر متولدین 1376 تا 1391 دیگه به اسلام اعتقاد ندارن."
   }
  ],
  "usage": {
   "date": "2026-12-08",
-  "requests": 114
+  "requests": 116
  },
- "flip": 6689,
- "quote_n": 3352,
+ "flip": 6691,
+ "quote_n": 3353,
  "feed": [
-  {
-   "t": 1796674249.0,
-   "tx": "💢سقوط قیمت نفت برنت به کانال 80 دلار\n\nنفت آمریکا هم به 81 دلار رسید."
-  },
-  {
-   "t": 1796674262.0,
-   "tx": "⭕️کارشناس صداوسیما: ایران موشکی تولید کرده است که هیچ پدافندی قابلیت رهگیری آن را ندارد"
-  },
   {
    "t": 1796675184.0,
    "tx": "🇸🇾🇮🇷 نماینده سوریه در سازمان ملل، ابراهیم اولابی، درباره ایران:\n\n💢«آن‌ها برخلاف ادعای سخنگویشان، از مردم سوریه حمایت نکردند. آن‌ها ماشین‌های کشتار بسیاری را علیه مردم سوریه به کار گرفتند و در ویرانی‌هایی که بر این کشور تحمیل شد، نقش داشتند.»"
@@ -1849,6 +1842,14 @@
   {
    "t": 1796738801.0,
    "tx": "⭕️خط فقر در ایران به 120میلیون تومان رسید"
+  },
+  {
+   "t": 1796739120.0,
+   "tx": "⭕️ بازگشت قیمت نفت به روند صعودی با ارزیابی ریسک‌های کشتیرانی در خاورمیانه\n\nبه گزارش وال‌استریت ژورنال قیمت نفت پس از ارزیابی تهدیدهای مداوم علیه محموله‌های انرژی در خاورمیانه در برابر انتظارات مربوط به افزایش مازاد عرضه جهانی، دوباره افزایش یافت و نفت برنت بار دیگر به بالای ۹۰ دلار در هر بشکه صعود کرد."
+  },
+  {
+   "t": 1796739137.0,
+   "tx": "💢طبق آمارهای جدید اکثریت مردم ایران بی‌دین شدن و دیگه اکثریت جمعیت ایرانو مسلمون تشکیل نمیده.\n\nچون بیشتر متولدین 1376 تا 1391 دیگه به اسلام اعتقاد ندارن."
   }
  ],
  "signals": [
@@ -2716,6 +2717,16 @@
    "t": 1796739064.7415788,
    "s": 3,
    "p": 50
+  },
+  {
+   "t": 1796739359.81294,
+   "s": 4,
+   "p": 40
+  },
+  {
+   "t": 1796739363.8555336,
+   "s": 3,
+   "p": 20
   }
  ],
  "risk": {
