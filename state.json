@@ -7,10 +7,10 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137556
+   "last_id": 137557
   },
   "TelNews_Magazine": {
-   "last_id": 105393
+   "last_id": 105394
   },
   "NE_WG": {
    "last_id": 120878
@@ -1146,11 +1146,6 @@
  },
  "recent": [
   {
-   "t": 1796726136.0,
-   "n": "chinese chip smugglers are increasingly using the uk france germany and denmark as alternative hubs to acquire advanced nvidia ai chips following washington s crackdown on illicit semiconductor shipments through southeast asia ft reports the european supply channels have proven less reliable and have lower capacity exacerbating china s shortage of advanced ai processors meanwhile beijing has restr",
-   "fa": "🇨🇳🇪🇺⚡️ — به گزارش فایننشال تایمز، قاچاقچیان تراشه چینی فزاینده‌ای از کشورهای بریتانیا، فرانسه، آلمان و دانمارک به عنوان هاب‌های جایگزین برای تهیه تراشه‌های پیشرفته هوش مصنوعی انویدیا پس از سرکوب واشنگتن بر محموله‌های غیرقانونی نیمه‌هادی از طریق آسیای جنوب شرقی استفاده می‌کنند. کانال‌های عرضه اروپایی کمتر قابل اعتماد بوده و ظرفیت کمتری دارند که کمبود تراشه‌های پیشرفته هوش مصنوعی در چین را تشدید کرد"
-  },
-  {
    "t": 1796726490.0,
    "n": "the u s federal reserve is expected to raise interest rates by 25 basis points on wednesday with a growing number of officials favoring further hikes wsj reports core inflation which excludes volatile food and energy prices reached an annualized rate of 3 6 over the three months through october some economists and investors warn that the anticipated rate hike and further monetary tightening could ",
    "fa": "🇺🇸⚡️ — به گزارش وال‌استریت ژورنال، انتظار می‌رود فدرال رزرو ایالات متحده در روز چهارشنبه نرخ بهره را ۲۵ واحد پایه افزایش دهد و شمار رو به رشدی از مقامات از افزایش‌های بیشتر حمایت می‌کنند. تورم هسته‌ای، با احتساب قیمت‌های بی‌ثبات مواد غذایی و انرژی، در سه ماه منتهی به اکتبر به نرخ سالانه ۳.۶ درصد رسید. برخی اقتصاددانان و سرمایه‌گذاران هشدار می‌دهند که افزایش پیش‌بینی‌شده نرخ بهره و انقباض بیشتر پول"
@@ -1444,19 +1439,20 @@
    "t": 1796746608.0,
    "n": "islamic republic of iran navy announces a few hours ago an oil tanker violating iranian regulations struck a naval mine east of the strait of hormuz the tanker is now reportedly immobilized",
    "fa": "🇮🇷⚡️ — نیروی دریایی جمهوری اسلامی ایران ساعاتی پیش اعلام کرد که یک نفتکش ناقض قوانین ایران در شرق تنگه هرمز «با یک مین دریایی برخورد کرد». گزارش شده است که این نفتکش اکنون متوقف شده است."
+  },
+  {
+   "t": 1796747232.0,
+   "n": "منابع عربی ایران به حزب الله دستور داده است تا برای جنگ داخلی در لبنان آماده شود",
+   "fa": "⭕️منابع عربی: ایران به حزب‌الله دستور داده است تا برای جنگ داخلی در لبنان آماده شود."
   }
  ],
  "usage": {
   "date": "2026-12-08",
-  "requests": 188
+  "requests": 190
  },
- "flip": 6712,
- "quote_n": 3362,
+ "flip": 6713,
+ "quote_n": 3363,
  "feed": [
-  {
-   "t": 1796683915.0,
-   "tx": "🇺🇸🇮🇷🚨خبرگزاری CNN: فرمانده سنتکام در روز های گذشته به ستاد خود دستور داد سناریوهای مختلفی را برای جنگ با ایران آماده کنند."
-  },
   {
    "t": 1796698800.0,
    "tx": "🔴 جذب نفتکش‌های سایه به بازار رسمی نفت به دلیل پاداش‌های کلان در تنگه هرمز\n\nبه گزارش وال‌استریت ژورنال پاداش‌های کلان مالی برای به جان خریدن خطر در تنگه هرمز، کشتی‌های قدیمی‌تری را که زمانی نفت تحریم‌شده را جابه‌جا می‌کردند، ترغیب می‌کند تا وارد فعالیت‌های قانونی شوند."
@@ -1852,6 +1848,10 @@
   {
    "t": 1796746608.0,
    "tx": "🇮🇷⚡️ — نیروی دریایی جمهوری اسلامی ایران ساعاتی پیش اعلام کرد که یک نفتکش ناقض قوانین ایران در شرق تنگه هرمز «با یک مین دریایی برخورد کرد». گزارش شده است که این نفتکش اکنون متوقف شده است."
+  },
+  {
+   "t": 1796747232.0,
+   "tx": "⭕️منابع عربی:\n\nایران به حزب‌الله دستور داده است تا برای جنگ داخلی در لبنان آماده شود."
   }
  ],
  "signals": [
@@ -2749,6 +2749,11 @@
    "t": 1796746862.5144525,
    "s": 4,
    "p": 70
+  },
+  {
+   "t": 1796747480.3625197,
+   "s": 4,
+   "p": 60
   }
  ],
  "risk": {
