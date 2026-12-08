@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112553
+   "last_id": 112554
   },
   "khabarfouri": {
    "last_id": 569949
@@ -16,9 +16,7 @@
    "last_id": 120868
   }
  },
- "fails": {
-  "tabzlive/112554": 1
- },
+ "fails": {},
  "web": {
   "Fox News": {
    "seen": [
@@ -1449,7 +1447,7 @@
  ],
  "usage": {
   "date": "2026-12-08",
-  "requests": 171
+  "requests": 172
  },
  "flip": 6707,
  "quote_n": 3356,
