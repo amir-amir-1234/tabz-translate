@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137685
+   "last_id": 137686
   },
   "TelNews_Magazine": {
    "last_id": 105487
   },
   "NE_WG": {
-   "last_id": 121043
+   "last_id": 121044
   }
  },
  "fails": {},
@@ -1122,7 +1122,8 @@
     "https://home.treasury.gov/news/press-releases/sb0705/",
     "https://home.treasury.gov/news/press-releases/sb0706/",
     "https://home.treasury.gov/news/press-releases/sb0707/",
-    "https://home.treasury.gov/news/press-releases/sb0708/"
+    "https://home.treasury.gov/news/press-releases/sb0708/",
+    "https://home.treasury.gov/news/press-releases/sb0709/"
    ]
   },
   "OFAC": {
@@ -1468,7 +1469,7 @@
  ],
  "usage": {
   "date": "2026-12-09",
-  "requests": 206
+  "requests": 207
  },
  "flip": 6890,
  "quote_n": 3429,
@@ -1875,11 +1876,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796761869.6231012,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1796762478.7952547,
    "s": 4,
