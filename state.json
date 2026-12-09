@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137632
+   "last_id": 137633
   },
   "TelNews_Magazine": {
-   "last_id": 105446
+   "last_id": 105447
   },
   "NE_WG": {
-   "last_id": 120970
+   "last_id": 120971
   }
  },
  "fails": {},
@@ -1405,7 +1405,7 @@
  ],
  "usage": {
   "date": "2026-12-09",
-  "requests": 75
+  "requests": 77
  },
  "flip": 6801,
  "quote_n": 3397,
@@ -2614,12 +2614,12 @@
   }
  ],
  "risk": {
-  "base": 54,
-  "ts": 1796811067.6288989,
+  "base": 55,
+  "ts": 1796815883.963975,
   "attack": false,
   "decay": false,
-  "n": 152,
-  "raw": 53.6,
+  "n": 159,
+  "raw": 54.2,
   "shares": {
    "1": 1,
    "2": 3,
