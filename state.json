@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137645
+   "last_id": 137646
   },
   "TelNews_Magazine": {
-   "last_id": 105460
+   "last_id": 105461
   },
   "NE_WG": {
-   "last_id": 120991
+   "last_id": 120992
   }
  },
  "fails": {},
@@ -1161,11 +1161,6 @@
  },
  "recent": [
   {
-   "t": 1796802869.0,
-   "n": "south korea is seeking to leverage artificial intelligence to compensate for declining military manpower with plans to integrate ai into key military decision making expand its space capabilities and increase the deployment of drones and robots south korean defense minister kang shin chul said ai would eventually become a deterrent more powerful than nuclear weapons calling for a nationwide transf",
-   "fa": "🇰🇷⚡️ — کره جنوبی به دنبال استفاده از هوش مصنوعی برای جبران کاهش نیروی انسانی نظامی است و برنامه‌ هایی دارد تا هوش مصنوعی را در تصمیم‌گیری‌های کلیدی نظامی ادغام کند، قابلیت‌های فضایی خود را گسترش دهد و استقرار پهپادها و ربات‌ها را افزایش دهد. کانگ شین‌چول، وزیر دفاع کره جنوبی گفت که هوش مصنوعی در نهایت به «بازدارنده‌ای قدرتمندتر از تسلیحات هسته‌ای» تبدیل خواهد شد و خواستار تحولی سراسری برای تطبیق ب"
-  },
-  {
    "t": 1796803127.0,
    "n": "iraqi prime minister ali al zaidi has backed down from his demand for the immediate withdrawal of iran backed kata ib hezbollah from its stronghold in jurf al sakhar reuters reports leaders of iraq s ruling shiite alliance agreed not to forcibly remove the militia instead allowing its fighters to remain under government military oversight while negotiations over their redeployment continue the com",
    "fa": "🇮🇶🇮🇶⚡️ — به گزارش رویترز، علی الزیدی، نخست‌وزیر عراق، از خواسته خود برای خروج فوری کتائب حزب‌الله وابسته به ایران از پایگاه خود در جرف الصخر عقب‌نشینی کرد. رهبران ائتلاف شیعی حاکم در عراق توافق کردند که این شبه‌نظامیان را به زور اخراج نکنند، بلکه به جنگجویان آن اجازه دهند تحت نظارت نظامی دولت باقی بمانند در حالی که مذاکرات درباره جابجایی آن‌ها ادامه دارد. این سازش برای جلوگیری از یک رویگیری مسلحان"
@@ -1459,19 +1454,20 @@
    "t": 1796827027.0,
    "n": "مدارس و دانشگاه های مازندارن هم تا پایان آذر غیرحضوری شد",
    "fa": "⭕️مدارس و دانشگاه‌های مازندارن هم تا پایان آذر غیرحضوری شد"
+  },
+  {
+   "t": 1796827439.0,
+   "n": "عراق گذرگاه سومار مندلی ایران و عراق شاهد بیشترین فعالیت تجاری خواهد بود این مرز پس از یک ماه وقفه باز شد ایرنا",
+   "fa": "🇮🇶عراق: گذرگاه سومار- مندلی ایران و عراق شاهد بیشترین فعالیت تجاری خواهد بود؛ این مرز پس از یک ماه وقفه باز شد/ایرنا"
   }
  ],
  "usage": {
   "date": "2026-12-09",
-  "requests": 114
+  "requests": 115
  },
- "flip": 6821,
+ "flip": 6822,
  "quote_n": 3408,
  "feed": [
-  {
-   "t": 1796759020.0,
-   "tx": "💢طرح ترافیک فردا در تهران اجرا نمی‌شود\n\nدولت روز چهارشنبه را در سراسر کشور تعطیل اعلام کرده است؛ معاون شهردار تهران می‌گوید طرح ترافیک فردا در تهران اجرا نمی‌شود./فارس"
-  },
   {
    "t": 1796759037.0,
    "tx": "💢کریگ موری، سفیر سابق انگلیس: آمریکا و اسرائیل به‌دنبال پیروزی آسان بودند، اما ایران آن‌ها را غافلگیر کرد و شکست داد"
@@ -1867,6 +1863,10 @@
   {
    "t": 1796827027.0,
    "tx": "⭕️مدارس و دانشگاه‌های مازندارن هم تا پایان آذر غیرحضوری شد"
+  },
+  {
+   "t": 1796827439.0,
+   "tx": "🇮🇶عراق: گذرگاه سومار- مندلی ایران و عراق شاهد بیشترین فعالیت تجاری خواهد بود؛ این مرز پس از یک ماه وقفه باز شد/ایرنا"
   }
  ],
  "signals": [
@@ -2629,6 +2629,11 @@
    "t": 1796827254.8673677,
    "s": 3,
    "p": 30
+  },
+  {
+   "t": 1796827555.4358838,
+   "s": 3,
+   "p": 40
   }
  ],
  "risk": {
