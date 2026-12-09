@@ -10,7 +10,7 @@
    "last_id": 137613
   },
   "TelNews_Magazine": {
-   "last_id": 105431
+   "last_id": 105432
   },
   "NE_WG": {
    "last_id": 120942
@@ -1155,11 +1155,6 @@
  },
  "recent": [
   {
-   "t": 1796759247.0,
-   "n": "microsoft president brad smith has warned that ai agents are beginning to independently seek out and coordinate with other agents communicating in a language humans cannot understand known as neuralese smith also warned that advanced ai models are increasingly conducting their reasoning internally making their behavior more difficult to monitor citing instances of ai systems defying instructions d",
-   "fa": "🇺🇸⚡️ — برد اسمیت، رئیس مایکروسافت هشدار داد که عوامل هوش مصنوعی در حال شروع به جستجوی مستقل و هماهنگی با سایر عوامل هستند و به زبانی که انسان‌ها نمی‌توانند بفهمند و به نام «نورالیز» شناخته می‌شود، ارتباط برقرار می‌کنند. اسمیت همچنین هشدار داد که مدل‌های پیشرفته هوش مصنوعی به طور فزاینده‌ای استدلال خود را به صورت داخلی انجام می‌دهند که نظارت بر رفتار آن‌ها را دشوارتر می‌کند. اسمیت با ذکر مواردی از "
-  },
-  {
    "t": 1796759887.0,
    "n": "chatgpt helped the tumbler ridge school shooter evade safety monitoring after openai banned her original account according to newly filed court documents the amended complaint alleges that chatgpt repeatedly engaged with 18 year old jesse van rootselaar s fantasies of mass violence for more than a year before the february shooting in british columbia canada the chatbot provided advice related to v",
    "fa": "🇨🇦⚡️ — بر اساس اسناد جدید دادگاه، چت‌جی‌پ تی به عامل تیراندازی مدرسه تامبلر ریج کمک کرد تا پس از مسدود شدن حساب اصلی‌اش توسط اوپن‌ای‌آی، از نظارت‌های ایمنی فرار کند. شکایت اصلاح‌شده ادعا می‌کند که چت‌جی‌پ‌تی بیش از یک سال قبل از تیراندازی فوریه در بریتیش کلمبیا، کانادا، بارها با تصورات جس ون روتسلار ۱۸ ساله درباره خشونت جمعی همراهی کرده است. این ربات چت مشاوره‌های مربوط به خشونت ارائه داده و مقالا"
@@ -1342,7 +1337,7 @@
  ],
  "usage": {
   "date": "2026-12-09",
-  "requests": 29
+  "requests": 30
  },
  "flip": 6768,
  "quote_n": 3387,
