@@ -10,7 +10,7 @@
    "last_id": 137631
   },
   "TelNews_Magazine": {
-   "last_id": 105445
+   "last_id": 105446
   },
   "NE_WG": {
    "last_id": 120969
@@ -1158,11 +1158,6 @@
  },
  "recent": [
   {
-   "t": 1796771456.0,
-   "n": "a projectile has hit the landmark skyscraper kingdom tower in riyadh sending a plume of smoke into the sky afp reports this comes after the houthis ansarallah issued an evacuation warning for the skyscraper",
-   "fa": "🇾🇪❌🇸🇦 — به گزارش خبرگزاری فرانسه، یک پرتابه به آسمان‌خراش نمادین «برج المملکه» در ریاض اصابت کرده و ستونی از دود را به آسمان فرستاده است. این رویداد پس از آن رخ می‌دهد که حوثی‌ها (انصارالله) نسبت به تخلیه این آسمان‌خراش هشدار صادر کرده بودند."
-  },
-  {
    "t": 1796773087.0,
    "n": "us targets iranian oil network tied to zelenskyy foe who accused kyiv of serving uncle sam the u s treasury announced sweeping sanctions tuesday against an international oil shipping network tied to a former ukrainian politician who once advocated closer ties with russia and accused ukraine s leaders of bowing to washington the move comes as washington seeks to continue to choke off a key source o",
    "fa": "🚨 اعلام تحریم‌های تازه آمریکا علیه شبکه حمل‌ونقل نفت مرتبط با ایران و ویکتور بارانسکی به گزارش فاکس نیوز وزارت خزانه‌داری آمریکا روز سه‌شنبه تحریم‌های گسترده‌ای را علیه یک شبکه بین‌المللی حمل‌ونقل نفت مرتبط با یک سیاستمدار سابق اوکراینی که زمانی از روابط نزدیک‌تر با روسیه حمایت می‌کرد و رهبران اوکراین را به سرسپردگی در برابر واشنگتن متهم کرده بود، اعلام کرد. این اقدام در حالی صورت می‌گیرد که واشنگ"
@@ -1400,7 +1395,7 @@
  ],
  "usage": {
   "date": "2026-12-09",
-  "requests": 72
+  "requests": 73
  },
  "flip": 6799,
  "quote_n": 3397,
