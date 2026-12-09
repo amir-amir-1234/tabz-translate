@@ -371,7 +371,8 @@
     "https://www.foxnews.com/world/india-touts-advanced-stage-trade-talks-us-new-threat-25-tariff-looms",
     "https://www.foxnews.com/world/nato-ally-digs-cold-war-style-trenches-russia-border-fears-war-2028-mount",
     "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately",
-    "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam"
+    "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam",
+    "https://www.foxnews.com/world/us-australia-conduct-secretive-hypersonic-missile-tests-china-expands-military-might"
    ]
   },
   "WSJ": {
@@ -1454,7 +1455,7 @@
  ],
  "usage": {
   "date": "2026-12-09",
-  "requests": 3
+  "requests": 4
  },
  "flip": 6762,
  "quote_n": 3385,
