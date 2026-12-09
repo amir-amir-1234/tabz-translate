@@ -374,7 +374,8 @@
     "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam",
     "https://www.foxnews.com/world/us-australia-conduct-secretive-hypersonic-missile-tests-china-expands-military-might",
     "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
-    "https://www.foxnews.com/world/exclusive-irans-secret-power-brokers-face-ticking-clock-uprising-threat-looms-trump-pressure"
+    "https://www.foxnews.com/world/exclusive-irans-secret-power-brokers-face-ticking-clock-uprising-threat-looms-trump-pressure",
+    "https://www.foxnews.com/world/afghanistan-strikes-hit-pakistani-spy-agency-facility-deadly-mine-attack"
    ]
   },
   "WSJ": {
@@ -1864,11 +1865,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796735147.656175,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1796735455.6320894,
    "s": 4,
