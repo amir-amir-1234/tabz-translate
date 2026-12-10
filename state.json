@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137809
+   "last_id": 137810
   },
   "TelNews_Magazine": {
    "last_id": 105593
@@ -1077,7 +1077,8 @@
     "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
     "https://www.nytimes.com/2026/12/10/world/middleeast/read-gadi-eisenkots-speech-to-israels-parliament.html",
     "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
-    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/here-are-some-of-the-challenges-eisenkots-minority-government-will-face"
+    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/here-are-some-of-the-challenges-eisenkots-minority-government-will-face",
+    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister"
    ]
   },
   "Treasury": {
@@ -1189,11 +1190,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796927383.0,
-   "n": "the u s air force has restricted access to its flagship software delivery platform platform one after an ai company discovered chinese made code within some of its programs reuters reports this marks the second time in two months that the air force has limited access to a major it program over cybersecurity concerns",
-   "fa": "🇺🇸🇨🇳⚡️ — رویترز گزارش داد، نیروی هوایی ایالات متحده پس از کشف کدهای ساخت چین در برخی از برنامه‌های خود توسط یک شرکت هوش مصنوعی، دسترسی به پلتفرم تحویل نرم‌افزار اصلی خود یعنی پلتفرم وان را محدود کرد. این دومین بار در دو ماه گذشته است که نیروی هوایی به دلیل نگرانی‌های امنیت سایبری، دسترسی به یک برنامه بزرگ فناوری اطلاعات را محدود می‌کند."
-  },
   {
    "t": 1796927481.0,
    "n": "نتانیاهو رهبر اپوزیسیون اسرائیل شد",
@@ -1488,19 +1484,20 @@
    "t": 1796939842.0,
    "n": "دولت جدید اسرائیل عکس یادگاری گرفت",
    "fa": "🇮🇱دولت جدید اسرائیل عکس یادگاری گرفت!"
+  },
+  {
+   "t": 1796940227.0,
+   "n": "netanyahu is no longer israel s leader his campaign to return has already started benjam",
+   "fa": "⭕️ بنیامین نتانیاهو دیگر رهبر اسرائیل نیست اما کارزار بازگشت او آغاز شده است به گزارش نیویورک تایمز بنیامین نتانیاهو دیگر رهبر اسرائیل نیست و کارزار او برای بازگشت به قدرت از هم اکنون آغاز شده است."
   }
  ],
  "usage": {
   "date": "2026-12-10",
-  "requests": 296
+  "requests": 298
  },
- "flip": 7075,
- "quote_n": 3504,
+ "flip": 7076,
+ "quote_n": 3505,
  "feed": [
-  {
-   "t": 1796917541.0,
-   "tx": "🇮🇱〰️جلسه لیکود با رهبری نتانیاهو در کنست"
-  },
   {
    "t": 1796917585.0,
    "tx": "🔄 به‌روزرسانی\n🇮🇱🚨نتانیاهو، پیش از مراسم تحلیف دولت گادی آیزنکوت، از سمت خود کناره‌گیری کرد!"
@@ -1896,6 +1893,10 @@
   {
    "t": 1796939842.0,
    "tx": "🇮🇱دولت جدید اسرائیل عکس یادگاری گرفت!"
+  },
+  {
+   "t": 1796940227.0,
+   "tx": "⭕️ بنیامین نتانیاهو دیگر رهبر اسرائیل نیست اما کارزار بازگشت او آغاز شده است\n\nبه گزارش نیویورک تایمز بنیامین نتانیاهو دیگر رهبر اسرائیل نیست و کارزار او برای بازگشت به قدرت از هم اکنون آغاز شده است."
   }
  ],
  "signals": [
@@ -2881,6 +2882,11 @@
   },
   {
    "t": 1796940072.330211,
+   "s": 3,
+   "p": 30
+  },
+  {
+   "t": 1796940667.9214096,
    "s": 3,
    "p": 30
   }
