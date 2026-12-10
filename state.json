@@ -382,7 +382,8 @@
     "https://www.foxnews.com/world/us-warns-deadly-somalia-clashes-embolden-terrorists-nato-member-denies-f-16-strikes",
     "https://www.foxnews.com/world/russia-forces-poised-storm-major-ukrainian-city-kyiv-mocks-fake-war-claims",
     "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
-    "https://www.foxnews.com/world/zelenskyy-warns-threat-us-soil-russia-eyes-billions-high-speed-combat-drones"
+    "https://www.foxnews.com/world/zelenskyy-warns-threat-us-soil-russia-eyes-billions-high-speed-combat-drones",
+    "https://www.foxnews.com/world/spains-right-wing-party-vows-end-new-citizenship-law-600000-applications-approved"
    ]
   },
   "WSJ": {
@@ -1881,11 +1882,6 @@
  ],
  "signals": [
   {
-   "t": 1796783469.3997817,
-   "s": 4,
-   "p": 75
-  },
-  {
    "t": 1796785556.4684608,
    "s": 4,
    "p": 50
@@ -2707,12 +2703,12 @@
   }
  ],
  "risk": {
-  "base": 56,
-  "ts": 1796865670.0864081,
+  "base": 59,
+  "ts": 1796870147.456771,
   "attack": false,
   "decay": false,
-  "n": 165,
-  "raw": 54.7,
+  "n": 164,
+  "raw": 56.5,
   "shares": {
    "1": 1,
    "2": 3,
