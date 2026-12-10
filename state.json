@@ -1064,7 +1064,8 @@
     "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
     "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
     "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
-    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/a-daunting-challenge-for-eisenkot-is-repairing-ties-with-the-united-states"
+    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/a-daunting-challenge-for-eisenkot-is-repairing-ties-with-the-united-states",
+    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal"
    ]
   },
   "Treasury": {
@@ -1478,7 +1479,7 @@
  ],
  "usage": {
   "date": "2026-12-10",
-  "requests": 106
+  "requests": 107
  },
  "flip": 6965,
  "quote_n": 3451,
@@ -1885,11 +1886,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796823657.6530697,
-   "s": 4,
-   "p": 40
-  },
   {
    "t": 1796823954.3708398,
    "s": 4,
