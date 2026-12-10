@@ -16,7 +16,9 @@
    "last_id": 121079
   }
  },
- "fails": {},
+ "fails": {
+  "tabzlive/112677": 1
+ },
  "web": {
   "Fox News": {
    "seen": [
@@ -1405,7 +1407,7 @@
  ],
  "usage": {
   "date": "2026-12-10",
-  "requests": 35
+  "requests": 39
  },
  "flip": 6929,
  "quote_n": 3441,
