@@ -13,10 +13,12 @@
    "last_id": 105569
   },
   "NE_WG": {
-   "last_id": 121172
+   "last_id": 121173
   }
  },
- "fails": {},
+ "fails": {
+  "tabzlive/112770": 1
+ },
  "web": {
   "Fox News": {
    "seen": [
@@ -1484,7 +1486,7 @@
  ],
  "usage": {
   "date": "2026-12-10",
-  "requests": 252
+  "requests": 253
  },
  "flip": 7035,
  "quote_n": 3479,
