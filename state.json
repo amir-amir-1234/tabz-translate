@@ -1079,7 +1079,8 @@
     "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
     "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/here-are-some-of-the-challenges-eisenkots-minority-government-will-face",
     "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister",
-    "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html"
+    "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers"
    ]
   },
   "Treasury": {
@@ -1192,11 +1193,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796928722.0,
-   "n": "u s treasury secretary scott bessent on iran we ve shown that the world does not need iranian oil under u s guidance and military support our gulf allies have gotten out two billion barrels of crude since the summer the iranians have gotten out zero",
-   "fa": "🇺🇸🇮🇷⚡️ — اسکات بسنت، وزیر خزانه‌داری آمریکا درباره ایران: ما نشان داده‌ایم که جهان نیازی به نفت ایران ندارد. تحت هدایت و حمایت نظامی ایالات متحده، متحدان خلیج فارس ما دو میلیارد بشکه نفت خام بیرون آورده‌اند. از تابستان، ایرانی‌ها صفر [بشکه] بیرون آورده‌اند."
-  },
   {
    "t": 1796928869.0,
    "n": "پوتین آیین زرتشت مادر ادیان جهان است و ایران آن را به دنیا هدیه داد",
@@ -1491,19 +1487,20 @@
    "t": 1796943234.0,
    "n": "iran s irgc navy s maritime strike campaign has continued with several ascm launches taking place from bandar e jask coastal southern iran bandar e jask is the new main irgc navy ascm launch site due to its new focus on stopping ship to ship oil transfers bandar e jask provides a clear shot for anchorages in the eastern united arab emirates that facilitate these transfers in addition to being able",
    "fa": "🇮🇷⚡️ — کمپین حملات دریایی نیروی دریایی سپاه پاسداران ایران ادامه یافته و چندین موشک کروز ضدکشتی از بندر جاسک در جنوب ایران شلیک شده است. بندر جاسک به دلیل تمرکز جدید بر توقف انتقال نفت کشتی به کشتی، به پایگاه اصلی جدید پرتاب موشک‌های ضدکشتی نیروی دریایی سپاه تبدیل شده است. بندر جاسک علاوه بر توانایی پرتاب به سمت تنگه هرمز، دیدی واضح به لنگرگاه‌های امارات متحده عربی در شرق که این انتقال‌ها را تسهیل"
+  },
+  {
+   "t": 1796943605.0,
+   "n": "itamar ben gvir pulled israel to the far right he s out but his influence lingers itamar ben gvir israel s hard line national security minister did not make gains in the national elections and will sit out the next coalition a government without him would be more moderate experts say",
+   "fa": "🔴 تاثیرات خروج ایتامار بن‌گویر از دولت آینده اسرائیل به گزارش نیویورک تایمز ایتامار بن‌گویر، وزیر امنیت ملی تندرو اسرائیل، در انتخابات سراسری نتوانست کرسی‌های بیشتری به دست آورد و در ائتلاف آینده حضور نخواهد داشت. کارشناسان می‌گویند دولتی که بدون او تشکیل شود، میانه‌روتر خواهد بود، اما نفوذ او همچنان پابرجا می‌ماند."
   }
  ],
  "usage": {
   "date": "2026-12-10",
-  "requests": 306
+  "requests": 308
  },
- "flip": 7082,
- "quote_n": 3506,
+ "flip": 7083,
+ "quote_n": 3507,
  "feed": [
-  {
-   "t": 1796919431.0,
-   "tx": "⭕️نتانیاهو: در دولت بعدی هم کارهای شگفت‌انگیزی خواهیم کرد\n\nبه لطف شجاعت سربازان، از جمله پسر گادی (آیزنکوت)، دستاوردهای درخشانی کسب کردیم و امروز همه ما همراه شما هستیم."
-  },
   {
    "t": 1796919493.0,
    "tx": "💢خنده‌های نتانیاهو زمان صحبت ایزنکوت"
@@ -1899,14 +1896,13 @@
   {
    "t": 1796943234.0,
    "tx": "🇮🇷⚡️ — کمپین حملات دریایی نیروی دریایی سپاه پاسداران ایران ادامه یافته و چندین موشک کروز ضدکشتی از بندر جاسک در جنوب ایران شلیک شده است.\n\nبندر جاسک به دلیل تمرکز جدید بر توقف انتقال نفت کشتی به کشتی، به پایگاه اصلی جدید پرتاب موشک‌های ضدکشتی نیروی دریایی سپاه تبدیل شده است. بندر جاسک علاوه بر توانایی پرتاب به سمت تنگه هرمز، دیدی واضح به لنگرگاه‌های امارات متحده عربی در شرق که این انتقال‌ها را تسهیل می‌کنند، فراهم می‌کند."
+  },
+  {
+   "t": 1796943605.0,
+   "tx": "🔴 تاثیرات خروج ایتامار بن‌گویر از دولت آینده اسرائیل\n\nبه گزارش نیویورک تایمز ایتامار بن‌گویر، وزیر امنیت ملی تندرو اسرائیل، در انتخابات سراسری نتوانست کرسی‌های بیشتری به دست آورد و در ائتلاف آینده حضور نخواهد داشت. کارشناسان می‌گویند دولتی که بدون او تشکیل شود، میانه‌روتر خواهد بود، اما نفوذ او همچنان پابرجا می‌ماند."
   }
  ],
  "signals": [
-  {
-   "t": 1796857550.4504542,
-   "s": 4,
-   "p": 30
-  },
   {
    "t": 1796858755.3895805,
    "s": 4,
@@ -2881,6 +2877,11 @@
    "t": 1796943671.7843385,
    "s": 4,
    "p": 65
+  },
+  {
+   "t": 1796944257.335975,
+   "s": 4,
+   "p": 30
   }
  ],
  "risk": {
