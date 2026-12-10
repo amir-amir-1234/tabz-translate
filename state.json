@@ -10,7 +10,7 @@
    "last_id": 137700
   },
   "TelNews_Magazine": {
-   "last_id": 105496
+   "last_id": 105497
   },
   "NE_WG": {
    "last_id": 121067
@@ -1060,7 +1060,8 @@
     "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
     "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
     "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-    "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
+    "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+    "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html"
    ]
   },
   "Treasury": {
@@ -1171,11 +1172,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796840925.0,
-   "n": "سردار کوثری محسن رضایی محاسبه همه جانبه قطع کابل های زیر تنگه هرمز را انجام داده است",
-   "fa": "🇮🇷سردار کوثری: محسن رضایی محاسبه همه جانبه قطع کابل‌های زیر تنگه هرمز را انجام داده است"
-  },
   {
    "t": 1796841332.0,
    "n": "radioactive material in iran poses troubling mystery as trump seeks deal un nuclear chief warns international atomic energy agency iaea director general rafael grossi told fox news digital in an interview tuesday from washington d c that international inspectors lack the access necessary to verify the status of iran s nuclear material despite ongoing efforts to reach a diplomatic agreement we are ",
@@ -1470,19 +1466,20 @@
    "t": 1796871600.0,
    "n": "chinese tech is trying to access nvidia chips in america to skirt export controls chinese tech company executive lydia zhang said she spent a week in silicon valley in late november trying to figure out whether the idea would work",
    "fa": "🔴 تلاش شرکت‌های فناوری چینی برای دسترسی به تراشه‌های انویدیا در آمریکا به گزارش وال‌استریت ژورنال لیدیا ژانگ، مدیر یک شرکت فناوری چینی، گفت که او در اواخر ماه نوامبر یک هفته را در سیلیکون ولی گذرانده تا بررسی کند که آیا این ایده کارساز خواهد بود یا خیر."
+  },
+  {
+   "t": 1796878870.0,
+   "n": "the u s s economic war is driving a medical care crisis in iran iran s medical system was once considered one of the best in the middle east but now war with the united states and israel sanctions and blockades have left it reeling",
+   "fa": "⭕️ بحران در نظام پزشکی ایران به دلیل جنگ و تحریم‌های آمریکا و اسرائیل به گزارش نیویورک تایمز، نظام پزشکی ایران که زمانی یکی از بهترین‌ها در خاورمیانه به شمار می‌رفت، اکنون در پی جنگ با ایالات متحده آمریکا و اسرائیل، تحریم‌ها و محاصره‌ها به شدت آسیب دیده و دچار بحران شده است."
   }
  ],
  "usage": {
   "date": "2026-12-10",
-  "requests": 5
+  "requests": 7
  },
- "flip": 6905,
- "quote_n": 3435,
+ "flip": 6906,
+ "quote_n": 3436,
  "feed": [
-  {
-   "t": 1796829054.0,
-   "tx": "⭕️فردا ساعت ۵ عصر رای گیری پارلمان اسرائیل برای تشکیل دولت آیزنکوت و سوگند رسمی آغاز خواهد شد"
-  },
   {
    "t": 1796829304.0,
    "tx": "🚨 〰️🚨گزارش ها از حمله موشکی ایران به سواحل بندر شارجه، امارات متحده عربی"
@@ -1878,6 +1875,10 @@
   {
    "t": 1796871600.0,
    "tx": "🔴 تلاش شرکت‌های فناوری چینی برای دسترسی به تراشه‌های انویدیا در آمریکا\n\nبه گزارش وال‌استریت ژورنال لیدیا ژانگ، مدیر یک شرکت فناوری چینی، گفت که او در اواخر ماه نوامبر یک هفته را در سیلیکون ولی گذرانده تا بررسی کند که آیا این ایده کارساز خواهد بود یا خیر."
+  },
+  {
+   "t": 1796878870.0,
+   "tx": "⭕️ بحران در نظام پزشکی ایران به دلیل جنگ و تحریم‌های آمریکا و اسرائیل\n\nبه گزارش نیویورک تایمز، نظام پزشکی ایران که زمانی یکی از بهترین‌ها در خاورمیانه به شمار می‌رفت، اکنون در پی جنگ با ایالات متحده آمریکا و اسرائیل، تحریم‌ها و محاصره‌ها به شدت آسیب دیده و دچار بحران شده است."
   }
  ],
  "signals": [
@@ -2693,6 +2694,11 @@
   },
   {
    "t": 1796865667.0833695,
+   "s": 4,
+   "p": 60
+  },
+  {
+   "t": 1796879150.7087524,
    "s": 4,
    "p": 60
   }
