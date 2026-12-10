@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137792
+   "last_id": 137794
   },
   "TelNews_Magazine": {
    "last_id": 105582
   },
   "NE_WG": {
-   "last_id": 121185
+   "last_id": 121187
   }
  },
  "fails": {},
@@ -385,7 +385,8 @@
     "https://www.foxnews.com/world/zelenskyy-warns-threat-us-soil-russia-eyes-billions-high-speed-combat-drones",
     "https://www.foxnews.com/world/spains-right-wing-party-vows-end-new-citizenship-law-600000-applications-approved",
     "https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began",
-    "https://www.foxnews.com/world/huckabee-presses-israel-settler-violence-warns-distorted-figures-democrats-ramp-up-scrutiny"
+    "https://www.foxnews.com/world/huckabee-presses-israel-settler-violence-warns-distorted-figures-democrats-ramp-up-scrutiny",
+    "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister"
    ]
   },
   "WSJ": {
@@ -1487,7 +1488,7 @@
  ],
  "usage": {
   "date": "2026-12-10",
-  "requests": 270
+  "requests": 271
  },
  "flip": 7056,
  "quote_n": 3495,
@@ -1894,16 +1895,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796847360.920914,
-   "s": 3,
-   "p": 30
-  },
-  {
-   "t": 1796847365.608983,
-   "s": 4,
-   "p": 60
-  },
   {
    "t": 1796847658.1524959,
    "s": 3,
