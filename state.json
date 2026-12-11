@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137860
+   "last_id": 137861
   },
   "TelNews_Magazine": {
    "last_id": 105651
@@ -2806,7 +2806,7 @@
  ],
  "risk": {
   "base": 70,
-  "ts": 1797009974.3608391,
+  "ts": 1797010264.9553528,
   "attack": false,
   "decay": false,
   "n": 177,
