@@ -10,7 +10,7 @@
    "last_id": 137815
   },
   "TelNews_Magazine": {
-   "last_id": 105594
+   "last_id": 105595
   },
   "NE_WG": {
    "last_id": 121211
@@ -1503,7 +1503,7 @@
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 42
+  "requests": 43
  },
  "flip": 7092,
  "quote_n": 3513,
@@ -2918,11 +2918,11 @@
  ],
  "risk": {
   "base": 70,
-  "ts": 1796956266.9174614,
+  "ts": 1796967061.7119274,
   "attack": false,
   "decay": false,
-  "n": 197,
-  "raw": 66.4,
+  "n": 201,
+  "raw": 64.9,
   "shares": {
    "1": 1,
    "2": 0,
