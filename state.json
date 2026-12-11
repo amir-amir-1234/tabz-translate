@@ -10,7 +10,7 @@
    "last_id": 137836
   },
   "TelNews_Magazine": {
-   "last_id": 105625
+   "last_id": 105626
   },
   "NE_WG": {
    "last_id": 121236
@@ -1091,7 +1091,8 @@
     "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
     "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
     "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
-    "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
+    "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+    "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html"
    ]
   },
   "Treasury": {
@@ -1448,19 +1449,20 @@
    "t": 1796988361.0,
    "n": "امام جمعه تهران دشمن مثل چهارپا در گل مانده و هرچه تلاش می کند بدبخت تر می شود",
    "fa": "⭕️امام جمعه تهران: دشمن مثل چهارپا در گل مانده و هرچه تلاش می‌کند بدبخت‌تر می‌شود"
+  },
+  {
+   "t": 1796989060.0,
+   "n": "آغاز توزیع نفت در حومه بجنورد",
+   "fa": "⭕️آغاز توزیع نفت در حومه بجنورد"
   }
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 97
+  "requests": 98
  },
- "flip": 7123,
+ "flip": 7124,
  "quote_n": 3527,
  "feed": [
-  {
-   "t": 1796931061.0,
-   "tx": "⭕️اسکات بسنت:\n\nده‌ها نفر در سراسر جهان مشغول ردیابی منابع مالی ایران، بانکداران و ناوگان سایه نفتی آن هستند."
-  },
   {
    "t": 1796931315.0,
    "tx": "🏴🇱🇧💢وضعیت بیروت پایتخت لبنان"
@@ -1856,14 +1858,13 @@
   {
    "t": 1796988361.0,
    "tx": "⭕️امام جمعه تهران: دشمن مثل چهارپا در گل مانده و هرچه تلاش می‌کند بدبخت‌تر می‌شود"
+  },
+  {
+   "t": 1796989060.0,
+   "tx": "⭕️آغاز توزیع نفت در حومه بجنورد"
   }
  ],
  "signals": [
-  {
-   "t": 1796902558.3552914,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1796902853.435496,
    "s": 5,
@@ -2851,6 +2852,11 @@
   },
   {
    "t": 1796988663.824405,
+   "s": 3,
+   "p": 30
+  },
+  {
+   "t": 1796989259.793428,
    "s": 3,
    "p": 30
   }
