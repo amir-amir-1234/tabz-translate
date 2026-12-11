@@ -387,7 +387,8 @@
     "https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began",
     "https://www.foxnews.com/world/huckabee-presses-israel-settler-violence-warns-distorted-figures-democrats-ramp-up-scrutiny",
     "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
-    "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup"
+    "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
+    "https://www.foxnews.com/world/trump-eyes-bringing-back-tremendously-talented-republican-from-election-loss-vacant-un-role"
    ]
   },
   "WSJ": {
@@ -1498,7 +1499,7 @@
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 2
+  "requests": 3
  },
  "flip": 7084,
  "quote_n": 3508,
