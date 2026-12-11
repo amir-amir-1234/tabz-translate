@@ -17,7 +17,7 @@
   }
  },
  "fails": {
-  "tabzlive/112786": 1
+  "tabzlive/112786": 2
  },
  "web": {
   "Fox News": {
@@ -1504,7 +1504,7 @@
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 19
+  "requests": 25
  },
  "flip": 7091,
  "quote_n": 3512,
