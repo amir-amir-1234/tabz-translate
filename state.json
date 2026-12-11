@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137845
+   "last_id": 137847
   },
   "TelNews_Magazine": {
-   "last_id": 105639
+   "last_id": 105640
   },
   "NE_WG": {
-   "last_id": 121259
+   "last_id": 121261
   }
  },
  "fails": {},
@@ -1094,7 +1094,8 @@
     "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
     "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
     "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-    "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html"
+    "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
+    "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html"
    ]
   },
   "Treasury": {
@@ -1207,11 +1208,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796973739.0,
-   "n": "secretary of state marco rubio held a phone call with newly appointed israeli foreign minister yair lapid on thursday marking lapid s first call in his new role",
-   "fa": "🇺🇸📞🇮🇱 — مارکو روبیو، وزیر امور خارجه آمریکا، روز پنجشنبه در اولین تماس یائیر لاپید در سمت جدیدش، با او تلفنی گفتگو کرد."
-  },
   {
    "t": 1796973767.0,
    "n": "president trump told axios on thursday that he has invited newly sworn in israeli prime minister gadi eisenkot to the white house following a phone call it was a great call i congratulated him i think he is a really nice guy we are gonna see each other very soon trump said no date has been set for the visit",
@@ -1506,19 +1502,20 @@
    "t": 1796999279.0,
    "n": "منابع آگاه به اکسیوس گفته اند ترامپ در این مدت بارها از نزدیکانش درباره این موضوع سؤال کرده است که آیا آیزنکوت شریک مناسبی در پرونده ایران خواهد بود و آیا در صورت تصمیم آمریکا برای ازسرگیری جنگ با واشنگتن همراهی خواهد کرد یا خیر",
    "fa": "🇮🇱🇺🇸❌🇮🇷 منابع آگاه به اکسیوس گفته‌اند: ترامپ در این مدت بارها از نزدیکانش دربارهٔ این موضوع سؤال کرده است که آیا آیزنکوت شریک مناسبی در پروندهٔ ایران خواهد بود و آیا در صورت تصمیم آمریکا برای ازسرگیری جنگ، با واشنگتن همراهی خواهد کرد یا خیر."
+  },
+  {
+   "t": 1796999454.0,
+   "n": "oil prices drop to lowest level in months optimism about a potential easing of tensions in the middle east has driven oil prices down about 25 percent since the end of october",
+   "fa": "📊 کاهش چشمگیر قیمت نفت به پایین‌ترین سطح در ماه‌های اخیر به گزارش نیویورک تایمز خوش‌بینی نسبت به احتمال کاهش تنش‌ها در خاورمیانه باعث شده است که قیمت نفت از پایان ماه اکتبر تاکنون حدود ۲۵ درصد کاهش یابد."
   }
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 126
+  "requests": 128
  },
  "flip": 7141,
- "quote_n": 3535,
+ "quote_n": 3536,
  "feed": [
-  {
-   "t": 1796935527.0,
-   "tx": "⭕️نتانیاهو:\n\nدولت اقلیت تشکیل شده که تحت حمایت اعراب است را سرنگون خواهیم کرد"
-  },
   {
    "t": 1796935616.0,
    "tx": "⭕️ژوئن 2021، نفتالی بنت با کمک یائیر لاپید و ائتلافی متشکل از ۸ حزب، نتانیاهو رو بعد از 12 سال از قدرت کنار زد.\n(2009 تا 2021: حدود 12 سال و 2 ماه)\n\nاحزاب دولت جدید درنهایت با هم به اختلاف خوردن و اپوزیسیون وقت اسرائیل با رهبری بنیامین نتانیاهو بار دیگر قدرت را به دست گرفت.\n\nدرنهایت امروز مجددا پس از چهارسال بنیامین نتانیاهو به همین شکل از قدرت کنار رفته است..."
@@ -1914,19 +1911,13 @@
   {
    "t": 1796999279.0,
    "tx": "🇮🇱🇺🇸❌🇮🇷 منابع آگاه به اکسیوس گفته‌اند:\n\nترامپ در این مدت بارها از نزدیکانش دربارهٔ این موضوع سؤال کرده است که آیا آیزنکوت شریک مناسبی در پروندهٔ ایران خواهد بود و آیا در صورت تصمیم آمریکا برای ازسرگیری جنگ، با واشنگتن همراهی خواهد کرد یا خیر."
+  },
+  {
+   "t": 1796999454.0,
+   "tx": "📊 کاهش چشمگیر قیمت نفت به پایین‌ترین سطح در ماه‌های اخیر\n\nبه گزارش نیویورک تایمز خوش‌بینی نسبت به احتمال کاهش تنش‌ها در خاورمیانه باعث شده است که قیمت نفت از پایان ماه اکتبر تاکنون حدود ۲۵ درصد کاهش یابد."
   }
  ],
  "signals": [
-  {
-   "t": 1796913066.7799752,
-   "s": 4,
-   "p": 35
-  },
-  {
-   "t": 1796913070.2001631,
-   "s": 5,
-   "p": 65
-  },
   {
    "t": 1796913700.2085094,
    "s": 4,
@@ -2921,6 +2912,11 @@
    "t": 1796999469.4794235,
    "s": 4,
    "p": 45
+  },
+  {
+   "t": 1796999753.9825351,
+   "s": 3,
+   "p": 40
   }
  ],
  "risk": {
