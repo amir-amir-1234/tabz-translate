@@ -391,7 +391,8 @@
     "https://www.foxnews.com/world/trump-eyes-bringing-back-tremendously-talented-republican-from-election-loss-vacant-un-role",
     "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
     "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end",
-    "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems"
+    "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
+    "https://www.foxnews.com/world/african-christian-leaders-issue-urgent-appeal-trump-persecution-exposes-deeper-threats"
    ]
   },
   "WSJ": {
@@ -1916,11 +1917,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796912176.0566902,
-   "s": 4,
-   "p": 40
-  },
   {
    "t": 1796913066.7799752,
    "s": 4,
