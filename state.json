@@ -1,19 +1,19 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112813
+   "last_id": 112814
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137830
+   "last_id": 137831
   },
   "TelNews_Magazine": {
    "last_id": 105613
   },
   "NE_WG": {
-   "last_id": 121228
+   "last_id": 121229
   }
  },
  "fails": {},
@@ -389,7 +389,8 @@
     "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
     "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
     "https://www.foxnews.com/world/trump-eyes-bringing-back-tremendously-talented-republican-from-election-loss-vacant-un-role",
-    "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom"
+    "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+    "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end"
    ]
   },
   "WSJ": {
@@ -1088,7 +1089,8 @@
     "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
     "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
     "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-    "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html"
+    "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
+    "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html"
    ]
   },
   "Treasury": {
@@ -1201,11 +1203,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796940227.0,
-   "n": "netanyahu is no longer israel s leader his campaign to return has already started benjam",
-   "fa": "⭕️ بنیامین نتانیاهو دیگر رهبر اسرائیل نیست اما کارزار بازگشت او آغاز شده است به گزارش نیویورک تایمز بنیامین نتانیاهو دیگر رهبر اسرائیل نیست و کارزار او برای بازگشت به قدرت از هم اکنون آغاز شده است."
-  },
   {
    "t": 1796940637.0,
    "n": "واکنش ها به انتخاب آیزنکوت به نخست وزیری اسراییل اسموتریچ به زودی کنترل کشور را به اکثریت یهودی بازمی گردانیم بن گویر دولتی بدون اکثریت یهودی چه ننگی حزب لیکود دولتی فاجعه بار و فریبکار شما را سرنگون خواهیم کرد رییس جمهور فرانسه امیدوارم فصل جدیدی در روابط میان فرانسه و اسرائیل به خاطر صلح و امنیت همگان گشوده شود منطقه بیش از هر زمان دیگری به افقی معتبر و باثبات برای برقراری ثبات نیاز دارد نخست وز",
@@ -1410,19 +1407,20 @@
    "t": 1796982961.0,
    "n": "کارشناس صداوسیما آیزنکوت در دشمنی با ایران تفاوتی با نتانیاهو ندارد آیزنکوت دشمنی آگاه و خطرناک تر از نتانیاهو هم می تواند باشد",
    "fa": "⭕️کارشناس صداوسیما: آیزنکوت در دشمنی با ایران تفاوتی با نتانیاهو ندارد، آیزنکوت دشمنی آگاه و خطرناک‌تر از نتانیاهو هم می‌تواند باشد!"
+  },
+  {
+   "t": 1796983286.0,
+   "n": "iran s irgc navy says two tankers struck naval mines in the strait of hormuz over the past several hours one tanker struck a mine north of ghanam island while the other struck a mine in the eastern strait of hormuz",
+   "fa": "🇮🇷⚡️ — نیروی دریایی سپاه پاسداران انقلاب اسلامی اعلام کرد که طی ساعات گذشته دو نفت‌کش در تنگه هرمز با مین‌های دریایی برخورد کرده‌اند. یک نفت‌کش در شمال جزیره غنم و دیگری در شرق تنگه هرمز با مین برخورد کرده است."
   }
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 82
+  "requests": 83
  },
  "flip": 7111,
  "quote_n": 3521,
  "feed": [
-  {
-   "t": 1796927521.0,
-   "tx": "💢راستگرایان کنست و هم‌باندی‌های نتانیاهو همچنان در حال فحاشی به آیزنکوت هستند"
-  },
   {
    "t": 1796927717.0,
    "tx": "🇮🇱🇺🇸💢ترامپ اعلام کرد در هفته‌های آینده از آیزنکوت برای بازدید از کاخ سفید دعوت خواهد کرد."
@@ -1818,14 +1816,13 @@
   {
    "t": 1796982961.0,
    "tx": "⭕️کارشناس صداوسیما: آیزنکوت در دشمنی با ایران تفاوتی با نتانیاهو ندارد، آیزنکوت دشمنی آگاه و خطرناک‌تر از نتانیاهو هم می‌تواند باشد!"
+  },
+  {
+   "t": 1796983286.0,
+   "tx": "🇮🇷⚡️ — نیروی دریایی سپاه پاسداران انقلاب اسلامی اعلام کرد که طی ساعات گذشته دو نفت‌کش در تنگه هرمز با مین‌های دریایی برخورد کرده‌اند. یک نفت‌کش در شمال جزیره غنم و دیگری در شرق تنگه هرمز با مین برخورد کرده است."
   }
  ],
  "signals": [
-  {
-   "t": 1796896876.2257528,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1796898061.5074553,
    "s": 3,
@@ -2800,19 +2797,24 @@
    "t": 1796983288.4000025,
    "s": 4,
    "p": 30
+  },
+  {
+   "t": 1796983556.3424406,
+   "s": 5,
+   "p": 85
   }
  ],
  "risk": {
-  "base": 61,
-  "ts": 1796977874.1042194,
+  "base": 64,
+  "ts": 1796983559.3495045,
   "attack": false,
   "decay": false,
-  "n": 203,
-  "raw": 58.2,
+  "n": 196,
+  "raw": 59.9,
   "shares": {
    "1": 1,
-   "2": 0,
-   "3": 42,
+   "2": 1,
+   "3": 41,
    "4": 48,
    "5": 9
   }
