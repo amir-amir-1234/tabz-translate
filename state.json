@@ -10,7 +10,7 @@
    "last_id": 137815
   },
   "TelNews_Magazine": {
-   "last_id": 105593
+   "last_id": 105594
   },
   "NE_WG": {
    "last_id": 121211
@@ -1086,7 +1086,8 @@
     "https://www.nytimes.com/2026/12/10/world/middleeast/israel-palestinians-cautious-optimism.html",
     "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
     "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
-    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence"
+    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
+    "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
    ]
   },
   "Treasury": {
@@ -1199,11 +1200,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796930401.0,
-   "n": "حمام خون مطلق در بازارهای جهانی ۱ ۸ تریلیون دلار از بازار سهام ایالات متحده پاک شده است ۹۰۰ میلیارد دلار از طلا و نقره پاک شده است ۴۰ میلیارد دلار از بازار ارزهای دیجیتال پاک شده است بازار اکنون احتمال افزایش نرخ بهره در ماه آینده را ۷۵ درصد ارزیابی می کند",
-   "fa": "⭕️حمام خون مطلق در بازارهای جهانی ۱.۸ تریلیون دلار از بازار سهام ایالات متحده پاک شده است. ۹۰۰ میلیارد دلار از طلا و نقره پاک شده است. ۴۰ میلیارد دلار از بازار ارزهای دیجیتال پاک شده است. بازار اکنون احتمال افزایش نرخ بهره در ماه آینده را ۷۵ درصد ارزیابی می‌کند. ﻿"
-  },
   {
    "t": 1796930696.0,
    "n": "وضعیت بازارهای جهانی",
@@ -1498,19 +1494,20 @@
    "t": 1796961955.0,
    "n": "notably despite claims by u s officials that israel had misled america on how successful an iranian kurdish invasion could have been the cia was deeply integrated in the plan from the very start no opposition was raised by the cia at any point every former israeli intelligence official that spoke to ft was united in their opposition with one having wrote an after action report to mossad saying the",
    "fa": "🇺🇸🇮🇱🇮🇶🇮🇷⚡️ — نکته قابل توجه این است که علیرغم ادعای مقام‌های آمریکایی مبنی بر اینکه اسرائیل آمریکا را درباره میزان موفقیت احتمالی یک حمله کردی-ایرانی گمراه کرده بود، سازمان سیا از همان ابتدا به طور عمیقی در این طرح مشارکت داشت. هیچ‌گونه مخالفی در هیچ مقطعی از سوی سازمان سیا ابراز نشد. تمامی مقام‌های پیشین اطلاعاتی اسرائیل که با فایننشال تایمز گفتگو کردند، در مخالفت با این طرح هم‌نظر بودند؛ به طوری"
+  },
+  {
+   "t": 1796965268.0,
+   "n": "israel s eisenkot plans a sharp course change he ll need to work fast the new prime minister s coalition could prove fragile as pressure builds to change policy toward palestinians and repair the country s image",
+   "fa": "⭕️ برنامه‌ریزی آیزنکوت برای تغییر جهت تند در سیاست‌های اسرائیل به گزارش نیویورک تایمز ائتلاف نخست‌وزیر جدید ممکن است با افزایش فشارها برای تغییر سیاست در قبال فلسطینیان و ترمیم چهره کشور شکننده از آب درآید و او باید به سرعت اقدام کند."
   }
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 39
+  "requests": 41
  },
- "flip": 7091,
- "quote_n": 3512,
+ "flip": 7092,
+ "quote_n": 3513,
  "feed": [
-  {
-   "t": 1796920973.0,
-   "tx": "🇮🇱درگیری لفظی در کنست بر سر سخنرانی نتانیاهو علیه آیزنکوت."
-  },
   {
    "t": 1796920986.0,
    "tx": "⭕️تسنیم: شلیک‌ پهپاد از ایران به سمت اسرائیل صحت ندارد"
@@ -1906,6 +1903,10 @@
   {
    "t": 1796961955.0,
    "tx": "🇺🇸🇮🇱🇮🇶🇮🇷⚡️ — نکته قابل توجه این است که علیرغم ادعای مقام‌های آمریکایی مبنی بر اینکه اسرائیل آمریکا را درباره میزان موفقیت احتمالی یک حمله کردی-ایرانی گمراه کرده بود، سازمان سیا از همان ابتدا به طور عمیقی در این طرح مشارکت داشت. هیچ‌گونه مخالفی در هیچ مقطعی از سوی سازمان سیا ابراز نشد.\n\nتمامی مقام‌های پیشین اطلاعاتی اسرائیل که با فایننشال تایمز گفتگو کردند، در مخالفت با این طرح هم‌نظر بودند؛ به طوری که یکی از آن‌ها در گزارشی پس از عملیات به موساد نوشت که این طرح آن‌قدر احمقانه بود که نیازمند تشکیل یک کمیسیون تحقیق رسمی دولتی بود. اطلاعات نظامی اسرائیل نیز نگرانی‌هایی ابراز کرد، اما به طور رسمی با این طرح مخالفت نکرد."
+  },
+  {
+   "t": 1796965268.0,
+   "tx": "⭕️ برنامه‌ریزی آیزنکوت برای تغییر جهت تند در سیاست‌های اسرائیل\n\nبه گزارش نیویورک تایمز ائتلاف نخست‌وزیر جدید ممکن است با افزایش فشارها برای تغییر سیاست در قبال فلسطینیان و ترمیم چهره کشور شکننده از آب درآید و او باید به سرعت اقدام کند."
   }
  ],
  "signals": [
@@ -2913,6 +2914,11 @@
    "t": 1796962254.7593617,
    "s": 4,
    "p": 55
+  },
+  {
+   "t": 1796965553.854196,
+   "s": 3,
+   "p": 40
   }
  ],
  "risk": {
