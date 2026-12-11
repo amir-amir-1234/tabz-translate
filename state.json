@@ -1084,7 +1084,8 @@
     "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
     "https://www.nytimes.com/2026/12/10/world/middleeast/israel-palestinians-cautious-optimism.html",
     "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
-    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division"
+    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
+    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence"
    ]
   },
   "Treasury": {
@@ -1197,11 +1198,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796929248.0,
-   "n": "آیزنکوت اهداف جنگ هنوز محقق نشده است گادی آیزنکوت سیاستمدار اسرائیلی مدعی شد جبهه های جنگ همچنان فعال اند و اهداف اسرائیل هنوز محقق نشده است او همچنین گفت حماس همچنان کنترل غزه را در دست دارد و در حال تجهیز مجدد نیروهای خود است ایران نیز از نگاه او تهدیدی جدی برای اسرائیل محسوب می شود",
-   "fa": "🇮🇱آیزنکوت: اهداف جنگ هنوز محقق نشده است 💢گادی آیزنکوت، سیاستمدار اسرائیلی، مدعی شد جبهه‌های جنگ همچنان فعال‌اند و اهداف اسرائیل هنوز محقق نشده است. او همچنین گفت حماس همچنان کنترل غزه را در دست دارد و در حال تجهیز مجدد نیروهای خود است؛ ایران نیز از نگاه او تهدیدی جدی برای اسرائیل محسوب می‌شود."
-  },
   {
    "t": 1796929320.0,
    "n": "opinion will china slow down ai if america does not a chance the u s must dominate the race to do so we need to build the best chips and keep them from beijing",
@@ -1496,19 +1492,20 @@
    "t": 1796952801.0,
    "n": "eisenkot hopes to heal israel his opponents seem bent on sowing division",
    "fa": "🔴 تلاش آیزنکوت برای التیام اسرائیل در برابر مخالفان تفرقه‌افکن به گزارش نیویورک تایمز، گادی آیزنکوت به دنبال التیام بخشیدن به زخم‌های اسرائیل است، در حالی که مخالفان او به نظر مصمم به کاشت بذر تفرقه هستند."
+  },
+  {
+   "t": 1796954649.0,
+   "n": "congressional democrats greet the new israeli government with measured hope and silence",
+   "fa": "⭕️ واکنش محتاطانه و سکوت دموکرات‌های کنگره در قبال دولت جدید اسرائیل به گزارش نیویورک تایمز، دموکرات‌های کنگره ایالات متحده با ترکیبی از امیدواریِ سنجیده و سکوت به روی کار آمدن دولت جدید اسرائیل واکنش نشان داده‌اند."
   }
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 6
+  "requests": 8
  },
- "flip": 7085,
- "quote_n": 3509,
+ "flip": 7086,
+ "quote_n": 3510,
  "feed": [
-  {
-   "t": 1796919690.0,
-   "tx": "🇮🇱🇺🇸❌🇮🇷 آیزنکوت: طرح‌های پیشنهادی نتانیاهو برای حمله بدون پشتوانه به ایران رو لغو می‌کنیم و توافق‌های صلح و همکاری با کشورهای منطقه رو گسترش می‌دهیم"
-  },
   {
    "t": 1796920160.0,
    "tx": "🇮🇱🇮🇷مراسم تحلیف کابینه جدید اسرائیل در حالی آغاز شد که نماینده ایرانی‌تبار حزب لیکود در همان لحظات نخست به دلیل توهین به ریاست کنست از جلسه اخراج شد💢"
@@ -1904,6 +1901,10 @@
   {
    "t": 1796952801.0,
    "tx": "🔴 تلاش آیزنکوت برای التیام اسرائیل در برابر مخالفان تفرقه‌افکن\n\nبه گزارش نیویورک تایمز، گادی آیزنکوت به دنبال التیام بخشیدن به زخم‌های اسرائیل است، در حالی که مخالفان او به نظر مصمم به کاشت بذر تفرقه هستند."
+  },
+  {
+   "t": 1796954649.0,
+   "tx": "⭕️ واکنش محتاطانه و سکوت دموکرات‌های کنگره در قبال دولت جدید اسرائیل\n\nبه گزارش نیویورک تایمز، دموکرات‌های کنگره ایالات متحده با ترکیبی از امیدواریِ سنجیده و سکوت به روی کار آمدن دولت جدید اسرائیل واکنش نشان داده‌اند."
   }
  ],
  "signals": [
@@ -2879,6 +2880,11 @@
   },
   {
    "t": 1796953258.1514313,
+   "s": 3,
+   "p": 40
+  },
+  {
+   "t": 1796955058.1042788,
    "s": 3,
    "p": 40
   }
