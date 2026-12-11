@@ -1,16 +1,16 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112829
+   "last_id": 112830
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 137874
+   "last_id": 137875
   },
   "TelNews_Magazine": {
-   "last_id": 105657
+   "last_id": 105658
   },
   "NE_WG": {
    "last_id": 121295
@@ -393,7 +393,9 @@
     "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end",
     "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
     "https://www.foxnews.com/world/african-christian-leaders-issue-urgent-appeal-trump-persecution-exposes-deeper-threats",
-    "https://www.foxnews.com/world/china-silent-trumps-promise-extend-trade-truce-ahead-xis-touchdown-us-soil"
+    "https://www.foxnews.com/world/china-silent-trumps-promise-extend-trade-truce-ahead-xis-touchdown-us-soil",
+    "https://www.foxnews.com/world/south-american-drug-cartels-swamp-africa-us-spearheads-massive-drugs-seizures",
+    "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1"
    ]
   },
   "WSJ": {
@@ -1210,11 +1212,6 @@
  },
  "recent": [
   {
-   "t": 1796989060.0,
-   "n": "آغاز توزیع نفت در حومه بجنورد",
-   "fa": "⭕️آغاز توزیع نفت در حومه بجنورد"
-  },
-  {
    "t": 1796990101.0,
    "n": "منابع عربی گزارش ها از شلیک موشک ایران در چندین شهر حکایت دارند",
    "fa": "💢منابع عربی: گزارش‌ها از شلیک موشک ایران در چندین شهر حکایت دارند"
@@ -1508,19 +1505,20 @@
    "t": 1797014603.0,
    "n": "سازمان پخش عمومی اسرائیل پرونده ایران همچنان در دستور کار امنیتی اسرائیل و آمریکا قرار دارد بخش عمده نشست آیزنکوت و نتانیاهو به پرونده ایران اختصاص داشت",
    "fa": "🇮🇱🇮🇷 سازمان پخش عمومی اسرائیل: 💢پرونده ایران همچنان در دستور کار امنیتی اسرائیل و آمریکا قرار دارد. 💢بخش عمده نشست آیزنکوت و نتانیاهو به پرونده ایران اختصاص داشت."
+  },
+  {
+   "t": 1797014895.0,
+   "n": "around 20 minutes ago iran s irgc navy launched an anti ship cruise missile from jask towards the strait of hormuz they also launched 2 missiles from tabriz east azerbaijan province around 30 minutes ago",
+   "fa": "🇮🇷⚡️ — حدود ۲۰ دقیقه پیش، نیروی دریایی سپاه پاسداران ایران یک فروند موشک کروز ضدکشتی از جاسک به سمت تنگه هرمز شلیک کرد. آن‌ها همچنین حدود ۳۰ دقیقه پیش ۲ فروند موشک از تبریز در استان آذربایجان شرقی شلیک کردند."
   }
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 175
+  "requests": 177
  },
  "flip": 7168,
- "quote_n": 3544,
+ "quote_n": 3545,
  "feed": [
-  {
-   "t": 1796968621.0,
-   "tx": "⭕️نیویورک‌تایمز: مجلس نمایندگان آمریکا طرحی برای محدود کردن قدرت ترامپ در ادامه جنگ با ایران تصویب کرد"
-  },
   {
    "t": 1796970061.0,
    "tx": "💢وزیر خزانه‌داری آمریکا: به دنیا ثابت کردیم نیازی به ایران ندارد\n\nمتحدان ما در خلیج فارس از تابستان تا امروز تحت هدایت نظامیان آمریکایی دو میلیارد بشکه نفت خام صادر کرده‌اند، در حالی که صادرات نفت ایران در این مدت صفر بوده است."
@@ -1916,19 +1914,13 @@
   {
    "t": 1797014603.0,
    "tx": "🇮🇱🇮🇷 سازمان پخش عمومی اسرائیل:\n\n💢پرونده ایران همچنان در دستور کار امنیتی اسرائیل و آمریکا قرار دارد.\n\n💢بخش عمده نشست آیزنکوت و نتانیاهو به پرونده ایران اختصاص داشت."
+  },
+  {
+   "t": 1797014895.0,
+   "tx": "🇮🇷⚡️ — حدود ۲۰ دقیقه پیش، نیروی دریایی سپاه پاسداران ایران یک فروند موشک کروز ضدکشتی از جاسک به سمت تنگه هرمز شلیک کرد.\n\nآن‌ها همچنین حدود ۳۰ دقیقه پیش ۲ فروند موشک از تبریز در استان آذربایجان شرقی شلیک کردند."
   }
  ],
  "signals": [
-  {
-   "t": 1796928365.7463036,
-   "s": 3,
-   "p": 30
-  },
-  {
-   "t": 1796928370.2492464,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1796928660.7305715,
    "s": 4,
@@ -2753,21 +2745,26 @@
    "t": 1797014758.698727,
    "s": 4,
    "p": 40
+  },
+  {
+   "t": 1797015071.4930923,
+   "s": 5,
+   "p": 85
   }
  ],
  "risk": {
   "base": 70,
-  "ts": 1797010264.9553528,
+  "ts": 1797015074.4960353,
   "attack": false,
   "decay": false,
-  "n": 177,
-  "raw": 66.3,
+  "n": 165,
+  "raw": 69.8,
   "shares": {
-   "1": 1,
+   "1": 0,
    "2": 1,
-   "3": 46,
-   "4": 48,
-   "5": 5
+   "3": 48,
+   "4": 47,
+   "5": 4
   }
  },
  "attack_ts": 1794422166.7186296,
