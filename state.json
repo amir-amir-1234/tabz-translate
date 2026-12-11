@@ -1083,7 +1083,8 @@
     "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
     "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
     "https://www.nytimes.com/2026/12/10/world/middleeast/israel-palestinians-cautious-optimism.html",
-    "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html"
+    "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
+    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division"
    ]
   },
   "Treasury": {
@@ -1196,11 +1197,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1796928922.0,
-   "n": "new iran s irgc navy says they captured a remus 600 uuv alongside acoustic equipment used for underwater navigation positioning and communications the irgc claims to have extracted intelligence regarding the vehicle s storage location in san diego previous operations in europe and activities in the persian gulf which could help expand its naval target database",
-   "fa": "🔄 به‌روزرسانی 🇮🇷❌🇺🇸 — جدید: نیروی دریایی سپاه پاسداران ایران اعلام کرد که یک فروند پهپاد زیردریایی REMUS 600 را به همراه تجهیزات صوتی مورد استفاده برای ناوبری زیرآب، موقعیت‌یابی و ارتباطات توقیف کرده است. سپاه ادعا می‌کند که اطلاعات مربوط به محل نگهداری این وسیله نقلیه در سن‌دیگو، عملیات‌های قبلی در اروپا و فعالیت‌ها در خلیج فارس را استخراج کرده است که می‌تواند به گسترش پایگاه داده اهداف دریایی آن"
-  },
   {
    "t": 1796929248.0,
    "n": "آیزنکوت اهداف جنگ هنوز محقق نشده است گادی آیزنکوت سیاستمدار اسرائیلی مدعی شد جبهه های جنگ همچنان فعال اند و اهداف اسرائیل هنوز محقق نشده است او همچنین گفت حماس همچنان کنترل غزه را در دست دارد و در حال تجهیز مجدد نیروهای خود است ایران نیز از نگاه او تهدیدی جدی برای اسرائیل محسوب می شود",
@@ -1495,19 +1491,20 @@
    "t": 1796946867.0,
    "n": "palestinians express cautious optimism for relief under a new government residents of gaza and the west bank said they hoped israel s new leader gadi eisenkot would improve their dire circumstances",
    "fa": "⭕️ ابراز امیدواری محتاطانه فلسطینیان برای بهبود شرایط تحت رهبری گادی آیزنکوت به گزارش نیویورک تایمز ساکنان غزه و کرانه باختری اعلام کردند که امیدوارند گادی آیزنکوت، رهبر جدید اسرائیل، شرایط وخیم آن‌ها را بهبود بخشد."
+  },
+  {
+   "t": 1796952801.0,
+   "n": "eisenkot hopes to heal israel his opponents seem bent on sowing division",
+   "fa": "🔴 تلاش آیزنکوت برای التیام اسرائیل در برابر مخالفان تفرقه‌افکن به گزارش نیویورک تایمز، گادی آیزنکوت به دنبال التیام بخشیدن به زخم‌های اسرائیل است، در حالی که مخالفان او به نظر مصمم به کاشت بذر تفرقه هستند."
   }
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 3
+  "requests": 6
  },
- "flip": 7084,
- "quote_n": 3508,
+ "flip": 7085,
+ "quote_n": 3509,
  "feed": [
-  {
-   "t": 1796919558.0,
-   "tx": "⭕️نتانیاهو: در هر جایگاهی که باشم، از تکمیل مأموریت حیاتی سرنگونی حکومت ایران حمایت خواهم کرد."
-  },
   {
    "t": 1796919690.0,
    "tx": "🇮🇱🇺🇸❌🇮🇷 آیزنکوت: طرح‌های پیشنهادی نتانیاهو برای حمله بدون پشتوانه به ایران رو لغو می‌کنیم و توافق‌های صلح و همکاری با کشورهای منطقه رو گسترش می‌دهیم"
@@ -1903,6 +1900,10 @@
   {
    "t": 1796946867.0,
    "tx": "⭕️ ابراز امیدواری محتاطانه فلسطینیان برای بهبود شرایط تحت رهبری گادی آیزنکوت\n\nبه گزارش نیویورک تایمز ساکنان غزه و کرانه باختری اعلام کردند که امیدوارند گادی آیزنکوت، رهبر جدید اسرائیل، شرایط وخیم آن‌ها را بهبود بخشد."
+  },
+  {
+   "t": 1796952801.0,
+   "tx": "🔴 تلاش آیزنکوت برای التیام اسرائیل در برابر مخالفان تفرقه‌افکن\n\nبه گزارش نیویورک تایمز، گادی آیزنکوت به دنبال التیام بخشیدن به زخم‌های اسرائیل است، در حالی که مخالفان او به نظر مصمم به کاشت بذر تفرقه هستند."
   }
  ],
  "signals": [
@@ -2873,6 +2874,11 @@
   },
   {
    "t": 1796947281.9206588,
+   "s": 3,
+   "p": 40
+  },
+  {
+   "t": 1796953258.1514313,
    "s": 3,
    "p": 40
   }
