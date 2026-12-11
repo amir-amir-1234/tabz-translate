@@ -13,7 +13,7 @@
    "last_id": 105631
   },
   "NE_WG": {
-   "last_id": 121249
+   "last_id": 121250
   }
  },
  "fails": {},
@@ -1206,11 +1206,6 @@
  },
  "recent": [
   {
-   "t": 1796961070.0,
-   "n": "ft has wrote a large report citing dozens of israeli american and kurdish officials on the original plan for an iranian kurdish invasion of iran out of hopes it would overthrow the iranian government this is a very long article that will take multiple posts i will start with the planning and preparation phase the plan was a joint cia mossad operation with the plan originally being put in motion in",
-   "fa": "🇺🇸🇮🇱🇮🇶🇮🇷⚡️ — فایننشال تایمز در گزارشی مفصل به نقل از ده‌ها مقام اسرائیلی، آمریکایی و کُردهای عراقی از طرح اولیه حمله به ایران از اقلیم کردستان با هدف سرنگونی حکومت ایران پرده برداشت. این مقاله بسیار طولانی است و در چند بخش منتشر خواهد شد؛ بخش اول به فاز برنامه‌ریزی و آماده‌سازی می‌پردازد. این طرح یک عملیات مشترک میان سازمان سیا و موساد بود که اجرای آن از پاییز ۲۰۲۵ کلید خورد. جلسات مشترک میان مقام"
-  },
-  {
    "t": 1796961527.0,
    "n": "once the war started the patriotic union of kurdistan immediately rushed to secure the iraqi iranian border and prevent incursions into iran by iranian kurdish militiamen the kurdistan democratic party also opposed using iraqi kurdistan as a base for invading iran türkiye likewise threatened to step in should iranian kurdish militiamen invaded iran the plan for an iranian kurdish invasion nonethel",
    "fa": "🔄 به‌روزرسانی 🇺🇸🇮🇱🇮🇶🇮🇷⚡️ — پس از آغاز جنگ، اتحادیه میهنی کردستان بلافاصله برای امن‌سازی مرز عراق و ایران و جلوگیری از نفوذ شبه‌نظامیان کُرد ایرانی به داخل ایران اقدام کرد. حزب دمکرات کردستان نیز با استفاده از اقلیم کردستان عراق به عنوان پایگاه حمله به ایران مخالفت کرد. ترکیه نیز تهدید کرد که اگر شبه‌نظامیان کُرد ایرانی به ایران حمله کنند، وارد عمل خواهد شد. با این حال، طرح تهاجم کُردهای ایرانی به "
@@ -1504,19 +1499,20 @@
    "t": 1796994804.0,
    "n": "در پی شلیک موشک های سپاه در حال حاضر صدای انفجارهایی در تنگه هرمز شنیده می شود",
    "fa": "🚨 〰️💢در پی شلیک موشک‌های سپاه در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود."
+  },
+  {
+   "t": 1796995504.0,
+   "n": "چین ژاپن اسپانیا و روسیه نخست وزیری آیزنکوت را تبریک گفتند و اعلام کردند آماده ارتباط جدید هستند",
+   "fa": "🇨🇳🇯🇵🇪🇸🇷🇺🇮🇱 چین، ژاپن،اسپانیا و روسیه نخست وزیری آیزنکوت را تبریک گفتند و اعلام کردند آماده ارتباط جدید هستند."
   }
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 115
+  "requests": 116
  },
- "flip": 7134,
- "quote_n": 3531,
+ "flip": 7135,
+ "quote_n": 3532,
  "feed": [
-  {
-   "t": 1796933555.0,
-   "tx": "⭕️فهرست متحد (رعام) به دولت ایزنکوت رای موافق داد"
-  },
   {
    "t": 1796933638.0,
    "tx": "⭕️فوری/ شارون شاراب از حزب یسرائیل بیتنو (بخشی از ائتلاف یاشار) به دولت آیزنکوت رای منفی داد."
@@ -1912,6 +1908,10 @@
   {
    "t": 1796994804.0,
    "tx": "🚨 〰️💢در پی شلیک موشک‌های سپاه در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود."
+  },
+  {
+   "t": 1796995504.0,
+   "tx": "🇨🇳🇯🇵🇪🇸🇷🇺🇮🇱 چین، ژاپن،اسپانیا و روسیه نخست وزیری آیزنکوت را تبریک گفتند و اعلام کردند آماده ارتباط جدید هستند."
   }
  ],
  "signals": [
@@ -2899,6 +2899,11 @@
    "t": 1796994956.27294,
    "s": 4,
    "p": 60
+  },
+  {
+   "t": 1796995547.3254037,
+   "s": 3,
+   "p": 40
   }
  ],
  "risk": {
