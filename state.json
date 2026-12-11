@@ -13,7 +13,7 @@
    "last_id": 105631
   },
   "NE_WG": {
-   "last_id": 121248
+   "last_id": 121249
   }
  },
  "fails": {},
@@ -1206,11 +1206,6 @@
  },
  "recent": [
   {
-   "t": 1796959386.0,
-   "n": "saudi crown prince pulls out of trump s miami g20 summit as houthi terror attacks rock kingdom saudi crown prince mohammed bin salman is pulling out of president donald trump s upcoming g20 summit in miami as a wave of attacks by iran backed houthi militants rocks the kingdom including a strike on an iconic riyadh skyscraper that left 13 people injured the crown prince will remain in saudi arabia ",
-   "fa": "⭕️ ولیعهد عربستان سعودی به دلیل حملات حوثی‌ها از حضور در نشست گروه ۲۰ در میامی انصراف داد به گزارش فاکس نیوز، محمد بن سلمان، ولیعهد عربستان سعودی، در پی موجی از حملات شبه‌نظامیان حوثی مورد حمایت ایران که پادشاهی را به لرزه درآورده و از جمله شامل یک حمله به یک آسمان‌خراش نمادین در ریاض بوده که ۱۳ زخمی برجا گذاشته است، از حضور در نشست آتی گروه ۲۰ به ریاست دونالد ترامپ در میامی انصراف داد. بر اساس بی"
-  },
-  {
    "t": 1796961070.0,
    "n": "ft has wrote a large report citing dozens of israeli american and kurdish officials on the original plan for an iranian kurdish invasion of iran out of hopes it would overthrow the iranian government this is a very long article that will take multiple posts i will start with the planning and preparation phase the plan was a joint cia mossad operation with the plan originally being put in motion in",
    "fa": "🇺🇸🇮🇱🇮🇶🇮🇷⚡️ — فایننشال تایمز در گزارشی مفصل به نقل از ده‌ها مقام اسرائیلی، آمریکایی و کُردهای عراقی از طرح اولیه حمله به ایران از اقلیم کردستان با هدف سرنگونی حکومت ایران پرده برداشت. این مقاله بسیار طولانی است و در چند بخش منتشر خواهد شد؛ بخش اول به فاز برنامه‌ریزی و آماده‌سازی می‌پردازد. این طرح یک عملیات مشترک میان سازمان سیا و موساد بود که اجرای آن از پاییز ۲۰۲۵ کلید خورد. جلسات مشترک میان مقام"
@@ -1504,19 +1499,20 @@
    "t": 1796994298.0,
    "n": "عراق بدون اطلاع ایران در تالاب هورالعظیم یک دایک مرزی ساخت این اقدام می تواند طرحی جدید برای افزایش فشار بر ایران باشد",
    "fa": "⭕️‌عراق بدون اطلاع ایران در تالاب هورالعظیم یک دایک مرزی ساخت این اقدام می‌تواند طرحی جدید برای افزایش فشار بر ایران باشد."
+  },
+  {
+   "t": 1796994804.0,
+   "n": "در پی شلیک موشک های سپاه در حال حاضر صدای انفجارهایی در تنگه هرمز شنیده می شود",
+   "fa": "🚨 〰️💢در پی شلیک موشک‌های سپاه در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود."
   }
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 114
+  "requests": 115
  },
  "flip": 7134,
- "quote_n": 3530,
+ "quote_n": 3531,
  "feed": [
-  {
-   "t": 1796933494.0,
-   "tx": "⭕️لیبرمن به دولت ایزنکوت رای مثبت داد"
-  },
   {
    "t": 1796933555.0,
    "tx": "⭕️فهرست متحد (رعام) به دولت ایزنکوت رای موافق داد"
@@ -1912,6 +1908,10 @@
   {
    "t": 1796994298.0,
    "tx": "⭕️‌عراق بدون اطلاع ایران در تالاب هورالعظیم یک دایک مرزی ساخت\n\nاین اقدام می‌تواند طرحی جدید برای افزایش فشار بر ایران باشد."
+  },
+  {
+   "t": 1796994804.0,
+   "tx": "🚨 〰️💢در پی شلیک موشک‌های سپاه در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود."
   }
  ],
  "signals": [
@@ -2899,6 +2899,11 @@
    "t": 1796994670.9288743,
    "s": 4,
    "p": 40
+  },
+  {
+   "t": 1796994956.27294,
+   "s": 4,
+   "p": 60
   }
  ],
  "risk": {
