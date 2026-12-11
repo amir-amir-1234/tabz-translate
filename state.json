@@ -10,7 +10,7 @@
    "last_id": 137870
   },
   "TelNews_Magazine": {
-   "last_id": 105655
+   "last_id": 105656
   },
   "NE_WG": {
    "last_id": 121290
@@ -392,7 +392,8 @@
     "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
     "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end",
     "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
-    "https://www.foxnews.com/world/african-christian-leaders-issue-urgent-appeal-trump-persecution-exposes-deeper-threats"
+    "https://www.foxnews.com/world/african-christian-leaders-issue-urgent-appeal-trump-persecution-exposes-deeper-threats",
+    "https://www.foxnews.com/world/china-silent-trumps-promise-extend-trade-truce-ahead-xis-touchdown-us-soil"
    ]
   },
   "WSJ": {
@@ -1511,7 +1512,7 @@
  ],
  "usage": {
   "date": "2026-12-11",
-  "requests": 171
+  "requests": 172
  },
  "flip": 7163,
  "quote_n": 3543,
@@ -1918,16 +1919,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796926562.369053,
-   "s": 4,
-   "p": 45
-  },
-  {
-   "t": 1796926570.9730048,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1796926875.3578076,
    "s": 3,
