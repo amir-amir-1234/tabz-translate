@@ -1106,7 +1106,8 @@
     "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
     "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
     "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-    "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html"
+    "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+    "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html"
    ]
   },
   "Treasury": {
@@ -1219,11 +1220,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1797031940.0,
-   "n": "جزئیات حادثه حمله به یک مرکز اسلامی در میلواکی رئیس پلیس میلواکی مهاجم ۱۹ساله ای که به سوی نمازگزاران یک مسجد تیراندازی کرده بود بر اثر جراحات کشته شد پلیس چند قبضه سلاح خشاب و جلیقه محافظ متعلق به مهاجم را در محل حادثه کشف کرد نیروهای پلیس یک نشان صلیب شکسته روی جلیقه مهاجم پیدا کردند",
-   "fa": "🔄 به‌روزرسانی 🎥 جزئیات حادثه حمله به یک مرکز اسلامی در میلواکی 🇺🇸رئیس پلیس میلواکی: مهاجم ۱۹ساله‌ای که به سوی نمازگزاران یک مسجد تیراندازی کرده بود، بر اثر جراحات کشته شد. پلیس چند قبضه سلاح، خشاب و جلیقه محافظ متعلق به مهاجم را در محل حادثه کشف کرد. نیروهای پلیس یک نشان صلیب شکسته روی جلیقه مهاجم پیدا کردند."
-  },
   {
    "t": 1797035479.0,
    "n": "هدف قرار گرفتن یک کشتی در تنگه هرمز و آتش گرفتن آن",
@@ -1422,7 +1418,7 @@
  ],
  "usage": {
   "date": "2026-12-12",
-  "requests": 71
+  "requests": 72
  },
  "flip": 7219,
  "quote_n": 3565,
@@ -1829,11 +1825,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796988663.824405,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1796989259.793428,
    "s": 3,
