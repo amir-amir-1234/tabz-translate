@@ -399,7 +399,8 @@
     "https://www.foxnews.com/world/trump-renders-verdict-netanyahu-exit",
     "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
     "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
-    "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report"
+    "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
+    "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat"
    ]
   },
   "WSJ": {
@@ -1925,11 +1926,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1796955058.1042788,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1796956263.913517,
    "s": 3,
