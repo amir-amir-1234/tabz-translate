@@ -10,7 +10,7 @@
    "last_id": 137932
   },
   "TelNews_Magazine": {
-   "last_id": 105696
+   "last_id": 105697
   },
   "NE_WG": {
    "last_id": 121359
@@ -400,7 +400,8 @@
     "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
     "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
     "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
-    "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat"
+    "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
+    "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace"
    ]
   },
   "WSJ": {
@@ -1407,19 +1408,20 @@
    "t": 1797072761.0,
    "n": "شبکه فاکس نیوز با نمایش اعداد و ارقام مختلف از تورم ایران بر موفقیت سیاست محاصره و فشار اقتصادی تاکید دارد",
    "fa": "🇺🇸🇮🇷📊شبکه فاکس نیوز با نمایش اعداد و ارقام مختلف از تورم ایران، بر موفقیت سیاست محاصره و فشار اقتصادی تاکید دارد"
+  },
+  {
+   "t": 1797073802.0,
+   "n": "کاخ سفید با انتشار عکس هگزت و ترامپ نوشت صلح از طریق قدرت",
+   "fa": "⭕️کاخ سفید با انتشار عکس هگزت و ترامپ نوشت: صلح از طریق قدرت"
   }
  ],
  "usage": {
   "date": "2026-12-12",
-  "requests": 68
+  "requests": 69
  },
- "flip": 7217,
+ "flip": 7218,
  "quote_n": 3564,
  "feed": [
-  {
-   "t": 1797000393.0,
-   "tx": "🛢نفت برنت به ۸۴ دلار رسید\n\n🇺🇸نفت آمریکا نیز به ۷۷ دلار رسید"
-  },
   {
    "t": 1797000405.0,
    "tx": "🏛️ قاسمی: اصلاحات اقتصادی میدری در نهایت به نفع مردم خواهد بود\n\nحبیب قاسمی، عضو هیئت‌رئیسه کمیسیون اصل ۹۰ مجلس:\n\nوزارت تعاون، کار و رفاه اجتماعی مجموعه اقتصادی گسترده‌ای با ۳۴ شرکت پتروشیمی و بیش از ۱۲۵۷ کرسی هیئت‌مدیره را مدیریت می‌کند.\n\nمیدری در حال پیگیری برنامه‌های اصلاحی در حوزه مدیریت شرکت‌ها و مقابله با انتصابات رانتی و سفارشی است.\n\nفراهم شدن فرصت ادامه فعالیت وزیر می‌تواند به پیشبرد این اصلاحات کمک کند.\n\nاستیضاح از ابزارهای قانونی مجلس است، اما بررسی آن باید مطابق ضوابط قانونی و با رعایت انصاف انجام شود.\n\nمسائل وزارت رفاه صرفاً با تغییر وزیر برطرف نمی‌شود و تغییرات مدیریتی ممکن است در مسیر اجرای برنامه‌های اصلاحی وقفه ایجاد کند.\n\n📌 مشروح خبر در شفقنا:\nhttps://fa.shafaqna.com/news/2421778/"
@@ -1815,6 +1817,10 @@
   {
    "t": 1797072761.0,
    "tx": "🇺🇸🇮🇷📊شبکه فاکس نیوز با نمایش اعداد و ارقام مختلف از تورم ایران، بر موفقیت سیاست محاصره و فشار اقتصادی تاکید دارد"
+  },
+  {
+   "t": 1797073802.0,
+   "tx": "⭕️کاخ سفید با انتشار عکس هگزت و ترامپ نوشت: صلح از طریق قدرت"
   }
  ],
  "signals": [
@@ -2455,6 +2461,11 @@
   },
   {
    "t": 1797072963.5293093,
+   "s": 4,
+   "p": 35
+  },
+  {
+   "t": 1797074156.8846285,
    "s": 4,
    "p": 35
   }
