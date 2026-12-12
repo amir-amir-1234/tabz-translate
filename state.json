@@ -13,7 +13,7 @@
    "last_id": 105713
   },
   "NE_WG": {
-   "last_id": 121376
+   "last_id": 121378
   }
  },
  "fails": {},
@@ -402,7 +402,8 @@
     "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
     "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
     "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace",
-    "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage"
+    "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
+    "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances"
    ]
   },
   "WSJ": {
@@ -1505,19 +1506,20 @@
    "t": 1797088119.0,
    "n": "فردا همه ادارات کشور باز است سخنگوی دولت یکشنبه ۲۲ آذر ادارات سراسر کشور باز و آماده خدمات رسانی به مردم است",
    "fa": "💢فردا همه ادارات کشور باز است سخنگوی دولت: یکشنبه ۲۲ آذر ادارات سراسر کشور باز و آماده خدمات‌رسانی به مردم است."
+  },
+  {
+   "t": 1797088278.0,
+   "n": "شلیک مجدددموشک به سمت تنگه هرمز",
+   "fa": "🚨شلیک مجدددموشک به سمت تنگه هرمز"
   }
  ],
  "usage": {
   "date": "2026-12-12",
-  "requests": 104
+  "requests": 105
  },
  "flip": 7236,
- "quote_n": 3572,
+ "quote_n": 3573,
  "feed": [
-  {
-   "t": 1797009892.0,
-   "tx": "🚨تصاویری از شلیک موشک‌ها به سمت تنگه هرمز"
-  },
   {
    "t": 1797010355.0,
    "tx": "🚨 〰️🚨گزارش‌های تاییدنشده‌ای مبنی بر وقوع انفجاری از سمت دریا در جاسک به گوش رسیده است."
@@ -1913,14 +1915,13 @@
   {
    "t": 1797088119.0,
    "tx": "💢فردا همه ادارات کشور باز است\n\nسخنگوی دولت: یکشنبه ۲۲ آذر ادارات سراسر کشور باز و آماده خدمات‌رسانی به مردم است."
+  },
+  {
+   "t": 1797088278.0,
+   "tx": "🚨شلیک مجدددموشک به سمت تنگه هرمز"
   }
  ],
  "signals": [
-  {
-   "t": 1797001859.5610616,
-   "s": 4,
-   "p": 35
-  },
   {
    "t": 1797002157.2012575,
    "s": 3,
@@ -2495,6 +2496,11 @@
    "t": 1797088263.249114,
    "s": 3,
    "p": 40
+  },
+  {
+   "t": 1797088559.228017,
+   "s": 4,
+   "p": 70
   }
  ],
  "risk": {
