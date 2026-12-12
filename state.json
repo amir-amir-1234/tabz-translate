@@ -398,7 +398,8 @@
     "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1",
     "https://www.foxnews.com/world/trump-renders-verdict-netanyahu-exit",
     "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
-    "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself"
+    "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+    "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report"
    ]
   },
   "WSJ": {
@@ -1517,7 +1518,7 @@
  ],
  "usage": {
   "date": "2026-12-12",
-  "requests": 2
+  "requests": 3
  },
  "flip": 7194,
  "quote_n": 3551,
