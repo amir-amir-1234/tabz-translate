@@ -1104,7 +1104,8 @@
     "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
     "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
     "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
-    "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
+    "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+    "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html"
    ]
   },
   "Treasury": {
@@ -1376,19 +1377,20 @@
    "t": 1797069207.0,
    "n": "قیمت نفت برنت همچنان در بازه ۸۴ دلار نوسان دارد",
    "fa": "💢قیمت نفت برنت همچنان در بازه ۸۴ دلار نوسان دارد"
+  },
+  {
+   "t": 1797069664.0,
+   "n": "iran war could usher in a new energy world order the war with iran has spurred investments in electric vehicles solar panels and other technologies that insulate people from high oil and gas prices but will that continue if fuel prices fall",
+   "fa": "⭕️ جنگ با ایران می‌تواند نظم نوین انرژی را رقم بزند به گزارش نیویورک تایمز جنگ با ایران سرمایه‌گذاری‌ها در خودروهای برقی، پنل‌های خورشیدی و سایر فناوری‌هایی را تسریع کرده است که مردم را در برابر قیمت‌های بالای نفت و گاز مصون می‌سازند. با این حال این پرسش مطرح است که اگر قیمت سوخت کاهش یابد، آیا این روند ادامه خواهد یافت یا خیر."
   }
  ],
  "usage": {
   "date": "2026-12-12",
-  "requests": 60
+  "requests": 62
  },
- "flip": 7213,
- "quote_n": 3563,
+ "flip": 7214,
+ "quote_n": 3564,
  "feed": [
-  {
-   "t": 1796995809.0,
-   "tx": "⭕️پزشکیان خطاب به ترامپ و بسنت: کلید برق اتاق من روی دیوار است؛ نه روی میز وزارت خزانه‌داری آمریکا\n\n‏مردم حق دارند من را در قبال قطعی برق مسئول بدانند. اما اگر شما به اینکه خانواده‌های عادی را در تاریکی رها می‌کنید افتخار می‌کنید، این بیشتر به شخصیت شما مربوط است تا ایران."
-  },
   {
    "t": 1796996332.0,
    "tx": "⭕️روح‌الله متفکرآزاد، نماینده مجلس:\n\nصرفه‌جویی در مصرف انرژی یک وظیفه ملیه."
@@ -1784,14 +1786,13 @@
   {
    "t": 1797069207.0,
    "tx": "💢قیمت نفت برنت همچنان در بازه ۸۴ دلار نوسان دارد"
+  },
+  {
+   "t": 1797069664.0,
+   "tx": "⭕️ جنگ با ایران می‌تواند نظم نوین انرژی را رقم بزند\n\nبه گزارش نیویورک تایمز جنگ با ایران سرمایه‌گذاری‌ها در خودروهای برقی، پنل‌های خورشیدی و سایر فناوری‌هایی را تسریع کرده است که مردم را در برابر قیمت‌های بالای نفت و گاز مصون می‌سازند. با این حال این پرسش مطرح است که اگر قیمت سوخت کاهش یابد، آیا این روند ادامه خواهد یافت یا خیر."
   }
  ],
  "signals": [
-  {
-   "t": 1796983288.4000025,
-   "s": 4,
-   "p": 30
-  },
   {
    "t": 1796983556.3424406,
    "s": 5,
@@ -2446,6 +2447,11 @@
    "t": 1797069358.7178946,
    "s": 3,
    "p": 50
+  },
+  {
+   "t": 1797069952.3109784,
+   "s": 3,
+   "p": 40
   }
  ],
  "risk": {
