@@ -10,7 +10,7 @@
    "last_id": 138029
   },
   "TelNews_Magazine": {
-   "last_id": 105778
+   "last_id": 105779
   },
   "NE_WG": {
    "last_id": 121460
@@ -1226,11 +1226,6 @@
  },
  "recent": [
   {
-   "t": 1797130800.0,
-   "n": "behind xi s purge of shanghai boss clashes over ai policy investigators looking into the city s former party chief have questioned ai company executives",
-   "fa": "⭕️ تحقیقات درباره برکناری مقام ارشد شانگهای با تمرکز بر سیاست‌های هوش مصنوعی به گزارش وال‌استریت ژورنال بازرسانی که پرونده دبیر پیشین حزب در این شهر را بررسی می‌کنند، مدیران شرکت‌های هوش مصنوعی را مورد بازجویی قرار داده‌اند."
-  },
-  {
    "t": 1797131664.0,
    "n": "west asian intelligence sources tell u s government funded news outlet al hurra news that strikes have been launched from iraqi territory towards saudi arabia over the past week west asian intelligence sources tell al hurra news that iraqi prime minister ali al zaidi promised saudi arabia he would work to stop the attacks and saudi arabia agreed not to retaliate in exchange an iraqi security offic",
    "fa": "🇮🇶🇸🇦⚡️ — منابع اطلاعاتی غرب آسیا به رسانه دولتی آمریکا الحرة اعلام کردند که طی هفته گذشته حملاتی از خاک عراق به سمت عربستان سعودی انجام شده است. منابع اطلاعاتی غرب آسیا به الحرة گفتند که علی الفالح الزیدی، نخست‌وزیر عراق، به عربستان سعودی وعده داد که برای متوقف کردن حملات تلاش خواهد کرد و در ازای آن، عربستان موافقت کرد که تلافی نکند. همچنین گزارش شده است که یک مقام امنیتی عراقی برای دیدار با سردار"
@@ -1524,19 +1519,20 @@
    "t": 1797164451.0,
    "n": "eisenkot gets to work in israel even as protests erupt prime minister gadi eisenkot has promised to repair the country s internal divisions but thousands turned out to denounce his government overnight answering the call of benjamin netanyahu",
    "fa": "🔴 آغاز به کار گادی آیزنکوت در اسرائیل همزمان با شکل‌گیری اعتراضات گسترده به گزارش نیویورک تایمز گادی آیزنکوت، نخست‌وزیر، وعده داده است که دودستگی‌های داخلی کشور را ترمیم کند، اما همزمان هزاران نفر شبانه با پاسخ به فراخوان بنیامین نتانیاهو به خیابان‌ها آمدند تا دولت او را محکوم کنند."
+  },
+  {
+   "t": 1797166797.0,
+   "n": "وزیرخارجه جدید اسرائیل ما بدون هیچ تردیدی با ایران حماس و حزب الله خواهیم جنگید",
+   "fa": "⭕️وزیرخارجه جدید اسرائیل: ما بدون هیچ تردیدی با ایران، حماس و حزب‌الله خواهیم جنگید"
   }
  ],
  "usage": {
   "date": "2026-12-13",
-  "requests": 79
+  "requests": 80
  },
- "flip": 7331,
- "quote_n": 3601,
+ "flip": 7332,
+ "quote_n": 3602,
  "feed": [
-  {
-   "t": 1797093345.0,
-   "tx": "⭕️توانیر :\n\nبا یک میلیون و ۶۰۶ هزار مشترک پرمصرف و بدمصرف برخورد قانونی می‌شود"
-  },
   {
    "t": 1797093627.0,
    "tx": "🔴واردات خودرو به مناطق آزاد تا اطلاع ثانوی ممنوع شد!"
@@ -1932,14 +1928,13 @@
   {
    "t": 1797164451.0,
    "tx": "🔴 آغاز به کار گادی آیزنکوت در اسرائیل همزمان با شکل‌گیری اعتراضات گسترده\n\nبه گزارش نیویورک تایمز گادی آیزنکوت، نخست‌وزیر، وعده داده است که دودستگی‌های داخلی کشور را ترمیم کند، اما همزمان هزاران نفر شبانه با پاسخ به فراخوان بنیامین نتانیاهو به خیابان‌ها آمدند تا دولت او را محکوم کنند."
+  },
+  {
+   "t": 1797166797.0,
+   "tx": "⭕️وزیرخارجه جدید اسرائیل: ما بدون هیچ تردیدی با ایران، حماس و حزب‌الله خواهیم جنگید"
   }
  ],
  "signals": [
-  {
-   "t": 1797080144.9381511,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1797081057.722624,
    "s": 3,
@@ -2554,6 +2549,11 @@
    "t": 1797164761.428787,
    "s": 4,
    "p": 40
+  },
+  {
+   "t": 1797166870.7829437,
+   "s": 4,
+   "p": 45
   }
  ],
  "risk": {
