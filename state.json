@@ -405,7 +405,8 @@
     "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
     "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances",
     "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
-    "https://www.foxnews.com/world/lech-walesa-reflects-polands-triumph-over-communism-warns-new-generation-against-its-return"
+    "https://www.foxnews.com/world/lech-walesa-reflects-polands-triumph-over-communism-warns-new-generation-against-its-return",
+    "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20"
    ]
   },
   "WSJ": {
@@ -1936,11 +1937,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797110156.5861185,
-   "s": 4,
-   "p": 65
-  },
   {
    "t": 1797110750.5556467,
    "s": 3,
