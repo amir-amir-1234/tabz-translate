@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138028
+   "last_id": 138029
   },
   "TelNews_Magazine": {
    "last_id": 105777
   },
   "NE_WG": {
-   "last_id": 121459
+   "last_id": 121460
   }
  },
  "fails": {},
@@ -1111,7 +1111,8 @@
     "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
     "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
     "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-    "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
+    "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+    "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
    ]
   },
   "Treasury": {
@@ -1224,11 +1225,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1797130623.0,
-   "n": "archival satellite imagery dated november 2025 shows clear satellite imagery of the people s liberation army air force s gj x unofficial designation stealth uav the gj x uav program is highly classified by the plaaf with no information being publicly shared about the project the gj x has several design features that emphasize radar signature reduction and has a wingspan of 42 meters the same wings",
-   "fa": "🇨🇳⚡️ — تصاویر آرشیوی ماهواره‌ای متعلق به نوامبر ۲۰۲۵، تصاویر واضحی از پهپاد رادارگریز «GJ-X» [نام‌گذاری غیررسمی] متعلق به نیروی هوایی ارتش آزادی‌بخش خلق چین را نشان می‌دهد. برنامه پهپادی «GJ-X» به شدت توسط نیروی هوایی چین طبقه‌بندی شده و هیچ اطلاعاتی به صورت عمومی درباره آن به اشتراک گذاشته نشده است. این پهپاد دارای چندین ویژگی طراحی است که بر کاهش سطح مقطع راداری تأکید دارد و دارای گستردگی بالی د"
-  },
   {
    "t": 1797130800.0,
    "n": "behind xi s purge of shanghai boss clashes over ai policy investigators looking into the city s former party chief have questioned ai company executives",
@@ -1523,19 +1519,20 @@
    "t": 1797164086.0,
    "n": "شعار دیشب تجمعات شبانه جواب ما به آمریکا رزمیه قطر و امارات که دست گرمیه",
    "fa": "⭕️شعار دیشب تجمعات شبانه: جواب ما به آمریکا رزمیه، قطر و امارات که دست گرمیه"
+  },
+  {
+   "t": 1797164451.0,
+   "n": "eisenkot gets to work in israel even as protests erupt prime minister gadi eisenkot has promised to repair the country s internal divisions but thousands turned out to denounce his government overnight answering the call of benjamin netanyahu",
+   "fa": "🔴 آغاز به کار گادی آیزنکوت در اسرائیل همزمان با شکل‌گیری اعتراضات گسترده به گزارش نیویورک تایمز گادی آیزنکوت، نخست‌وزیر، وعده داده است که دودستگی‌های داخلی کشور را ترمیم کند، اما همزمان هزاران نفر شبانه با پاسخ به فراخوان بنیامین نتانیاهو به خیابان‌ها آمدند تا دولت او را محکوم کنند."
   }
  ],
  "usage": {
   "date": "2026-12-13",
-  "requests": 77
+  "requests": 79
  },
- "flip": 7330,
- "quote_n": 3600,
+ "flip": 7331,
+ "quote_n": 3601,
  "feed": [
-  {
-   "t": 1797093215.0,
-   "tx": "🇺🇸❌〰️🇮🇷 بر اساس اطلاعات منتشرشده، ناو آبی‌خاکی «ماکین آیلند» در فاصله ۷۰۰ کیلومتری از سواحل ایران قرار دارد"
-  },
   {
    "t": 1797093345.0,
    "tx": "⭕️توانیر :\n\nبا یک میلیون و ۶۰۶ هزار مشترک پرمصرف و بدمصرف برخورد قانونی می‌شود"
@@ -1931,14 +1928,13 @@
   {
    "t": 1797164086.0,
    "tx": "⭕️شعار دیشب تجمعات شبانه:\n\nجواب ما به آمریکا رزمیه، قطر و امارات که دست گرمیه"
+  },
+  {
+   "t": 1797164451.0,
+   "tx": "🔴 آغاز به کار گادی آیزنکوت در اسرائیل همزمان با شکل‌گیری اعتراضات گسترده\n\nبه گزارش نیویورک تایمز گادی آیزنکوت، نخست‌وزیر، وعده داده است که دودستگی‌های داخلی کشور را ترمیم کند، اما همزمان هزاران نفر شبانه با پاسخ به فراخوان بنیامین نتانیاهو به خیابان‌ها آمدند تا دولت او را محکوم کنند."
   }
  ],
  "signals": [
-  {
-   "t": 1797078065.6564262,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1797078959.2952938,
    "s": 4,
@@ -2563,6 +2559,11 @@
    "t": 1797164160.7108548,
    "s": 4,
    "p": 35
+  },
+  {
+   "t": 1797164761.428787,
+   "s": 4,
+   "p": 40
   }
  ],
  "risk": {
