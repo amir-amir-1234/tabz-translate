@@ -1110,7 +1110,8 @@
     "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
     "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
     "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-    "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html"
+    "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+    "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
    ]
   },
   "Treasury": {
@@ -1223,11 +1224,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1797093215.0,
-   "n": "بر اساس اطلاعات منتشرشده ناو آبی خاکی ماکین آیلند در فاصله ۷۰۰ کیلومتری از سواحل ایران قرار دارد",
-   "fa": "🇺🇸❌〰️🇮🇷 بر اساس اطلاعات منتشرشده، ناو آبی‌خاکی «ماکین آیلند» در فاصله ۷۰۰ کیلومتری از سواحل ایران قرار دارد"
-  },
   {
    "t": 1797093345.0,
    "n": "توانیر با یک میلیون و ۶۰۶ هزار مشترک پرمصرف و بدمصرف برخورد قانونی می شود",
@@ -1441,7 +1437,7 @@
  ],
  "usage": {
   "date": "2026-12-13",
-  "requests": 7
+  "requests": 8
  },
  "flip": 7281,
  "quote_n": 3587,
