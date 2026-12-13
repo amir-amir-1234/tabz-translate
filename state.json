@@ -406,7 +406,8 @@
     "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances",
     "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
     "https://www.foxnews.com/world/lech-walesa-reflects-polands-triumph-over-communism-warns-new-generation-against-its-return",
-    "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20"
+    "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+    "https://www.foxnews.com/world/texas-teen-sister-found-shot-buried-under-concrete-mexico-after-vanishing-atv-ride-officials"
    ]
   },
   "WSJ": {
@@ -2660,17 +2661,17 @@
  ],
  "risk": {
   "base": 70,
-  "ts": 1797198064.2526255,
+  "ts": 1797204666.562572,
   "attack": false,
   "decay": false,
-  "n": 145,
-  "raw": 74.8,
+  "n": 144,
+  "raw": 75.5,
   "shares": {
    "1": 0,
    "2": 1,
-   "3": 43,
+   "3": 44,
    "4": 48,
-   "5": 8
+   "5": 7
   }
  },
  "attack_ts": 1794422166.7186296,
