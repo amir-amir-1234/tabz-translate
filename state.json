@@ -10,10 +10,10 @@
    "last_id": 138061
   },
   "TelNews_Magazine": {
-   "last_id": 105806
+   "last_id": 105808
   },
   "NE_WG": {
-   "last_id": 121496
+   "last_id": 121497
   }
  },
  "fails": {},
@@ -1227,11 +1227,6 @@
  },
  "recent": [
   {
-   "t": 1797162018.0,
-   "n": "bbc one of the reports from the last few days of strikes was of medical staff in gaza performing an operation to deliver a baby from a woman who was killed during an israeli strike that doesn t sound like targeted action against terrorists which you claim israel s president herzog we have no idea to that effect honestly and i ll say furthermore i am the head of state of israel i m a non executive ",
-   "fa": "🇮🇱🇵🇸⚡️ — بی‌بی‌سی: یکی از گزارش‌های حملات چند روز گذشته حاکی از آن بود که کادر پزشکی در غزه عمل جراحی برای بیرون کشیدن نوزاد از رحم زنی که طی حمله اسرائیل کشته شده بود، انجام دادند. این شبیه به اقدام هدفمند علیه تروریست‌ها نیست که شما ادعا می‌کنید. رئیس‌جمهور اسرائیل، هرتزوگ: راستش را بخواهید، ما هیچ اطلاعی از چنین چیزی نداریم و بیشتر از این می‌گویم. من رئیس کشور اسرائیل هستم. من یک رئیس کشور غیر "
-  },
-  {
    "t": 1797162076.0,
    "n": "israel s president herzog if god forbid anything would have happened to britain your military would have acted the same we went into gaza in order to undermine and take out the infrastructure of terror",
    "fa": "🇮🇱🇵🇸🇬🇧⚡️ — اسحاق هرتزوگ، رئیس‌جمهور اسرائیل: اگر، خدا ناکرده، اتفاقی برای بریتانیا می‌افتاد، ارتش شما نیز به همین شکل عمل می‌کرد. ما برای تضعیف و از بین بردن زیرساخت‌های ترور وارد غزه شدیم."
@@ -1525,19 +1520,20 @@
    "t": 1797184118.0,
    "n": "iran s foreign minister araghchi on u s pressure iran cannot be sanctioned and cannot be blockaded and it has never surrendered and will never surrender to america s demands through economic pressure there is no way except to speak with the iranian people in the language of respect and dignity and to reach an honorable solution through a political dialogue based on justice and fairness",
    "fa": "🇮🇷🇺🇸⚡️ — وزیر امور خارجه ایران، عراقچی، در خصوص فشارهای ایالات متحده: ایران قابل تحریم و محاصره نیست و هرگز در برابر خواسته‌های آمریکا از طریق فشار اقتصادی تسلیم نشده و نخواهد شد. راهی جز گفتگو با ملت ایران با زبان احترام و کرامت و دستیابی به راه حلی شرافتمندانه از طریق گفتگوی سیاسی مبتنی بر عدالت و انصاف وجود ندارد."
+  },
+  {
+   "t": 1797185626.0,
+   "n": "کان نیوز آیزنکوت میگه رژیم ایران نباید تغییر کنه ولی باید با فشار اقتصادی در حالت ضعیف خودش بمونه",
+   "fa": "⭕️کان نیوز : آیزنکوت میگه رژیم ایران نباید تغییر کنه ولی باید با فشار اقتصادی در حالت ضعیف خودش بمونه"
   }
  ],
  "usage": {
   "date": "2026-12-13",
-  "requests": 136
+  "requests": 137
  },
- "flip": 7370,
- "quote_n": 3622,
+ "flip": 7371,
+ "quote_n": 3623,
  "feed": [
-  {
-   "t": 1797144115.0,
-   "tx": "❌طرح استیضاح رئیس جمهور به پنج امضا رسید\n\n‎"
-  },
   {
    "t": 1797144641.0,
    "tx": "💢چمران: ناترازی گاز؛ هدیه دولت ترامپ به مردم ایران است"
@@ -1933,6 +1929,10 @@
   {
    "t": 1797184118.0,
    "tx": "🇮🇷🇺🇸⚡️ — وزیر امور خارجه ایران، عراقچی، در خصوص فشارهای ایالات متحده:\nایران قابل تحریم و محاصره نیست و هرگز در برابر خواسته‌های آمریکا از طریق فشار اقتصادی تسلیم نشده و نخواهد شد.\n\nراهی جز گفتگو با ملت ایران با زبان احترام و کرامت و دستیابی به راه حلی شرافتمندانه از طریق گفتگوی سیاسی مبتنی بر عدالت و انصاف وجود ندارد."
+  },
+  {
+   "t": 1797185626.0,
+   "tx": "⭕️کان نیوز :\n\nآیزنکوت میگه رژیم ایران نباید تغییر کنه ولی باید با فشار اقتصادی در حالت ضعیف خودش بمونه"
   }
  ],
  "signals": [
@@ -2620,6 +2620,11 @@
    "t": 1797184261.0947766,
    "s": 4,
    "p": 35
+  },
+  {
+   "t": 1797185752.3042972,
+   "s": 4,
+   "p": 45
   }
  ],
  "risk": {
