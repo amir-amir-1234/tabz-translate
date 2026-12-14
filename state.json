@@ -410,7 +410,8 @@
     "https://www.foxnews.com/world/texas-teen-sister-found-shot-buried-under-concrete-mexico-after-vanishing-atv-ride-officials",
     "https://www.foxnews.com/world/israeli-police-blast-ben-gvir-water-cannon-netanyahu-urges-protesters-rise",
     "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
-    "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts"
+    "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
+    "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack"
    ]
   },
   "WSJ": {
@@ -1537,7 +1538,7 @@
  ],
  "usage": {
   "date": "2026-12-14",
-  "requests": 97
+  "requests": 98
  },
  "flip": 7451,
  "quote_n": 3663,
@@ -1944,16 +1945,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797170752.3349257,
-   "s": 3,
-   "p": 30
-  },
-  {
-   "t": 1797170755.7215562,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1797171355.9966245,
    "s": 3,
