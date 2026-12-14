@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113019
+   "last_id": 113020
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,7 +10,7 @@
    "last_id": 138149
   },
   "TelNews_Magazine": {
-   "last_id": 105868
+   "last_id": 105869
   },
   "NE_WG": {
    "last_id": 121579
@@ -1237,11 +1237,6 @@
  },
  "recent": [
   {
-   "t": 1797238426.0,
-   "n": "israeli pm gadi eisenkot on improving israel s international standing the international situation requires us to make improvements in this area as well and this is the first step beginning today at this meeting by taking responsibility for the past we are taking responsibility for the past",
-   "fa": "🇮🇱⚡️ — گادی آیزنکوت، نخست‌وزیر اسرائیل درباره بهبود جایگاه بین‌المللی اسرائیل: وضعیت بین‌المللی ایجاب می‌کند که ما در این زمینه نیز پیشرفت‌هایی ایجاد کنیم و این اولین قدم است که از امروز در این نشست با پذیرش مسئولیت گذشته آغاز می‌شود. ما مسئولیت گذشته را می‌پذیریم."
-  },
-  {
    "t": 1797238495.0,
    "n": "israeli pm gadi eisenkot the pain of the war cannot be erased the failures of the past cannot be erased but we can learn from them for the future first so that such an event never happens again second so that the heavy cloud hanging over parts of israeli society today can be lifted",
    "fa": "🇮🇱⚡️ — گادی آیزنکوت، نخست‌وزیر اسرائیل: درد جنگ را نمی‌توان پاک کرد. شکست‌های گذشته را نمی‌توان پاک کرد، اما می‌توانیم برای آینده از آن‌ها درس بگیرید. اول، تا چنین رویدادی دیگر هرگز تکرار نشود. دوم، تا ابر سنگینی که امروز بر بخش‌هایی از جامعه اسرائیل سایه افکنده است، برداشته شود."
@@ -1535,19 +1530,20 @@
    "t": 1797264271.0,
    "n": "دیشب تو شیراز موکب های تجمعات شبانه توسط چند نفر به آتش کشیده شدن",
    "fa": "‼️دیشب تو شیراز موکب های تجمعات شبانه توسط چند نفر به آتش کشیده شدن :"
+  },
+  {
+   "t": 1797264661.0,
+   "n": "نیویورک تایمز آیزنکوت از روند دیپلماتیک درباره ایران حمایت می کند",
+   "fa": "⭕️نیویورک‌تایمز: آیزنکوت از روند دیپلماتیک درباره ایران حمایت می‌کند"
   }
  ],
  "usage": {
   "date": "2026-12-14",
-  "requests": 128
+  "requests": 129
  },
- "flip": 7464,
- "quote_n": 3672,
+ "flip": 7465,
+ "quote_n": 3673,
  "feed": [
-  {
-   "t": 1797200793.0,
-   "tx": "🇳🇪🇮🇷‼️👀عباس عراقچی وارد نیجر شد!!"
-  },
   {
    "t": 1797202243.0,
    "tx": "❌فروش محصولات ۱۲۵ برند خارجی از جمله آدیداس، نایک، پوما، گوچی و... در ایران ممنوع شد!"
@@ -1943,6 +1939,10 @@
   {
    "t": 1797264271.0,
    "tx": "‼️دیشب تو شیراز موکب های تجمعات شبانه توسط چند نفر به آتش کشیده شدن :"
+  },
+  {
+   "t": 1797264661.0,
+   "tx": "⭕️نیویورک‌تایمز: آیزنکوت از روند دیپلماتیک درباره ایران حمایت می‌کند"
   }
  ],
  "signals": [
@@ -2690,6 +2690,11 @@
    "t": 1797264354.8078852,
    "s": 3,
    "p": 30
+  },
+  {
+   "t": 1797264973.1665308,
+   "s": 2,
+   "p": 55
   }
  ],
  "risk": {
