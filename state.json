@@ -415,7 +415,8 @@
     "https://www.foxnews.com/world/exclusive-inside-push-win-trumps-backing-next-un-chief",
     "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
     "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
-    "https://www.foxnews.com/world/ukraine-turns-drone-warfare-head-lifesaving-battlefield-innovation"
+    "https://www.foxnews.com/world/ukraine-turns-drone-warfare-head-lifesaving-battlefield-innovation",
+    "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles"
    ]
   },
   "WSJ": {
@@ -2767,17 +2768,17 @@
   }
  ],
  "risk": {
-  "base": 69,
-  "ts": 1797286567.610189,
+  "base": 70,
+  "ts": 1797291063.3859758,
   "attack": false,
   "decay": false,
-  "n": 160,
-  "raw": 63.1,
+  "n": 163,
+  "raw": 64.5,
   "shares": {
    "1": 1,
    "2": 4,
-   "3": 36,
-   "4": 49,
+   "3": 35,
+   "4": 50,
    "5": 11
   }
  },
