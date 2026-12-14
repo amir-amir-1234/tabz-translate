@@ -412,7 +412,8 @@
     "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
     "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
     "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
-    "https://www.foxnews.com/world/exclusive-inside-push-win-trumps-backing-next-un-chief"
+    "https://www.foxnews.com/world/exclusive-inside-push-win-trumps-backing-next-un-chief",
+    "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
    ]
   },
   "WSJ": {
@@ -2735,17 +2736,17 @@
  ],
  "risk": {
   "base": 70,
-  "ts": 1797277561.316197,
+  "ts": 1797280272.3184156,
   "attack": false,
   "decay": false,
-  "n": 160,
-  "raw": 76.8,
+  "n": 156,
+  "raw": 77.1,
   "shares": {
    "1": 0,
-   "2": 2,
-   "3": 38,
-   "4": 46,
-   "5": 13
+   "2": 3,
+   "3": 37,
+   "4": 48,
+   "5": 12
   }
  },
  "attack_ts": 1794422166.7186296,
