@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 112999
+   "last_id": 113000
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,7 +10,7 @@
    "last_id": 138137
   },
   "TelNews_Magazine": {
-   "last_id": 105861
+   "last_id": 105862
   },
   "NE_WG": {
    "last_id": 121567
@@ -1538,7 +1538,7 @@
  ],
  "usage": {
   "date": "2026-12-14",
-  "requests": 98
+  "requests": 99
  },
  "flip": 7451,
  "quote_n": 3663,
