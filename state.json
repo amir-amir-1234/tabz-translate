@@ -409,7 +409,8 @@
     "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
     "https://www.foxnews.com/world/texas-teen-sister-found-shot-buried-under-concrete-mexico-after-vanishing-atv-ride-officials",
     "https://www.foxnews.com/world/israeli-police-blast-ben-gvir-water-cannon-netanyahu-urges-protesters-rise",
-    "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom"
+    "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
+    "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts"
    ]
   },
   "WSJ": {
@@ -1901,11 +1902,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797157254.297901,
-   "s": 3,
-   "p": 25
-  },
   {
    "t": 1797157549.3128395,
    "s": 4,
