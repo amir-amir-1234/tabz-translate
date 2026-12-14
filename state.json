@@ -1,19 +1,19 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113015
+   "last_id": 113017
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138146
+   "last_id": 138147
   },
   "TelNews_Magazine": {
    "last_id": 105867
   },
   "NE_WG": {
-   "last_id": 121576
+   "last_id": 121577
   }
  },
  "fails": {},
@@ -1539,7 +1539,7 @@
  ],
  "usage": {
   "date": "2026-12-14",
-  "requests": 121
+  "requests": 125
  },
  "flip": 7462,
  "quote_n": 3669,
@@ -1946,11 +1946,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797177052.7471309,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1797177348.5940442,
    "s": 3,
