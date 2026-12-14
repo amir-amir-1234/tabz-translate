@@ -10,7 +10,7 @@
    "last_id": 138124
   },
   "TelNews_Magazine": {
-   "last_id": 105844
+   "last_id": 105845
   },
   "NE_WG": {
    "last_id": 121554
@@ -1117,7 +1117,8 @@
     "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
     "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
     "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
-    "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
+    "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+    "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html"
    ]
   },
   "Treasury": {
@@ -1483,7 +1484,7 @@
  ],
  "usage": {
   "date": "2026-12-14",
-  "requests": 57
+  "requests": 59
  },
  "flip": 7428,
  "quote_n": 3651,
