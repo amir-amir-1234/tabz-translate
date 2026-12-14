@@ -414,7 +414,8 @@
     "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
     "https://www.foxnews.com/world/exclusive-inside-push-win-trumps-backing-next-un-chief",
     "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
-    "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack"
+    "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
+    "https://www.foxnews.com/world/ukraine-turns-drone-warfare-head-lifesaving-battlefield-innovation"
    ]
   },
   "WSJ": {
@@ -1542,7 +1543,7 @@
  ],
  "usage": {
   "date": "2026-12-14",
-  "requests": 212
+  "requests": 213
  },
  "flip": 7523,
  "quote_n": 3695,
