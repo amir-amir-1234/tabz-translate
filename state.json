@@ -418,7 +418,8 @@
     "https://www.foxnews.com/world/ukraine-turns-drone-warfare-head-lifesaving-battlefield-innovation",
     "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles",
     "https://www.foxnews.com/world/caregiver-sings-she-pockets-dementia-patients-cash-panics-when-she-spots-camera",
-    "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid"
+    "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid",
+    "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal"
    ]
   },
   "WSJ": {
@@ -1129,7 +1130,8 @@
     "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
     "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
     "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-    "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+    "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+    "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html"
    ]
   },
   "Treasury": {
@@ -1243,11 +1245,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1797285693.0,
-   "n": "ارتش اسراییل مقر اصلی حزب الله را در منطقه نبی شیت تخریب کرد جنگنده های اسراییلی به فرمان گادی ایزنکوت در عمق لبنان این مقر را هدف قرار دادند",
-   "fa": "🇮🇱〰️❌🇱🇧🏴 ارتش اسراییل مقر اصلی حزب‌الله را در منطقه نبی‌شیت تخریب کرد،جنگنده‌های اسراییلی به فرمان گادی ایزنکوت در عمق لبنان این مقر را هدف قرار دادند."
-  },
   {
    "t": 1797286313.0,
    "n": "سخنگوی سپاه پاسداران با لحنی تمسخرآمیز ادعا تصاویر ماهواره ای نشان می دهند نفتکش متعلق به شرکت acers در تنگه هرمز در حال سوختن است این موضوع صحت ندارد واقعیت این کشتی در حال انتشار یک علامت دود معمولی است که از فضا قابل مشاهده است تا موفقیت چشمگیر عملیات آزادی کشتیرانی فرماندهی مرکزی آمریکا را نشان دهد",
@@ -1431,7 +1428,7 @@
  ],
  "usage": {
   "date": "2026-12-15",
-  "requests": 41
+  "requests": 42
  },
  "flip": 7540,
  "quote_n": 3708,
