@@ -10,7 +10,7 @@
    "last_id": 138243
   },
   "TelNews_Magazine": {
-   "last_id": 105963
+   "last_id": 105964
   },
   "NE_WG": {
    "last_id": 121677
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/israeli-combat-medicine-slashes-idf-deaths-after-oct-7-draws-us-military-interest",
     "https://www.foxnews.com/world/inside-global-anti-israel-protests-organizers-activate-digital-playbook-street-demands-vilify-israel",
     "https://www.foxnews.com/world/france-devouring-itself-school-riots-reveal-crisis-far-bigger-than-broken-classrooms",
     "https://www.foxnews.com/world/massive-7-7-magnitude-earthquake-strikes-panama-officials-investigate-potential-tsunami-threat",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles",
     "https://www.foxnews.com/world/caregiver-sings-she-pockets-dementia-patients-cash-panics-when-she-spots-camera",
     "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid",
-    "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal"
+    "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal",
+    "https://www.foxnews.com/world/argentina-president-keeps-cards-close-chest-g20-summit-amid-200-year-uk-territory-dispute"
    ]
   },
   "WSJ": {
@@ -1248,16 +1248,6 @@
  },
  "recent": [
   {
-   "t": 1797316566.0,
-   "n": "ترامپ در اجلاس گروه ۲۰ گفت بعضی از رهبران حاضر را دوست ندارم و برای چند نفرشان حتی ذره ای احترام قائل نیستم",
-   "fa": "⭕️ترامپ در اجلاس گروه ۲۰ گفت بعضی از رهبران حاضر را دوست ندارم و برای چند نفرشان «حتی ذره‌ای» احترام قائل نیستم!"
-  },
-  {
-   "t": 1797316801.0,
-   "n": "روزنامه الشرق الاوسط گزارش می دهد بر اساس یک نظرسنجی که پس از نخست وزیری آیزنکوت در اسرائیل انجام شده است حداقل 65 درصد از اسرائیلی ها از یک حمله نظامی فوری به ایران حمایت می کنند",
-   "fa": "⭕️ روزنامه الشرق الاوسط گزارش می‌دهد: بر اساس یک نظرسنجی که پس از نخست وزیری آیزنکوت در اسرائیل انجام شده است، حداقل 65 درصد از اسرائیلی‌ها از یک حمله نظامی فوری به ایران حمایت می‌کنند"
-  },
-  {
    "t": 1797317604.0,
    "n": "فرمانده کل سپاه تمامی پدافند ها تقویت شدن دشمن هیچ غلطی نمیتونه بکنه",
    "fa": "⭕️فرمانده کل سپاه: تمامی پدافند ها تقویت شدن، دشمن هیچ غلطی نمیتونه بکنه."
@@ -1545,7 +1535,7 @@
  ],
  "usage": {
   "date": "2026-12-15",
-  "requests": 141
+  "requests": 142
  },
  "flip": 7575,
  "quote_n": 3725,
@@ -1952,16 +1942,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797273351.0590587,
-   "s": 5,
-   "p": 75
-  },
-  {
-   "t": 1797273355.0116117,
-   "s": 5,
-   "p": 80
-  },
   {
    "t": 1797273670.3633828,
    "s": 3,
