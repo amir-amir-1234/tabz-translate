@@ -10,7 +10,7 @@
    "last_id": 138225
   },
   "TelNews_Magazine": {
-   "last_id": 105942
+   "last_id": 105943
   },
   "NE_WG": {
    "last_id": 121656
@@ -1240,7 +1240,8 @@
     "https://ofac.treasury.gov/recent-actions/20261208",
     "https://ofac.treasury.gov/recent-actions/20261209",
     "https://ofac.treasury.gov/recent-actions/20261210",
-    "https://ofac.treasury.gov/recent-actions/20261214"
+    "https://ofac.treasury.gov/recent-actions/20261214",
+    "https://ofac.treasury.gov/recent-actions/20261215"
    ]
   }
  },
@@ -1473,7 +1474,7 @@
  ],
  "usage": {
   "date": "2026-12-15",
-  "requests": 80
+  "requests": 81
  },
  "flip": 7558,
  "quote_n": 3716,
@@ -1880,16 +1881,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797260778.360215,
-   "s": 4,
-   "p": 30
-  },
-  {
-   "t": 1797260781.8881135,
-   "s": 4,
-   "p": 20
-  },
   {
    "t": 1797261363.823263,
    "s": 3,
