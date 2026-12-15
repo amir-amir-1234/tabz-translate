@@ -10,7 +10,7 @@
    "last_id": 138221
   },
   "TelNews_Magazine": {
-   "last_id": 105935
+   "last_id": 105936
   },
   "NE_WG": {
    "last_id": 121649
@@ -1246,11 +1246,6 @@
  },
  "recent": [
   {
-   "t": 1797300000.0,
-   "n": "the 12 hours of terror aboard a tanker attacked twice by iran missile strikes on the tara gas lay bare the human cost of keeping oil and gas flowing from gulf waters",
-   "fa": "🔴 دوازده ساعت ترور و هراس روی یک نفتکش که دو بار مورد حمله قرار گرفت به گزارش وال‌استریت ژورنال، حملات موشکی به کشتی گازی تارا بهای انسانی تداوم جریان یافتن نفت و گاز از آب‌های خلیج فارس را آشکار کرد."
-  },
-  {
    "t": 1797309601.0,
    "n": "عراقچی در ادامه سفر خود به آفریقا وارد غنا شد",
    "fa": "💢عراقچی در ادامه سفر خود به آفریقا وارد غنا شد"
@@ -1438,7 +1433,7 @@
  ],
  "usage": {
   "date": "2026-12-15",
-  "requests": 67
+  "requests": 71
  },
  "flip": 7553,
  "quote_n": 3715,
