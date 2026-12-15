@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113113
+   "last_id": 113117
   },
   "khabarfouri": {
    "last_id": 569949
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/france-devouring-itself-school-riots-reveal-crisis-far-bigger-than-broken-classrooms",
     "https://www.foxnews.com/world/massive-7-7-magnitude-earthquake-strikes-panama-officials-investigate-potential-tsunami-threat",
     "https://www.foxnews.com/world/who-navi-pillay-nobel-peace-prize-winners-un-record-renews-fierce-antisemitism-accusations",
     "https://www.foxnews.com/world/thousands-flood-brussels-streets-anti-austerity-protests-erupt-clashes-police",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid",
     "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal",
     "https://www.foxnews.com/world/argentina-president-keeps-cards-close-chest-g20-summit-amid-200-year-uk-territory-dispute",
-    "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees"
+    "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees",
+    "https://www.foxnews.com/world/leaked-uk-envoy-memo-calls-trump-more-angry-bird-lame-duck-hours-g20-handover"
    ]
   },
   "WSJ": {
@@ -1249,11 +1249,6 @@
  },
  "recent": [
   {
-   "t": 1797345262.0,
-   "n": "وزیر خارجه اسرائیل یائیر لاپید من پاسخی برای همه کسانی دارم که گفته اند نه تنها جنگی در غزه در جریان است بلکه یک تراژدی انسانی فاجعه بار نیز رخ داده است پاسخ من این است شما درست می گویید و ما باید به این موضوع رسیدگی کنیم همانطور که در جلسه خود انجام دادیم به نظر من کاملا مشخص است که چه کسی مسئول وضعیت موجود در غزه است حماس",
-   "fa": "🇮🇱 وزیر خارجه اسرائیل، یائیر لاپید: من پاسخی برای همه کسانی دارم که گفته‌اند نه تنها جنگی در غزه در جریان است، بلکه یک تراژدی انسانی فاجعه‌بار نیز رخ داده است. پاسخ من این است: شما درست می‌گویید. و ما باید به این موضوع رسیدگی کنیم، همانطور که در جلسه خود انجام دادیم. به نظر من، کاملاً مشخص است که چه کسی مسئول وضعیت موجود در غزه است: حماس."
-  },
-  {
    "t": 1797345955.0,
    "n": "رزمایش بی سابقه لشکر ۹۱ ارتش اسرائیل در خاک لبنان شبکه عبری زبان ۱۵ تلویزیون اسرائیل گزارش داد که لشکر ۹۱ ارتش اسرائیل برای نخستین بار در حال انجام تمرینات و رزمایش های نظامی در داخل اراضی لبنان است این رزمایش ها سناریوهای مختلف رزمی را شبیه سازی کرده و با تمرکز ویژه بر تهدید پهپادها در چارچوب درس های جنگ و حوادث هفتم اکتبر برگزار می شود",
    "fa": "🇮🇱🇱🇧رزمایش بی‌سابقه لشکر ۹۱ ارتش \"اسرائیل\" در خاک لبنان 💢شبکه عبری‌زبان ۱۵ تلویزیون اسرائیل گزارش داد که لشکر ۹۱ ارتش \"اسرائیل\" برای نخستین بار در حال انجام تمرینات و رزمایش‌های نظامی در داخل اراضی لبنان است. 💢این رزمایش‌ها سناریوهای مختلف رزمی را شبیه‌سازی کرده و با تمرکز ویژه بر تهدید پهپادها، در چارچوب درس‌های جنگ و حوادث هفتم اکتبر برگزار می‌شود."
@@ -1547,19 +1542,20 @@
    "t": 1797376321.0,
    "n": "ترامپ من به کوه پیک اکس کلنگ ضربه خواهم زد می توانم به شما بگویم آن ها هیچ کاری در این مورد نمی توانند انجام دهند",
    "fa": "🇺🇸🇮🇷ترامپ: من به کوه پیک‌اکس (کلنگ) ضربه خواهم زد. 💢می‌توانم به شما بگویم، آن‌ها هیچ کاری در این مورد نمی‌توانند انجام دهند."
+  },
+  {
+   "t": 1797376700.0,
+   "n": "president trump on iran i will hit pickaxe mountain i can tell you they can t do a damn thing about it they can t do a damn thing about it if it s needed",
+   "fa": "🔄 به‌روزرسانی 🇺🇸🇮🇷⚡️ — پرزیدنت ترامپ درباره ایران: من به کوه پیک‌اکس ضربه خواهم زد. می‌توانم به شما بگویم، آن‌ها هیچ کاری در این مورد نمی‌توانند انجام دهند. اگر لازم باشد، آن‌ها هیچ غلطی نمی‌توانند بکنند."
   }
  ],
  "usage": {
   "date": "2026-12-15",
-  "requests": 211
+  "requests": 213
  },
  "flip": 7607,
  "quote_n": 3735,
  "feed": [
-  {
-   "t": 1797312899.0,
-   "tx": "🚫۷۲ درصد آمریکایی‌ها خواستار پایان جنگ با ایران‌اند\n\n🔴در نظرسنجی جدید آسوشیتدپرس که با همکاری مرکز تحقیقات عمومی ایالات متحده تهیه شده، ۸۵ درصد پاسخ‌دهندگان نیز خواستار کاهش هزینه‌های زندگی هستند."
-  },
   {
    "t": 1797314341.0,
    "tx": "🔴کالابرگ کد ملی‌های ۳، ۴، ۵ و ۶ فردا شارژ می‌شود"
@@ -1955,6 +1951,10 @@
   {
    "t": 1797376321.0,
    "tx": "🇺🇸🇮🇷ترامپ: من به کوه پیک‌اکس (کلنگ) ضربه خواهم زد.\n\n💢می‌توانم به شما بگویم، آن‌ها هیچ کاری در این مورد نمی‌توانند انجام دهند."
+  },
+  {
+   "t": 1797376700.0,
+   "tx": "🔄 به‌روزرسانی\n🇺🇸🇮🇷⚡️ — پرزیدنت ترامپ درباره ایران: من به کوه پیک‌اکس ضربه خواهم زد. می‌توانم به شما بگویم، آن‌ها هیچ کاری در این مورد نمی‌توانند انجام دهند. اگر لازم باشد، آن‌ها هیچ غلطی نمی‌توانند بکنند."
   }
  ],
  "signals": [
@@ -2447,20 +2447,25 @@
    "t": 1797376564.0548263,
    "s": 4,
    "p": 30
+  },
+  {
+   "t": 1797376868.1685977,
+   "s": 5,
+   "p": 85
   }
  ],
  "risk": {
   "base": 70,
-  "ts": 1797370577.8713524,
+  "ts": 1797376871.183397,
   "attack": false,
   "decay": false,
-  "n": 102,
-  "raw": 66.9,
+  "n": 99,
+  "raw": 69.7,
   "shares": {
    "1": 0,
-   "2": 5,
-   "3": 36,
-   "4": 48,
+   "2": 4,
+   "3": 38,
+   "4": 46,
    "5": 11
   }
  },
