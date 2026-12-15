@@ -417,7 +417,8 @@
     "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
     "https://www.foxnews.com/world/ukraine-turns-drone-warfare-head-lifesaving-battlefield-innovation",
     "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles",
-    "https://www.foxnews.com/world/caregiver-sings-she-pockets-dementia-patients-cash-panics-when-she-spots-camera"
+    "https://www.foxnews.com/world/caregiver-sings-she-pockets-dementia-patients-cash-panics-when-she-spots-camera",
+    "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid"
    ]
   },
   "WSJ": {
@@ -1952,11 +1953,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797216954.439008,
-   "s": 5,
-   "p": 75
-  },
   {
    "t": 1797217549.2692788,
    "s": 5,
