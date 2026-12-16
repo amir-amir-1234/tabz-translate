@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113138
+   "last_id": 113140
   },
   "khabarfouri": {
    "last_id": 569949
@@ -1209,7 +1209,8 @@
     "https://home.treasury.gov/news/press-releases/sb0711/",
     "https://home.treasury.gov/news/press-releases/sb0712/",
     "https://home.treasury.gov/news/press-releases/sb0713/",
-    "https://home.treasury.gov/news/press-releases/sb0714/"
+    "https://home.treasury.gov/news/press-releases/sb0714/",
+    "https://home.treasury.gov/news/press-releases/sb0715/"
    ]
   },
   "OFAC": {
@@ -1523,7 +1524,7 @@
  ],
  "usage": {
   "date": "2026-12-16",
-  "requests": 107
+  "requests": 108
  },
  "flip": 7653,
  "quote_n": 3760,
