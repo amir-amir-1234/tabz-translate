@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/teen-wearing-helmet-camera-kills-worker-polish-school-amid-fears-copycat-attacks",
     "https://www.foxnews.com/world/world-standing-christian-leaders-122-countries-unite-jerusalem-oct-7",
     "https://www.foxnews.com/world/mike-waltz-fights-back-tears-revealing-what-hamas-hostage-refused-do-before-release",
     "https://www.foxnews.com/world/former-cia-officer-warns-against-trusting-russia-account-mysterious-death-siberia",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
     "https://www.foxnews.com/world/germanys-afd-targets-illegal-migration-austrian-politician-tells-asylum-seekers-our-country-our-rules",
     "https://www.foxnews.com/world/nazi-salute-death-threats-abuse-fuel-antisemitism-concerns-uks-national-health-service",
-    "https://www.foxnews.com/world/un-chiefs-farewell-presser-puts-him-defensive-over-officials-antisemitism-controversy"
+    "https://www.foxnews.com/world/un-chiefs-farewell-presser-puts-him-defensive-over-officials-antisemitism-controversy",
+    "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers"
    ]
   },
   "WSJ": {
@@ -1971,11 +1971,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797374458.0925634,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1797374755.1570482,
    "s": 4,
