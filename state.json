@@ -1251,7 +1251,8 @@
     "https://ofac.treasury.gov/recent-actions/20261209",
     "https://ofac.treasury.gov/recent-actions/20261210",
     "https://ofac.treasury.gov/recent-actions/20261214",
-    "https://ofac.treasury.gov/recent-actions/20261215"
+    "https://ofac.treasury.gov/recent-actions/20261215",
+    "https://ofac.treasury.gov/recent-actions/20261216"
    ]
   }
  },
@@ -1534,7 +1535,7 @@
  ],
  "usage": {
   "date": "2026-12-16",
-  "requests": 117
+  "requests": 118
  },
  "flip": 7656,
  "quote_n": 3762,
