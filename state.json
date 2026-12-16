@@ -10,7 +10,7 @@
    "last_id": 138286
   },
   "TelNews_Magazine": {
-   "last_id": 105987
+   "last_id": 105988
   },
   "NE_WG": {
    "last_id": 121737
@@ -1252,11 +1252,6 @@
  },
  "recent": [
   {
-   "t": 1797366448.0,
-   "n": "military activity in bandar e jask coastal southern iran has intensified today with over a dozen ascms being launched over the past few hours u s military fighter jets and ucavs have done multiple flyovers over the area it also appears the irgc navy shipped out ascm launchers to larak island launches have begun at this location today",
-   "fa": "🇮🇷🇺🇸⚡️ — تحولات نظامی در بندر جاسک در سواحل جنوبی ایران امروز شدت یافته و در ساعت‌های گذشته بیش از دوازده موشک ضدکشتی شلیک شده است. جنگنده‌ها و پهپادهای ارتش ایالات متحده پروازهای متعددی بر فراز این منطقه انجام داده‌اند. همچنین به نظر می‌رسد نیروی دریایی سپاه پاسداران پرتابگرهای موشک ضدکشتی را به جزیره لارک منتقل کرده است و پرتاب‌ها امروز از این مکان نیز آغاز شده است."
-  },
-  {
    "t": 1797366778.0,
    "n": "کانال ۱۴ عبری اینکه آیزنکوت بدون دستیابی به توافقی درباره زمان حمله به ایران از آمریکا بازگردد یک شکست برای اسرائیل خواهد بود",
    "fa": "⭕️کانال ۱۴ عبری: اینکه آیزنکوت بدون دستیابی به توافقی درباره زمان حمله‌ به ایران، از آمریکا بازگردد، یک شکست برای اسرائیل خواهد بود"
@@ -1509,7 +1504,7 @@
  ],
  "usage": {
   "date": "2026-12-16",
-  "requests": 45
+  "requests": 46
  },
  "flip": 7625,
  "quote_n": 3748,
@@ -2449,16 +2444,16 @@
  ],
  "risk": {
   "base": 70,
-  "ts": 1797404483.3268425,
+  "ts": 1797409869.760004,
   "attack": false,
   "decay": false,
-  "n": 103,
-  "raw": 75.5,
+  "n": 106,
+  "raw": 76.3,
   "shares": {
    "1": 0,
    "2": 3,
-   "3": 38,
-   "4": 47,
+   "3": 34,
+   "4": 50,
    "5": 13
   }
  },
