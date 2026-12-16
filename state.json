@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138276
+   "last_id": 138277
   },
   "TelNews_Magazine": {
    "last_id": 105977
   },
   "NE_WG": {
-   "last_id": 121727
+   "last_id": 121728
   }
  },
  "fails": {},
@@ -1252,11 +1252,6 @@
  },
  "recent": [
   {
-   "t": 1797356632.0,
-   "n": "بزالل اسموتریچ وزیر سابق امور مالی اسرائیل به نظر من نتانیاهو همچنان نخست وزیر است",
-   "fa": "🇮🇱🇮🇱 بزالل اسموتریچ، وزیر سابق امور مالی اسرائیل: به نظر من، نتانیاهو همچنان نخست‌وزیر است."
-  },
-  {
    "t": 1797356987.0,
    "n": "iraqi prime minister ali al zaidi has ordered the dissolution of every kata ib hezbollah controlled brigade in iraq s popular mobilization forces and given their personnel 72 hours to disarm and integrate into other iraqi pmf factions or they will be considered outlaws by iraq this development follows kata ib hezbollah missing the iraqi government deadline to withdraw from jurf al sakhar",
    "fa": "🇮🇶❌🇮🇶 — علی الزیدی، نخست‌وزیر عراق، دستور انحلال تمامی تیپ‌های تحت کنترل کتائب حزب‌الله در نیروهای الحشد الشعبی عراق را صادر کرد و به پرسنل آن‌ها ۷۲ ساعت مهلت داد تا سلاح‌های خود را زمین بگذارند و در دیگر جناح‌های الحشد الشعبی ادغام شوند، در غیر این صورت از نظر دولت عراق خارج از قانون شناخته خواهند شد. این تحول پس از آن رخ داد که کتائب حزب‌الله مهلت دولت عراق برای عقب‌نشینی از جرف الصخر را از دست "
@@ -1509,7 +1504,7 @@
  ],
  "usage": {
   "date": "2026-12-16",
-  "requests": 24
+  "requests": 25
  },
  "flip": 7615,
  "quote_n": 3740,
@@ -1916,11 +1911,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797313258.5131576,
-   "s": 2,
-   "p": 45
-  },
   {
    "t": 1797314470.5989423,
    "s": 3,
