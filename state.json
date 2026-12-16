@@ -13,14 +13,13 @@
    "last_id": 106017
   },
   "NE_WG": {
-   "last_id": 121760
+   "last_id": 121762
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/woman-87-dies-carried-home-70-years-stretcher-eviction-spain",
     "https://www.foxnews.com/world/iranian-protester-hanged-hours-after-marrying-imprisoned-fiancee-jail-phone-line",
     "https://www.foxnews.com/world/mother-dead-russian-anti-plague-institute-worker-know-truth",
     "https://www.foxnews.com/world/teen-wearing-helmet-camera-kills-worker-polish-school-amid-fears-copycat-attacks",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/hungary-slovakia-block-ukraine-moldova-eu-membership-bids-last-minute-standoff",
     "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
     "https://www.foxnews.com/world/colombia-eyes-extraditing-four-suspects-us-alleged-plot-assassinate-president",
-    "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat"
+    "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
+    "https://www.foxnews.com/world/germanys-afd-targets-illegal-migration-austrian-politician-tells-asylum-seekers-our-country-our-rules"
    ]
   },
   "WSJ": {
@@ -1210,7 +1210,8 @@
     "https://home.treasury.gov/news/press-releases/sb0712/",
     "https://home.treasury.gov/news/press-releases/sb0713/",
     "https://home.treasury.gov/news/press-releases/sb0714/",
-    "https://home.treasury.gov/news/press-releases/sb0715/"
+    "https://home.treasury.gov/news/press-releases/sb0715/",
+    "https://home.treasury.gov/news/press-releases/sb0716/"
    ]
   },
   "OFAC": {
@@ -1257,11 +1258,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1797395588.0,
-   "n": "general atomics announces it has reopened the mq 9a reaper ucav production line and will both upgrade older mq 9as and produce new mq 9as the company will start with producing the standard mq 9a reaper block 5 before transition to a brand new mq 9a reaper block 10 airframe intended to serve as a next generation replacement for block 5s this development comes after significant mq 9a reaper ucav los",
-   "fa": "🇺🇸 شرکت جنرال اتمیکس اعلام کرد که خط تولید پهپاد تهاجمی MQ-9A ریپر را مجدداً راه‌آهن‌اندازی کرده و علاوه بر ارتقای مدل‌های قدیمی، نمونه‌های جدیدی را نیز تولید خواهد کرد. این شرکت ابتدا به تولید نسخه استاندارد Block 5 پرداخته و سپس به سراغ ساخت بدنه کاملاً جدید Block 10 خواهد رفت تا به عنوان جایگزین نسل جدید مدل‌های قبلی عمل کند. این تحول پس از تلفات قابل‌توجه پهپادهای MQ-9A ریپر در جنگ‌های اخیر با"
-  },
   {
    "t": 1797395591.0,
    "n": "ترامپ باور ندارم که رژیم ایران برای توافق جدی باشد در حساس ترین لحظات در قبال ایران هستیم هفته آینده درباره ایران تصمیمی خواهیم گرفت",
@@ -1556,19 +1552,20 @@
    "t": 1797432650.0,
    "n": "حمله اشتباهی ارتش اسرائیل به مواضع سازمان ملل در سوریه رسانه های عبری گزارش دادند یکی از یگان های توپخانه ارتش اسرائیل به اشتباه موضع نیروهای سازمان ملل در سوریه را هدف قرار داده است بر اساس گزارش های اولیه این حادثه تعدادی کشته و چندین زخمی برجای گذاشته و برخی مجروحان به بیمارستان های داخل اسرائیل منتقل شده اند",
    "fa": "⭕️حمله اشتباهی ارتش اسرائیل به مواضع سازمان ملل در سوریه رسانه‌های عبری گزارش دادند یکی از یگان‌های توپخانه ارتش اسرائیل به‌اشتباه موضع نیروهای سازمان ملل در سوریه را هدف قرار داده است.بر اساس گزارش‌های اولیه، این حادثه تعدادی کشته و چندین زخمی برجای گذاشته و برخی مجروحان به بیمارستان‌های داخل اسرائیل منتقل شده‌اند."
+  },
+  {
+   "t": 1797432915.0,
+   "n": "بیانیه دولت عراق درباره حمله پهپادی به ۲ نفتکش در آب های سرزمینی این کشور دولت عراق بغداد اجازه نخواهد داد هیچ طرف یا گروهی با استفاده از سلاح یا پهپاد اراده خود را تحمیل کند یا امنیت کشور را به خطر بیندازد نفتکش های هدف قرارگرفته با شرکت بازاریابی نفت عراق سومو قرارداد همکاری داشته اند",
+   "fa": "🔄 به‌روزرسانی 🇮🇶بیانیه دولت عراق درباره حمله پهپادی به ۲ نفتکش در آب‌های سرزمینی این کشور 💢دولت عراق: بغداد اجازه نخواهد داد هیچ طرف یا گروهی با استفاده از سلاح یا پهپاد، اراده خود را تحمیل کند یا امنیت کشور را به خطر بیندازد. 💢نفتکش‌های هدف قرارگرفته با شرکت بازاریابی نفت عراق (سومو) قرارداد همکاری داشته‌اند."
   }
  ],
  "usage": {
   "date": "2026-12-16",
-  "requests": 135
+  "requests": 139
  },
  "flip": 7663,
  "quote_n": 3764,
  "feed": [
-  {
-   "t": 1797362177.0,
-   "tx": "🇺🇸🇮🇷بالگرد شینوک و آپاچی آمریکا در تنگه هرمز"
-  },
   {
    "t": 1797362521.0,
    "tx": "⭕️روزنامه نگار ارشد آمریکایی به آکسیوس:\n\nمطلع شدیم که جنگ دوباره در خاورمیانه پس از تعطیلات کریسمس، اجتناب‌ناپذیر شده است"
@@ -1964,6 +1961,10 @@
   {
    "t": 1797432650.0,
    "tx": "⭕️حمله اشتباهی ارتش اسرائیل به مواضع سازمان ملل در سوریه\n\nرسانه‌های عبری گزارش دادند یکی از یگان‌های توپخانه ارتش اسرائیل به‌اشتباه موضع نیروهای سازمان ملل در سوریه را هدف قرار داده است.بر اساس گزارش‌های اولیه، این حادثه تعدادی کشته و چندین زخمی برجای گذاشته و برخی مجروحان به بیمارستان‌های داخل اسرائیل منتقل شده‌اند."
+  },
+  {
+   "t": 1797432915.0,
+   "tx": "🔄 به‌روزرسانی\n🇮🇶بیانیه دولت عراق درباره حمله پهپادی به ۲ نفتکش در آب‌های سرزمینی این کشور\n\n💢دولت عراق: بغداد اجازه نخواهد داد هیچ طرف یا گروهی با استفاده از سلاح یا پهپاد، اراده خود را تحمیل کند یا امنیت کشور را به خطر بیندازد.\n\n💢نفتکش‌های هدف قرارگرفته با شرکت بازاریابی نفت عراق (سومو) قرارداد همکاری داشته‌اند."
   }
  ],
  "signals": [
@@ -2546,6 +2547,11 @@
    "t": 1797432958.0984702,
    "s": 4,
    "p": 40
+  },
+  {
+   "t": 1797433301.2290826,
+   "s": 4,
+   "p": 60
   }
  ],
  "risk": {
