@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113142
+   "last_id": 113143
   },
   "khabarfouri": {
    "last_id": 569949
@@ -13,7 +13,7 @@
    "last_id": 106013
   },
   "NE_WG": {
-   "last_id": 121755
+   "last_id": 121756
   }
  },
  "fails": {},
@@ -1257,16 +1257,6 @@
  },
  "recent": [
   {
-   "t": 1797386400.0,
-   "n": "the chinese military has developed an insatiable appetite for nvidia chips orders pour in for u s made hardware to control robots track targets and train models despite export controls new research shows",
-   "fa": "🔴 خرید گسترده تراشه‌های انویدیا توسط ارتش چین با وجود محدودیت‌های صادراتی به گزارش وال‌استریت ژورنال پژوهش‌های جدید نشان می‌دهد که ارتش چین اشباع‌ناپذیری برای دریافت تراشه‌های شرکت انویدیا پیدا کرده است و سفارش‌ها برای دریافت سخت‌افزارهای ساخت ایالات متحده به منظور کنترل ربات‌ها، رهگیری اهداف و آموزش مدل‌ها علی‌رغم کنترل‌های صادراتی سرازیر می‌شود."
-  },
-  {
-   "t": 1797386306.0,
-   "n": "iran orders military to neutralize us blockade warns it can seize us warplanes iran claimed tuesday that its armed forces have received orders to break and neutralize the u s blockade of iranian ports warning that tehran holds new technology capable of capturing or shooting down enemy aircraft worth tens of millions of dollars mohsen rezaei secretary of iran s supreme national security council mad",
-   "fa": "🚨 ایران از دستور به نیروهای مسلح برای خنثی‌سازی محاصره دریایی آمریکا خبر داد به گزارش فاکس نیوز ایران روز سه‌شنبه ادعا کرد که نیروهای مسلح این کشور دستوراتی را برای شکستن و «خنثی‌سازی» محاصره بندرهای ایران از سوی ایالات متحده دریافت کرده‌اند و هشدار داد که تهران از فناوری جدیدی برای تصرف یا سرنگونی هواپیماهای جنگی دشمن به ارزش ده‌ها میلیون دلار برخوردار است. محسن رضایی، دبیر شورای عالی امنیت ملی ا"
-  },
-  {
    "t": 1797390288.0,
    "n": "secretary of iran s supreme national security council major general mohsen rezaei announced today that the islamic republic of iran armed forces has received orders to break the u s blockade and that steps are already being carried out according to an ongoing predetermined timeline the most likely scenario is the irgc navy conducting mass anti ship cruise ballistic missile uav launches from coasta",
    "fa": "🔄 به‌روزرسانی 🇮🇷🇺🇸⚡️ — سرلشکر محسن رضایی، دبیر شورای عالی امنیت ملی ایران، امروز اعلام کرد که نیروهای مسلح جمهوری اسلامی ایران دستوراتی را برای شکستن محاصره ایالات متحده دریافت کرده‌اند و مراحل آن بر اساس یک جدول زمانی از پیش تعیین‌شده در حال اجراست. سناریوی محتمل‌تر این است که نیروی دریایی سپاه پاسداران دست به پرتاب انبوه موشک‌های کروز/بالستیک ضدکشتی و پهپاد از سواحل جنوب شرقی ایران به سمت شناوره"
@@ -1535,19 +1525,20 @@
    "t": 1797429176.0,
    "n": "تسنیم حضور یوسف پزشکیان فرزند رئیس جمهور در میان مردم و در تجمعات شبانه",
    "fa": "‼️تسنیم: حضور یوسف پزشکیان، فرزند رئیس‌جمهور، در میان مردم و در تجمعات شبانه"
+  },
+  {
+   "t": 1797429484.0,
+   "n": "پرواز هواپیماهای ترابری ارتش آمریکا به سمت خاورمیانه ادامه دارد",
+   "fa": "🇺🇸🇮🇷 پرواز هواپیماهای ترابری ارتش آمریکا به سمت خاورمیانه ادامه دارد"
   }
  ],
  "usage": {
   "date": "2026-12-16",
-  "requests": 113
+  "requests": 117
  },
- "flip": 7655,
+ "flip": 7656,
  "quote_n": 3762,
  "feed": [
-  {
-   "t": 1797354781.0,
-   "tx": "🇺🇸❌〰️🇮🇷 ترامپ درباره جمهوري اسلامي ایران:\n\nایران مکانی بسیار ناپایدار است و دارای افرادی است که رفتارهای بسیار ناپایداری دارند."
-  },
   {
    "t": 1797355440.0,
    "tx": "⭕️ به گزارش وال‌استریت ژورنال گادی آیزنکوت قصد دارد خسارت‌های دوران نتانیاهو را جبران کند، اما با چالش‌های جدی روبه‌رو است."
@@ -1943,6 +1934,10 @@
   {
    "t": 1797429176.0,
    "tx": "‼️تسنیم: حضور یوسف پزشکیان، فرزند رئیس‌جمهور، در میان مردم و در تجمعات شبانه"
+  },
+  {
+   "t": 1797429484.0,
+   "tx": "🇺🇸🇮🇷 پرواز هواپیماهای ترابری ارتش آمریکا به سمت خاورمیانه ادامه دارد"
   }
  ],
  "signals": [
@@ -2520,6 +2515,11 @@
    "t": 1797429378.515003,
    "s": 3,
    "p": 40
+  },
+  {
+   "t": 1797429700.221067,
+   "s": 4,
+   "p": 30
   }
  ],
  "risk": {
