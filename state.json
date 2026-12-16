@@ -424,7 +424,6 @@
   },
   "WSJ": {
    "seen": [
-    "SB10152295085169523334704593581080102561640",
     "SB10152295085169523334704593584120712738266",
     "WP-WSJ-0004080731",
     "WP-WSJ-0004079323",
@@ -823,7 +822,8 @@
     "WP-WSJ-0004079786",
     "WP-WSJ-0004144415",
     "WP-WSJ-0004144956",
-    "WP-WSJ-0004145708"
+    "WP-WSJ-0004145708",
+    "WP-WSJ-0004145791"
    ]
   },
   "NYT": {
@@ -1255,11 +1255,6 @@
  },
  "recent": [
   {
-   "t": 1797379287.0,
-   "n": "ice deportation flight carrying iranians heads to oman a previous effort to deport some of the same people via pakistan failed last month this is the first known attempt to use oman as a transit point for deportation to iran rights groups said",
-   "fa": "⭕️ پرواز اخراج مهاجران ایرانی توسط اداره مهاجرت آمریکا به مقصد عمان به گزارش نیویورک تایمز یک پرواز مربوط به اخراج مهاجران از سوی اداره مهاجرت و گمرک ایالات متحده که حامل شهروندان ایرانی است، به سمت عمان حرکت کرده است. گروه‌های مدافع حقوق بشر اعلام کردند که تلاش قبلی برای اخراج برخی از همین افراد از طریق پاکستان در ماه گذشته میلادی با شکست مواجه شده بود. این نخستین تلاش شناخته‌شده برای استفاده از "
-  },
-  {
    "t": 1797386400.0,
    "n": "the chinese military has developed an insatiable appetite for nvidia chips orders pour in for u s made hardware to control robots track targets and train models despite export controls new research shows",
    "fa": "🔴 خرید گسترده تراشه‌های انویدیا توسط ارتش چین با وجود محدودیت‌های صادراتی به گزارش وال‌استریت ژورنال پژوهش‌های جدید نشان می‌دهد که ارتش چین اشباع‌ناپذیری برای دریافت تراشه‌های شرکت انویدیا پیدا کرده است و سفارش‌ها برای دریافت سخت‌افزارهای ساخت ایالات متحده به منظور کنترل ربات‌ها، رهگیری اهداف و آموزش مدل‌ها علی‌رغم کنترل‌های صادراتی سرازیر می‌شود."
@@ -1482,7 +1477,7 @@
  ],
  "usage": {
   "date": "2026-12-16",
-  "requests": 85
+  "requests": 86
  },
  "flip": 7644,
  "quote_n": 3757,
