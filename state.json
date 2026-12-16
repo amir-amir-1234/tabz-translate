@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138349
+   "last_id": 138350
   },
   "TelNews_Magazine": {
    "last_id": 106048
   },
   "NE_WG": {
-   "last_id": 121831
+   "last_id": 121832
   }
  },
  "fails": {},
@@ -1137,7 +1137,8 @@
     "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
     "https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html",
     "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-    "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+    "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+    "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html"
    ]
   },
   "Treasury": {
@@ -1563,7 +1564,7 @@
  ],
  "usage": {
   "date": "2026-12-16",
-  "requests": 256
+  "requests": 257
  },
  "flip": 7713,
  "quote_n": 3794,
@@ -1970,16 +1971,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797373273.9036071,
-   "s": 4,
-   "p": 30
-  },
-  {
-   "t": 1797373277.5804234,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1797374458.0925634,
    "s": 3,
