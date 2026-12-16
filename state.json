@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138298
+   "last_id": 138299
   },
   "TelNews_Magazine": {
-   "last_id": 106000
+   "last_id": 106001
   },
   "NE_WG": {
-   "last_id": 121748
+   "last_id": 121749
   }
  },
  "fails": {},
@@ -1135,7 +1135,8 @@
     "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
     "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
     "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
-    "https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html"
+    "https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html",
+    "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html"
    ]
   },
   "Treasury": {
@@ -1467,19 +1468,20 @@
    "t": 1797420667.0,
    "n": "شلیک یک موشک به سمت تنگه هرمز در حال حاضر",
    "fa": "🚨شلیک یک موشک به سمت تنگه هرمز در حال حاضر."
+  },
+  {
+   "t": 1797420743.0,
+   "n": "eisenkot condemns attacks on arabs in anti government protests prime minister gadi eisenkot blamed the tuesday violence in jerusalem on poisonous incitement his predecessor benjamin netanyahu has spent weeks demonizing arab led parties",
+   "fa": "🔴 گادی ایزنکوت خشونت‌های اورشلیم را ناشی از تحریکات سمی دانست به گزارش نیویورک تایمز، گادی ایزنکوت، نخست‌وزیر، خشونت‌های روز سه‌شنبه در اورشلیم را گردن «تحریکات سمی» انداخت. بنیامین نتانیاهو، سلف او، هفته‌هاست که به اهزاب عرب‌تبار حمله و آن‌ها را اهریمن‌سازی کرده است."
   }
  ],
  "usage": {
   "date": "2026-12-16",
-  "requests": 76
+  "requests": 79
  },
- "flip": 7642,
- "quote_n": 3756,
+ "flip": 7643,
+ "quote_n": 3757,
  "feed": [
-  {
-   "t": 1797348383.0,
-   "tx": "⭕️ظهره‌وند نماینده پایداری خطاب به مجتبی خامنه‌ای: این یک جنگ آخرالزمانیه جای ترس نیست"
-  },
   {
    "t": 1797349158.0,
    "tx": "⭕️مخبر:\n\nبه‌زودی شاهد اخراج آمریکا از منطقه توسط جمهوری اسلامی خواهیم بود"
@@ -1875,6 +1877,10 @@
   {
    "t": 1797420667.0,
    "tx": "🚨شلیک یک موشک به سمت تنگه هرمز در حال حاضر."
+  },
+  {
+   "t": 1797420743.0,
+   "tx": "🔴 گادی ایزنکوت خشونت‌های اورشلیم را ناشی از تحریکات سمی دانست\n\nبه گزارش نیویورک تایمز، گادی ایزنکوت، نخست‌وزیر، خشونت‌های روز سه‌شنبه در اورشلیم را گردن «تحریکات سمی» انداخت. بنیامین نتانیاهو، سلف او، هفته‌هاست که به اهزاب عرب‌تبار حمله و آن‌ها را اهریمن‌سازی کرده است."
   }
  ],
  "signals": [
@@ -2437,6 +2443,11 @@
    "t": 1797420965.373108,
    "s": 4,
    "p": 65
+  },
+  {
+   "t": 1797421274.428127,
+   "s": 3,
+   "p": 40
   }
  ],
  "risk": {
