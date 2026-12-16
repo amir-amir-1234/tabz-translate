@@ -10,7 +10,7 @@
    "last_id": 138289
   },
   "TelNews_Magazine": {
-   "last_id": 105989
+   "last_id": 105990
   },
   "NE_WG": {
    "last_id": 121740
@@ -1252,11 +1252,6 @@
  },
  "recent": [
   {
-   "t": 1797368760.0,
-   "n": "tesla s future hangs on self driving europe is about to test that bet the automaker believes subscriptions to its full self driving supervised technology will be core to its business",
-   "fa": "🔴 آزمون سرنوشت‌ساز فناوری خودران تسلا در اروپا به گزارش وال‌استریت ژورنال این خودروساز بر این باور است که اشتراک‌های مربوط به فناوری تمام‌خودران تحت نظارت این شرکت، برای کسب‌وکار آن حیاتی خواهد بود."
-  },
-  {
    "t": 1797369177.0,
    "n": "ترابری های آمریکایی به صورت دیوانه وار درحال انتقال تجهیزات به خاورمیانه",
    "fa": "✈️🇺🇸❌〰️🇮🇷 ترابری های آمریکایی به صورت دیوانه وار درحال انتقال تجهیزات به خاورمیانه"
@@ -1494,7 +1489,7 @@
  ],
  "usage": {
   "date": "2026-12-16",
-  "requests": 50
+  "requests": 51
  },
  "flip": 7629,
  "quote_n": 3749,
