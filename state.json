@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138418
+   "last_id": 138419
   },
   "TelNews_Magazine": {
    "last_id": 106118
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/alleged-killing-marine-prompts-us-military-restrict-off-base-liberty-okinawa",
     "https://www.foxnews.com/world/drone-strike-sinks-ship-nato-waters-zelenskyy-warns-looming-massive-strike",
     "https://www.foxnews.com/world/us-could-play-role-united-ireland-push-after-trumps-backing-irish-pm-says",
     "https://www.foxnews.com/world/trump-waltz-link-france-riots-mass-immigration-thousands-arrested",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
     "https://www.foxnews.com/world/beloved-christmas-markets-high-security-alert-amid-terror-fears",
     "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
-    "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations"
+    "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
+    "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-silo-kremlin-warns-kaliningrad-troops-deployed"
    ]
   },
   "WSJ": {
@@ -1571,7 +1571,7 @@
  ],
  "usage": {
   "date": "2026-12-17",
-  "requests": 186
+  "requests": 187
  },
  "flip": 7820,
  "quote_n": 3852,
@@ -1978,16 +1978,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797454878.3797169,
-   "s": 3,
-   "p": 30
-  },
-  {
-   "t": 1797454882.9001894,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1797455762.862328,
    "s": 4,
