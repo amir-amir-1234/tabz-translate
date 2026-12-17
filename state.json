@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138372
+   "last_id": 138373
   },
   "TelNews_Magazine": {
    "last_id": 106073
   },
   "NE_WG": {
-   "last_id": 121854
+   "last_id": 121855
   }
  },
  "fails": {},
@@ -1265,11 +1265,6 @@
  },
  "recent": [
   {
-   "t": 1797462874.0,
-   "n": "huckabee meets new israeli pm eisenkot ahead of high stakes mar a lago talks with trump u s ambassador to israel mike huckabee met with israeli prime minister gadi eisenkot in jerusalem on wednesday afternoon as both nations prepare for eisenkot s high stakes mar a lago meeting with president donald trump later this month the sit down at the prime minister s office marked the first official meetin",
-   "fa": "⭕️ دیدار سفیر آمریکا در اسرائیل با نخست‌وزیر جدید پیش از سفر به مار-ئه-لاگو به گزارش فاکس نیوز مایک هاکبی، سفیر ایالات متحده در اسرائیل، بعدازظهر چهارشنبه در قدس با گادی آیزنکوت، نخست‌وزیر اسرائیل دیدار کرد؛ این در حالی است که دو کشور خود را برای دیدار سرنوشت‌ساز آیزنکوت با دونالد ترامپ، رئیس‌جمهور آمریکا، در اواخر ماه جاری در مار-ئه-لاگو آماده می‌کنند. این نشست در دفتر نخست‌وزیری، نخستین دیدار رس"
-  },
-  {
    "t": 1797465600.0,
    "n": "missed warnings and lax oversight put lutnick in the hot seat the commerce secretary is set to testify thursday before congress where he will face questions about his agency s handling of chip exports",
    "fa": "🔴 حضور وزیر بازرگانی در کنگره برای پاسخگویی درباره صادرات تراشه به گزارش وال‌استریت ژورنال وزیر بازرگانی قرار است روز پنج‌شنبه در برابر کنگره شهادت دهد و در آنجا با پرسش‌هایی درباره نحوه مدیریت وزارتخانه متبوعش در زمینه صادرات تراشه روبه‌رو خواهد شد."
@@ -1467,7 +1462,7 @@
  ],
  "usage": {
   "date": "2026-12-17",
-  "requests": 70
+  "requests": 72
  },
  "flip": 7749,
  "quote_n": 3822,
@@ -1874,11 +1869,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797419463.8166935,
-   "s": 2,
-   "p": 35
-  },
   {
    "t": 1797420965.373108,
    "s": 4,
