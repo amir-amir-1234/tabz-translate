@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138374
+   "last_id": 138375
   },
   "TelNews_Magazine": {
-   "last_id": 106075
+   "last_id": 106076
   },
   "NE_WG": {
-   "last_id": 121856
+   "last_id": 121857
   }
  },
  "fails": {},
@@ -1141,7 +1141,8 @@
     "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
     "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
     "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-    "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html"
+    "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
+    "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
    ]
   },
   "Treasury": {
@@ -1468,19 +1469,20 @@
    "t": 1797507317.0,
    "n": "دست نوشته رئیس جمهور در دفتر یادبود تخت جمشید",
    "fa": "🇮🇷🏛دست‌نوشته رئیس‌جمهور در دفتر یادبود تخت جمشید"
+  },
+  {
+   "t": 1797508304.0,
+   "n": "trump s board of peace and egypt sign deal to train new gaza police force board of peace officials are optimistic about working with prime minister gadi eisenkot of israel on their plans for the palestinian enclave after he ousted benjamin netanyahu from office",
+   "fa": "⭕️ قرارداد هیئت صلح ترامپ و مصر برای آموزش نیروی پلیس جدید غزه به گزارش نیویورک تایمز مقامات هیئت صلح نسبت به همکاری با گادی آیزنکوت، نخست‌وزیر اسرائیل، در زمینه برنامه‌های خود برای باریکه غزه پس از برکناری بنیامین نتانیاهو از قدرت، ابراز خوش‌بینی کرده‌اند."
   }
  ],
  "usage": {
   "date": "2026-12-17",
-  "requests": 80
+  "requests": 82
  },
- "flip": 7751,
- "quote_n": 3823,
+ "flip": 7752,
+ "quote_n": 3824,
  "feed": [
-  {
-   "t": 1797440487.0,
-   "tx": "⭕️پزشکیان: درحال بازگشایی راه های جدید و شکست محاصره هستیم"
-  },
   {
    "t": 1797440578.0,
    "tx": "🔄 به‌روزرسانی\n🚨 〰️❌🇦🇪 طبق گزارش ها به دلیل حمله غیر عادی سپاه به چندین نفتکش در بندر فجیره، امارات فعالیت این بندر تا اطلاع ثانوی متوقف شده است."
@@ -1876,6 +1878,10 @@
   {
    "t": 1797507317.0,
    "tx": "🇮🇷🏛دست‌نوشته رئیس‌جمهور در دفتر یادبود تخت جمشید"
+  },
+  {
+   "t": 1797508304.0,
+   "tx": "⭕️ قرارداد هیئت صلح ترامپ و مصر برای آموزش نیروی پلیس جدید غزه\n\nبه گزارش نیویورک تایمز مقامات هیئت صلح نسبت به همکاری با گادی آیزنکوت، نخست‌وزیر اسرائیل، در زمینه برنامه‌های خود برای باریکه غزه پس از برکناری بنیامین نتانیاهو از قدرت، ابراز خوش‌بینی کرده‌اند."
   }
  ],
  "signals": [
@@ -2553,6 +2559,11 @@
    "t": 1797507688.4330149,
    "s": 3,
    "p": 30
+  },
+  {
+   "t": 1797508557.8325481,
+   "s": 2,
+   "p": 60
   }
  ],
  "risk": {
