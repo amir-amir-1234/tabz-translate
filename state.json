@@ -1144,7 +1144,8 @@
     "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
     "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
     "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
-    "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html"
+    "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+    "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html"
    ]
   },
   "Treasury": {
@@ -1571,7 +1572,7 @@
  ],
  "usage": {
   "date": "2026-12-17",
-  "requests": 187
+  "requests": 188
  },
  "flip": 7820,
  "quote_n": 3852,
