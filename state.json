@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138361
+   "last_id": 138362
   },
   "TelNews_Magazine": {
-   "last_id": 106057
+   "last_id": 106058
   },
   "NE_WG": {
-   "last_id": 121842
+   "last_id": 121843
   }
  },
  "fails": {},
@@ -1263,11 +1263,6 @@
  },
  "recent": [
   {
-   "t": 1797449443.0,
-   "n": "پزشکیان اگر ما مسئولان جمهوری اسلامی نتوانیم معیشت مردم را درست کنیم مستقیم می رویم جهنم",
-   "fa": "⭕️پزشکیان: اگر ما مسئولان جمهوری اسلامی نتوانیم معیشت مردم را درست کنیم، مستقیم می‌رویم جهنم"
-  },
-  {
    "t": 1797450318.0,
    "n": "an initial idf investigation into the deadly strike on a un position in southern syria found that an artillery shell deviated approximately 1 3 kilometers from its intended target for unknown reasons the shell was fired by a reserve artillery battery from a military base in the golan heights and was apparently intended to strike an open area north of the un facility idf chief of staff lt gen eyal ",
    "fa": "🔄 به‌روزرسانی 🇮🇱🇺🇳🇸🇾⚡️ — تحقیقات اولیه ارتش اسرائیل درباره حمله مرگبار به یک موضع سازمان ملل در جنوب سوریه نشان داد که یک گلوله توپخانه به دلایل نامشخص حدود ۱.۳ کیلومتر از هدف تعیین‌شده منحرف شده بود. این گلوله توسط یک باتری توپخانه ذخیره از یک پایگاه نظامی در بلندی‌های جولان شلیک شد و ظاهراً قرار بود منطقه‌ای باز در شمال تأسیسات سازمان ملل را هدف قرار دهد. رئیس ستاد ارتش اسرائیل، سپهبد ایال ضمیر،"
@@ -1485,7 +1480,7 @@
  ],
  "usage": {
   "date": "2026-12-17",
-  "requests": 27
+  "requests": 29
  },
  "flip": 7730,
  "quote_n": 3807,
