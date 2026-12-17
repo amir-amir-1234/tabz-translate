@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138375
+   "last_id": 138376
   },
   "TelNews_Magazine": {
    "last_id": 106076
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/french-school-riots-deepen-experts-point-far-left-alliance-fueling-broader-confrontation",
     "https://www.foxnews.com/world/french-pm-rejects-police-brutality-claims-teens-severely-injured-protests-accidents-happen",
     "https://www.foxnews.com/world/former-german-spy-chief-arrested-suspicion-espionage-attempted-treason",
     "https://www.foxnews.com/world/alleged-killing-marine-prompts-us-military-restrict-off-base-liberty-okinawa",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
     "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump",
     "https://www.foxnews.com/world/trump-turkey-f-35-deal-faces-years-delays-expert-warns-israel-military-edge",
-    "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first"
+    "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
+    "https://www.foxnews.com/world/beloved-christmas-markets-high-security-alert-amid-terror-fears"
    ]
   },
   "WSJ": {
@@ -1469,19 +1469,20 @@
    "t": 1797508304.0,
    "n": "trump s board of peace and egypt sign deal to train new gaza police force board of peace officials are optimistic about working with prime minister gadi eisenkot of israel on their plans for the palestinian enclave after he ousted benjamin netanyahu from office",
    "fa": "⭕️ قرارداد هیئت صلح ترامپ و مصر برای آموزش نیروی پلیس جدید غزه به گزارش نیویورک تایمز مقامات هیئت صلح نسبت به همکاری با گادی آیزنکوت، نخست‌وزیر اسرائیل، در زمینه برنامه‌های خود برای باریکه غزه پس از برکناری بنیامین نتانیاهو از قدرت، ابراز خوش‌بینی کرده‌اند."
+  },
+  {
+   "t": 1797509125.0,
+   "n": "لحظه نجات خدمه یک نفتکش که در سواحل عراق هدف قرار گرفته بود",
+   "fa": "💢لحظه نجات خدمه یک نفتکش که در سواحل عراق هدف قرار گرفته بود."
   }
  ],
  "usage": {
   "date": "2026-12-17",
-  "requests": 83
+  "requests": 84
  },
  "flip": 7752,
  "quote_n": 3824,
  "feed": [
-  {
-   "t": 1797440578.0,
-   "tx": "🔄 به‌روزرسانی\n🚨 〰️❌🇦🇪 طبق گزارش ها به دلیل حمله غیر عادی سپاه به چندین نفتکش در بندر فجیره، امارات فعالیت این بندر تا اطلاع ثانوی متوقف شده است."
-  },
   {
    "t": 1797440827.0,
    "tx": "🔄 به‌روزرسانی\n🇮🇷🇺🇸⚡️ — نیروی دریایی سپاه پاسداران ایران اعلام کرد که چهار نفتکش امروز بعدازظهر در آب‌های شرقی و غربی تنگه هرمز «دچار انفجار و آتش‌سوزی شدند». دو نفتکش طی عملیات انتقال نفت خام در شرق تنگه مورد هدف قرار گرفتند و دو نفتکش دیگر در آب‌های غربی آن با مین‌های دریایی برخورد کردند."
@@ -1877,6 +1878,10 @@
   {
    "t": 1797508304.0,
    "tx": "⭕️ قرارداد هیئت صلح ترامپ و مصر برای آموزش نیروی پلیس جدید غزه\n\nبه گزارش نیویورک تایمز مقامات هیئت صلح نسبت به همکاری با گادی آیزنکوت، نخست‌وزیر اسرائیل، در زمینه برنامه‌های خود برای باریکه غزه پس از برکناری بنیامین نتانیاهو از قدرت، ابراز خوش‌بینی کرده‌اند."
+  },
+  {
+   "t": 1797509125.0,
+   "tx": "💢لحظه نجات خدمه یک نفتکش که در سواحل عراق هدف قرار گرفته بود."
   }
  ],
  "signals": [
@@ -2554,6 +2559,11 @@
    "t": 1797508557.8325481,
    "s": 2,
    "p": 60
+  },
+  {
+   "t": 1797509475.3620243,
+   "s": 4,
+   "p": 45
   }
  ],
  "risk": {
