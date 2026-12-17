@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/drone-strike-sinks-ship-nato-waters-zelenskyy-warns-looming-massive-strike",
     "https://www.foxnews.com/world/us-could-play-role-united-ireland-push-after-trumps-backing-irish-pm-says",
     "https://www.foxnews.com/world/trump-waltz-link-france-riots-mass-immigration-thousands-arrested",
     "https://www.foxnews.com/world/alleged-jalisco-cartel-leader-accused-drug-trafficking-fuel-smuggling-arrested-mexico",
@@ -419,12 +418,12 @@
     "https://www.foxnews.com/world/beloved-christmas-markets-high-security-alert-amid-terror-fears",
     "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
     "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
-    "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-silo-kremlin-warns-kaliningrad-troops-deployed"
+    "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-silo-kremlin-warns-kaliningrad-troops-deployed",
+    "https://www.foxnews.com/world/israeli-police-blast-protesters-water-cannons-netanyahu-calls-bring-down-government"
    ]
   },
   "WSJ": {
    "seen": [
-    "WP-WSJ-0004085326",
     "WP-WSJ-0004084130",
     "WP-WSJ-0004083257",
     "WP-WSJ-0004083895",
@@ -823,7 +822,8 @@
     "WP-WSJ-0004150700",
     "WP-WSJ-0004150372",
     "SB11186182292045433914304593636920514134586",
-    "SB11879263875793134495404593635212586369342"
+    "SB11879263875793134495404593635212586369342",
+    "SB10501860013030353764504593636573105060886"
    ]
   },
   "NYT": {
@@ -1572,7 +1572,7 @@
  ],
  "usage": {
   "date": "2026-12-17",
-  "requests": 201
+  "requests": 202
  },
  "flip": 7826,
  "quote_n": 3852,
@@ -1979,16 +1979,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797460270.0370197,
-   "s": 4,
-   "p": 40
-  },
-  {
-   "t": 1797460273.608782,
-   "s": 3,
-   "p": 50
-  },
   {
    "t": 1797460548.7432604,
    "s": 3,
