@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/inside-israels-plot-kill-hezbollah-chief-netanyahu-warned-biden-aide-would-jump-out-his-skin",
     "https://www.foxnews.com/world/pope-leo-announces-tumor-lung-surgery-planned-next-few-days",
     "https://www.foxnews.com/world/abbas-delays-palestinian-elections-again-making-more-than-two-decades-without-vote",
     "https://www.foxnews.com/world/italys-school-veil-ban-exposes-europes-assimilation-fight-expert-warns-us-could-next",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/pentagon-poised-send-hundreds-us-troops-guantanamo-bay-rising-cuba-pressure",
     "https://www.foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit",
     "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
-    "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member"
+    "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member",
+    "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal"
    ]
   },
   "WSJ": {
@@ -1973,21 +1973,6 @@
  ],
  "signals": [
   {
-   "t": 1797517577.362071,
-   "s": 4,
-   "p": 35
-  },
-  {
-   "t": 1797517580.8648179,
-   "s": 4,
-   "p": 65
-  },
-  {
-   "t": 1797517587.2820086,
-   "s": 3,
-   "p": 40
-  },
-  {
    "t": 1797519394.3807774,
    "s": 4,
    "p": 40
@@ -2624,17 +2609,17 @@
   }
  ],
  "risk": {
-  "base": 48,
-  "ts": 1797601869.9677541,
+  "base": 50,
+  "ts": 1797604289.3501143,
   "attack": false,
   "decay": false,
-  "n": 132,
-  "raw": 49.4,
+  "n": 127,
+  "raw": 50.9,
   "shares": {
    "1": 0,
    "2": 3,
-   "3": 43,
-   "4": 52,
+   "3": 42,
+   "4": 53,
    "5": 2
   }
  },
