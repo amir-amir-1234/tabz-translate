@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138443
+   "last_id": 138445
   },
   "TelNews_Magazine": {
    "last_id": 106141
   },
   "NE_WG": {
-   "last_id": 121928
+   "last_id": 121930
   }
  },
  "fails": {},
@@ -1146,7 +1146,8 @@
     "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
     "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
     "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html",
-    "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html"
+    "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+    "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html"
    ]
   },
   "Treasury": {
@@ -1424,19 +1425,20 @@
    "t": 1797588295.0,
    "n": "با افزایش ۶۰درصدی حقوق ها در سال آینده به این صورت خواهد بود",
    "fa": "💢با افزایش ۶۰درصدی، حقوق‌ها در سال آینده به این صورت خواهد بود"
+  },
+  {
+   "t": 1797588125.0,
+   "n": "hezbollah demonstrations shut down beirut streets hezbollah members have blocked streets and staged protests across lebanon since early december christina goldbaum our beirut bureau chief breaks down what sparked the unrest",
+   "fa": "🔴 اعتراضات و مسدودسازی خیابان‌های بیروت توسط اعضای حزب‌الله به گزارش نیویورک تایمز اعضای حزب‌الله از اوایل ماه دسامبر اقدام به مسدود کردن خیابان‌ها و برگزاری اعتراضات در سراسر لبنان کرده‌اند. کریستینا گلدبام، رئیس دفتر بیروت این روزنامه، ریشه‌های آغاز این ناآرامی‌ها را تشریح می‌کند."
   }
  ],
  "usage": {
   "date": "2026-12-18",
-  "requests": 47
+  "requests": 49
  },
- "flip": 7848,
- "quote_n": 3866,
+ "flip": 7849,
+ "quote_n": 3867,
  "feed": [
-  {
-   "t": 1797517462.0,
-   "tx": "🇮🇷 پزشکیان در جمع فرهیختگان و فعالان فرهنگی: من اینجا نیامد‌ه‌ام وعده و دلخوشی بدهم و بروم؛ آمدم دست به دست هم بدهیم و مشکلات کشور را حل کنیم"
-  },
   {
    "t": 1797519104.0,
    "tx": "🇮🇶🇮🇷🇺🇸 مشاور امنیت ملی عراق: ایران در محافل سیاسی خصوصی در مورد شکستن محاصره دریایی صحبت کرده است، امیدوارم که ما هدف قرار نگیریم😢"
@@ -1832,6 +1834,10 @@
   {
    "t": 1797588295.0,
    "tx": "💢با افزایش ۶۰درصدی، حقوق‌ها در سال آینده به این صورت خواهد بود"
+  },
+  {
+   "t": 1797588125.0,
+   "tx": "🔴 اعتراضات و مسدودسازی خیابان‌های بیروت توسط اعضای حزب‌الله\n\nبه گزارش نیویورک تایمز اعضای حزب‌الله از اوایل ماه دسامبر اقدام به مسدود کردن خیابان‌ها و برگزاری اعتراضات در سراسر لبنان کرده‌اند. کریستینا گلدبام، رئیس دفتر بیروت این روزنامه، ریشه‌های آغاز این ناآرامی‌ها را تشریح می‌کند."
   }
  ],
  "signals": [
@@ -2452,6 +2458,11 @@
   },
   {
    "t": 1797588360.3050199,
+   "s": 3,
+   "p": 40
+  },
+  {
+   "t": 1797588665.5624921,
    "s": 3,
    "p": 40
   }
