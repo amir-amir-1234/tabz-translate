@@ -1147,7 +1147,8 @@
     "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
     "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html",
     "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
-    "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html"
+    "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+    "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html"
    ]
   },
   "Treasury": {
@@ -1410,19 +1411,20 @@
    "t": 1797588125.0,
    "n": "hezbollah demonstrations shut down beirut streets hezbollah members have blocked streets and staged protests across lebanon since early december christina goldbaum our beirut bureau chief breaks down what sparked the unrest",
    "fa": "🔴 اعتراضات و مسدودسازی خیابان‌های بیروت توسط اعضای حزب‌الله به گزارش نیویورک تایمز اعضای حزب‌الله از اوایل ماه دسامبر اقدام به مسدود کردن خیابان‌ها و برگزاری اعتراضات در سراسر لبنان کرده‌اند. کریستینا گلدبام، رئیس دفتر بیروت این روزنامه، ریشه‌های آغاز این ناآرامی‌ها را تشریح می‌کند."
+  },
+  {
+   "t": 1797589659.0,
+   "n": "nightly clashes in lebanon test whether hezbollah still calls the shots although the militant group is at its weakest position in a generation its forces and supporters have still brought the capital beirut to a halt as the government takes a harder line",
+   "fa": "⭕️ درگیری‌های شبانه در لبنان آزمونی برای جایگاه حزب‌الله به گزارش نیویورک تایمز اگرچه این گروه شبه‌نظامی در ضعیف‌ترین موضع خود طی یک نسل گذشته قرار دارد، اما نیروها و حامیان آن همچنان توانسته‌اند پایتخت یعنی بیروت را به تعطیلی بکشانند، در حالی که دولت موضع سرسختانه‌تری اتخاذ کرده است."
   }
  ],
  "usage": {
   "date": "2026-12-18",
-  "requests": 50
+  "requests": 55
  },
- "flip": 7849,
- "quote_n": 3867,
+ "flip": 7850,
+ "quote_n": 3868,
  "feed": [
-  {
-   "t": 1797519104.0,
-   "tx": "🇮🇶🇮🇷🇺🇸 مشاور امنیت ملی عراق: ایران در محافل سیاسی خصوصی در مورد شکستن محاصره دریایی صحبت کرده است، امیدوارم که ما هدف قرار نگیریم😢"
-  },
   {
    "t": 1797519230.0,
    "tx": "⭕️خوش چشم : دشمن منتظر است ابتدا داخل کشور شلوغ شود سپس جنگ را آغاز کند.\n\nحتما زمانی حمله خواهد کرد که ما درگیر مسائل داخلی باشیم."
@@ -1818,19 +1820,13 @@
   {
    "t": 1797588125.0,
    "tx": "🔴 اعتراضات و مسدودسازی خیابان‌های بیروت توسط اعضای حزب‌الله\n\nبه گزارش نیویورک تایمز اعضای حزب‌الله از اوایل ماه دسامبر اقدام به مسدود کردن خیابان‌ها و برگزاری اعتراضات در سراسر لبنان کرده‌اند. کریستینا گلدبام، رئیس دفتر بیروت این روزنامه، ریشه‌های آغاز این ناآرامی‌ها را تشریح می‌کند."
+  },
+  {
+   "t": 1797589659.0,
+   "tx": "⭕️ درگیری‌های شبانه در لبنان آزمونی برای جایگاه حزب‌الله\n\nبه گزارش نیویورک تایمز اگرچه این گروه شبه‌نظامی در ضعیف‌ترین موضع خود طی یک نسل گذشته قرار دارد، اما نیروها و حامیان آن همچنان توانسته‌اند پایتخت یعنی بیروت را به تعطیلی بکشانند، در حالی که دولت موضع سرسختانه‌تری اتخاذ کرده است."
   }
  ],
  "signals": [
-  {
-   "t": 1797503472.925205,
-   "s": 4,
-   "p": 35
-  },
-  {
-   "t": 1797503477.8034177,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1797503757.1681492,
    "s": 3,
@@ -2428,6 +2424,11 @@
   },
   {
    "t": 1797588665.5624921,
+   "s": 3,
+   "p": 40
+  },
+  {
+   "t": 1797590169.3554454,
    "s": 3,
    "p": 40
   }
