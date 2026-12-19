@@ -13,14 +13,13 @@
    "last_id": 106248
   },
   "NE_WG": {
-   "last_id": 122101
+   "last_id": 122102
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/houthis-kill-14-saudi-airport-expert-warns-rapid-targets-amid-middle-east-war",
     "https://www.foxnews.com/world/at-least-139-migrants-dead-84-missing-overcrowded-boat-capsizes-djibouti",
     "https://www.foxnews.com/world/pope-leo-denounces-death-penalty-inadmissible-ahead-pentagons-planned-livestreamed-execution",
     "https://www.foxnews.com/world/zelenskyy-blasts-putin-defying-trumps-ceasefire-push-sends-pointed-message-white-house",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
     "https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows",
     "https://www.foxnews.com/world/lights-go-out-finland-trains-citizens-survive-days-without-power",
-    "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global"
+    "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global",
+    "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe"
    ]
   },
   "WSJ": {
@@ -1578,7 +1578,7 @@
  ],
  "usage": {
   "date": "2026-12-19",
-  "requests": 112
+  "requests": 113
  },
  "flip": 7996,
  "quote_n": 3922,
