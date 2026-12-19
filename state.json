@@ -1149,7 +1149,8 @@
     "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
     "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
     "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
-    "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
+    "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+    "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
    ]
   },
   "Treasury": {
@@ -1275,11 +1276,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1797691507.0,
-   "n": "طالبان ما باید به ایران کمک کنیم ایران برادر خونی ما است",
-   "fa": "⭕️طالبان: ما باید به ایران کمک کنیم ایران برادر خونی ما است."
-  },
   {
    "t": 1797691998.0,
    "n": "an afp analysis of approximately 200 maritime attacks in the strait of hormuz found no documented incidents of vessels striking naval mines despite repeated iranian claims over the past three months the irgc has attributed many maritime incidents to naval mines however shipping industry sources and maritime security experts say vessels are instead being struck by drones and anti ship missiles tabz",
@@ -1574,19 +1570,20 @@
    "t": 1797719418.0,
    "n": "بن گویر باز هم نقش بر زمین شد در ادامه درگیری های داخلی در اسرائیل بن گویر وزیر امنیت داخلی کابینه نتانیاهو بار دیگر هدف ماشین های آپ پاش قرار گرفت و نقش بر زمین شد",
    "fa": "🇮🇱بن‌گویر باز هم نقش بر زمین شد! ‼️در ادامهٔ درگیری‌های داخلی در اسرائیل، بن‌گویر وزیر امنیت داخلی کابینهٔ نتانیاهو بار دیگر هدف ماشین‌‌های آپ‌پاش قرار گرفت و نقش بر زمین شد."
+  },
+  {
+   "t": 1797724400.0,
+   "n": "thousands demonstrate against eisenkot s government in israel at least 20 people were arrested in a melee that included stone throwing and sound grenades the police said benjamin netanyahu the former prime minister had called for the rally",
+   "fa": "⭕️ بازداشت حداقل ۲۰ نفر در جریان تظاهرات ضد دولتی در اسرائیل به گزارش نیویورک تایمز پلیس اعلام کرد که دست کم ۲۰ نفر در جریان یک درگیری که شامل پرتاب سنگ و نارنجک صوتی بود، بازداشت شدند. بنیامین نتانیاهو، نخست‌وزیر سابق، خواستار برگزاری این تجمع شده بود."
   }
  ],
  "usage": {
   "date": "2026-12-19",
-  "requests": 159
+  "requests": 161
  },
- "flip": 8025,
- "quote_n": 3927,
+ "flip": 8026,
+ "quote_n": 3928,
  "feed": [
-  {
-   "t": 1797680695.0,
-   "tx": "💢بخشنامه افزایش ۳ میلیون تومانی حقوق کارکنان و بازنشستگان ابلاغ شد"
-  },
   {
    "t": 1797680703.0,
    "tx": "💢پزشکیان: دشمن که در صحنه نظامی نتوانست ما را تسلیم کند، تمرکزش را روی اقتصاد گذاشته است"
@@ -1982,6 +1979,10 @@
   {
    "t": 1797719418.0,
    "tx": "🇮🇱بن‌گویر باز هم نقش بر زمین شد!\n\n‼️در ادامهٔ درگیری‌های داخلی در اسرائیل، بن‌گویر وزیر امنیت داخلی کابینهٔ نتانیاهو بار دیگر هدف ماشین‌‌های آپ‌پاش قرار گرفت و نقش بر زمین شد."
+  },
+  {
+   "t": 1797724400.0,
+   "tx": "⭕️ بازداشت حداقل ۲۰ نفر در جریان تظاهرات ضد دولتی در اسرائیل\n\nبه گزارش نیویورک تایمز پلیس اعلام کرد که دست کم ۲۰ نفر در جریان یک درگیری که شامل پرتاب سنگ و نارنجک صوتی بود، بازداشت شدند. بنیامین نتانیاهو، نخست‌وزیر سابق، خواستار برگزاری این تجمع شده بود."
   }
  ],
  "signals": [
@@ -2609,6 +2610,11 @@
    "t": 1797719480.7922592,
    "s": 3,
    "p": 30
+  },
+  {
+   "t": 1797724550.640887,
+   "s": 3,
+   "p": 45
   }
  ],
  "risk": {
