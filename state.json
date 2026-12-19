@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138528
+   "last_id": 138529
   },
   "TelNews_Magazine": {
    "last_id": 106197
   },
   "NE_WG": {
-   "last_id": 122032
+   "last_id": 122033
   }
  },
  "fails": {},
@@ -1276,16 +1276,6 @@
  },
  "recent": [
   {
-   "t": 1797613866.451922,
-   "n": "counter terrorism cuba iran related and transnational criminal organization designations updates and removals issuance of iran related and amended russia related general licenses and frequently asked questions the united states department of the treasury s office of foreign assets control ofac is issuing iran related general license ii authorizing the wind down of transactions involving u m khona ",
-   "fa": "🚨 صدور مجوزهای عمومی و اعمال تحریم‌های جدید مرتبط با ایران، کوبا و روسیه توسط وزارت خزانه‌داری آمریکا به گزارش دفتر کنترل دارایی‌های خارجی آمریکا (اوفک)، وزارت خزانه‌داری ایالات متحده در حال صدور مجوز عمومی شماره II مرتبط با ایران با عنوان «مجوز تسویه معاملات مربوط به شرکت یو. ام. کونا اند کو» است. همچنین اوفک در حال صدور مجوز عمومی شماره 131M مرتبط با روسیه با عنوان «مجوز انجام معاملات خاص برای م"
-  },
-  {
-   "t": 1797614037.0,
-   "n": "زاکانی شهردار تهران دشمن فعلا دنبال جنگ و مذاکره نیست با فشار اقتصادی و جلوگیری از فروش نفت می خواد مردم رو به نقطه انفجار برسونه و بعد حمله نظامی کنه",
-   "fa": "⭕️زاکانی شهردار تهران: دشمن فعلا دنبال جنگ و مذاکره نیست؛ با فشار اقتصادی و جلوگیری از فروش نفت می‌خواد مردم رو به نقطه انفجار برسونه و بعد حمله نظامی کنه."
-  },
-  {
    "t": 1797614901.0,
    "n": "ذوالنوری نماینده قم از من خواستند طرح استیضاح رئیس جمهور را امضاء کنم ولی امضاء نکردم چون اصلا مصلحت نمی دانم",
    "fa": "💢ذوالنوری، نماینده قم: از من خواستند طرح استیضاح رئیس جمهور را امضاء کنم ولی امضاء نکردم چون اصلاً مصلحت نمی‌دانم"
@@ -1468,7 +1458,7 @@
  ],
  "usage": {
   "date": "2026-12-19",
-  "requests": 8
+  "requests": 9
  },
  "flip": 7925,
  "quote_n": 3898,
