@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/abbas-delays-palestinian-elections-again-making-more-than-two-decades-without-vote",
     "https://www.foxnews.com/world/italys-school-veil-ban-exposes-europes-assimilation-fight-expert-warns-us-could-next",
     "https://www.foxnews.com/world/mojtaba-khamenei-defies-malicious-attacks-us-army-zeroes-irans-350000-troops",
     "https://www.foxnews.com/world/trump-russia-deal-could-fuel-putins-war-ex-nato-commander-warns-zelenskyy-says-nyet",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
     "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member",
     "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal",
-    "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions"
+    "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
+    "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
    ]
   },
   "WSJ": {
@@ -1875,16 +1875,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797570364.2377844,
-   "s": 4,
-   "p": 40
-  },
-  {
-   "t": 1797570368.4737916,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1797571872.1401155,
    "s": 3,
