@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/benjamin-netanyahu-legacy-political-future-line-israel-oct-27-election",
     "https://www.foxnews.com/world/british-adventurer-returns-home-after-28-year-walk-around-world",
     "https://www.foxnews.com/world/nato-warns-russia-we-break-forces-destroy-anything-everything-you-attack",
     "https://www.foxnews.com/world/pope-leo-arrives-hospital-surgery-remove-lung-nodule",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
     "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies",
     "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
-    "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
+    "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+    "https://www.foxnews.com/world/huckabee-predicts-fruitful-trump-eisenkot-ties-touts-us-israel-alliance-highlights-holy-land-christians"
    ]
   },
   "WSJ": {
@@ -1455,7 +1455,7 @@
  ],
  "usage": {
   "date": "2026-12-20",
-  "requests": 55
+  "requests": 56
  },
  "flip": 8055,
  "quote_n": 3942,
@@ -1862,16 +1862,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797682283.1706586,
-   "s": 3,
-   "p": 40
-  },
-  {
-   "t": 1797682287.9949899,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1797682862.5137098,
    "s": 2,
