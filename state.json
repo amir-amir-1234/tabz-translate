@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/pope-leo-denounces-death-penalty-inadmissible-ahead-pentagons-planned-livestreamed-execution",
     "https://www.foxnews.com/world/zelenskyy-blasts-putin-defying-trumps-ceasefire-push-sends-pointed-message-white-house",
     "https://www.foxnews.com/world/benjamin-netanyahu-legacy-political-future-line-israel-oct-27-election",
     "https://www.foxnews.com/world/british-adventurer-returns-home-after-28-year-walk-around-world",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/lights-go-out-finland-trains-citizens-survive-days-without-power",
     "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global",
     "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
-    "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies"
+    "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies",
+    "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest"
    ]
   },
   "WSJ": {
