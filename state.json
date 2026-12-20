@@ -10,7 +10,7 @@
    "last_id": 138651
   },
   "TelNews_Magazine": {
-   "last_id": 106276
+   "last_id": 106277
   },
   "NE_WG": {
    "last_id": 122160
@@ -1277,11 +1277,6 @@
  },
  "recent": [
   {
-   "t": 1797710480.0,
-   "n": "it appears the u s air force has began assisting saudi air defense against ansarallah projectiles saudi led coalition to restore legitimacy in yemen announced intercepting an ansarallah uav and an ansarallah cruise missile launched towards riyadh simultaneously a usaf kc 46a pegasus aerial refueling tanker is visible at refueling altitude south of riyadh likely supporting either american or saudi ",
-   "fa": "🇺🇸🇸🇦🇾🇪⚡️ - به نظر می‌رسد نیروی هوایی آمریکا کمک به پدافند هوایی عربستان در برابر پرتابه‌های انصارالله را آغاز کرده است. ائتلاف به رهبری عربستان برای بازگرداندن مشروعیت به یمن از رهگیری یک پهپاد و یک موشک کروز انصارالله که به سمت ریاض پرتاب شده بود، خبر داد. همزمان، یک فروند تانکر سوخت‌رسانی هوایی KC-46A پگاسوس نیروی هوایی ایالات متحده در ارتفاع سوخت‌رسانی در جنوب ریاض دیده می‌شود که احتمالاً از جن"
-  },
-  {
    "t": 1797710781.0,
    "n": "israel s opposition leader benjamin netanyahu they have already begun repealing the nation state law they will turn hundreds of thousands of palestinians into israeli citizens through family reunification",
    "fa": "🇮🇱🇵🇸⚡️ — بنیامین نتانیاهو، رهبر اپوزیسیون اسرائیل: آن‌ها پیش‌تر لغو قانون دولت‌ملت را آغاز کرده‌اند. آن‌ها صدها هزار فلسطینی را از طریق الحاق خانواده به شهروندان اسرائیل تبدیل خواهند کرد."
@@ -1449,7 +1444,7 @@
  ],
  "usage": {
   "date": "2026-12-20",
-  "requests": 23
+  "requests": 24
  },
  "flip": 8037,
  "quote_n": 3931,
