@@ -7,20 +7,19 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138695
+   "last_id": 138696
   },
   "TelNews_Magazine": {
    "last_id": 106314
   },
   "NE_WG": {
-   "last_id": 122206
+   "last_id": 122207
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/british-adventurer-returns-home-after-28-year-walk-around-world",
     "https://www.foxnews.com/world/nato-warns-russia-we-break-forces-destroy-anything-everything-you-attack",
     "https://www.foxnews.com/world/pope-leo-arrives-hospital-surgery-remove-lung-nodule",
     "https://www.foxnews.com/world/peace-through-strength-trump-gaza-plan-gains-global-backing-one-year",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies",
     "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
     "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
-    "https://www.foxnews.com/world/huckabee-predicts-fruitful-trump-eisenkot-ties-touts-us-israel-alliance-highlights-holy-land-christians"
+    "https://www.foxnews.com/world/huckabee-predicts-fruitful-trump-eisenkot-ties-touts-us-israel-alliance-highlights-holy-land-christians",
+    "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address"
    ]
   },
   "WSJ": {
@@ -1279,11 +1279,6 @@
  },
  "recent": [
   {
-   "t": 1797756556.0,
-   "n": "بنیامین نتانیاهو باید هرچه زودتر دولت ایزنکوت را سرنگون کنیم زیرا تلاش دارد دستاورد های ما را تخریب کند",
-   "fa": "⭕️بنیامین نتانیاهو: باید هرچه زودتر دولت ایزنکوت را سرنگون کنیم زیرا تلاش دارد دستاورد های ما را تخریب کند"
-  },
-  {
    "t": 1797757064.0,
    "n": "هشدار آمریکا به حزب الله از سازمان حزب الله خواسته شده که سلاح های خود را تحویل دهد و فعالیت های خود را به فعالیت های سیاسی محدود کند این امر باید ظرف سه ماه انجام شود در صورت عدم پذیرش ایالات متحده تلاش برای تشکیل یک نیروی بین المللی را آغاز خواهد کرد",
    "fa": "⚠️🇺🇸❌🏴 هشدار آمریکا به حزب‌الله:از سازمان حزب‌الله خواسته شده که سلاح‌های خود را تحویل دهد و فعالیت‌های خود را به فعالیت‌های سیاسی محدود کند، این امر باید ظرف سه ماه انجام شود. 💢در صورت عدم پذیرش، ایالات متحده تلاش برای تشکیل یک نیروی بین‌المللی را آغاز خواهد کرد."
@@ -1577,19 +1572,20 @@
    "t": 1797782878.0,
    "n": "به دلیل برودت هوا و مدیریت مصرف انرژی تمامی اماکن ورزشی متعلق به وزارت ورزش در سراسر کشور روز سه شنبه اول دی ماه تعطیل خواهد بود",
    "fa": "🔴 به‌دلیل برودت هوا و مدیریت مصرف انرژی، تمامی اماکن ورزشی متعلق به وزارت ورزش در سراسر کشور روز سه‌شنبه اول دی‌ماه تعطیل خواهد بود."
+  },
+  {
+   "t": 1797783697.0,
+   "n": "صفحه اتاق جنگ اسرائیل با گذاشتن ایموجی خودرو تلویحا تـرور دانشمندان ایران توسط اسرائیل رو تایید کرد",
+   "fa": "🔴 〰️🇮🇱 صفحه اتاق جنگ اسرائیل با گذاشتن ایموجی خودرو تلویحا تـرور دانشمندان ایران توسط اسرائیل رو تایید کرد."
   }
  ],
  "usage": {
   "date": "2026-12-20",
-  "requests": 99
+  "requests": 100
  },
- "flip": 8086,
+ "flip": 8087,
  "quote_n": 3957,
  "feed": [
-  {
-   "t": 1797709465.0,
-   "tx": "🇾🇪 سخنگوی حوثی‌ها، یحیی فست:\n\nنیروهای مسلح اعلام می‌کنند که بندر جده و تمامی بنادر دشمن سعودی در ساحل دریای سرخ، در پاسخ به هدف قرار دادن بندر رأس عیسی توسط دشمن سعودی، اهداف نیروهای ما خواهند بود. به کارکنان، کارگران و افراد حاضر در نزدیکی این بنادر هشدار می‌دهیم که فوراً آن‌ها را تخلیه کرده و از آن‌ها فاصله بگیرند. همچنین از تمامی شرکت‌های کشتیرانی می‌خواهیم فوراً کشتی‌های خود را از این بنادر خارج کنند."
-  },
   {
    "t": 1797709881.0,
    "tx": "🇮🇷🇺🇸⚡️ — یک ایرانی سوار بر قایق تندرو از گشت‌زنی یک فروند هلیکوپتر تهاجمی آپاچی AH-64 ارتش آمریکا در تنگه هرمز فیلم‌برداری کرد."
@@ -1985,14 +1981,13 @@
   {
    "t": 1797782878.0,
    "tx": "🔴 به‌دلیل برودت هوا و مدیریت مصرف انرژی، تمامی اماکن ورزشی متعلق به وزارت ورزش در سراسر کشور روز سه‌شنبه اول دی‌ماه تعطیل خواهد بود."
+  },
+  {
+   "t": 1797783697.0,
+   "tx": "🔴 〰️🇮🇱 صفحه اتاق جنگ اسرائیل با گذاشتن ایموجی خودرو تلویحا تـرور دانشمندان ایران توسط اسرائیل رو تایید کرد."
   }
  ],
  "signals": [
-  {
-   "t": 1797697269.2985663,
-   "s": 4,
-   "p": 55
-  },
   {
    "t": 1797697868.9255776,
    "s": 4,
@@ -2627,6 +2622,11 @@
    "t": 1797783067.613616,
    "s": 3,
    "p": 30
+  },
+  {
+   "t": 1797783964.0424588,
+   "s": 5,
+   "p": 60
   }
  ],
  "risk": {
