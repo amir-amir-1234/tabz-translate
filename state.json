@@ -1152,7 +1152,8 @@
     "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
     "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
     "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-    "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+    "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+    "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html"
    ]
   },
   "Treasury": {
@@ -1581,7 +1582,7 @@
  ],
  "usage": {
   "date": "2026-12-20",
-  "requests": 151
+  "requests": 152
  },
  "flip": 8129,
  "quote_n": 3972,
