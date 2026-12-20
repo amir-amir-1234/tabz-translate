@@ -1150,7 +1150,8 @@
     "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
     "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
     "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-    "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
+    "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+    "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
    ]
   },
   "Treasury": {
@@ -1440,19 +1441,20 @@
    "t": 1797766307.0,
    "n": "فیدان وزیر خارجه ترکیه احتمال شعله ور شدن مجدد درگیری در منطقه وجود دارد",
    "fa": "⭕️فیدان، وزیر خارجه ترکیه: احتمال شعله ور شدن مجدد درگیری در منطقه وجود دارد."
+  },
+  {
+   "t": 1797766456.0,
+   "n": "hezbollah supporters protest lebanese government in beirut the capital beirut hosted one of the largest demonstrations in weeks of protests by the iran backed militia s supporters",
+   "fa": "⭕️ تظاهرات حامیان حزب‌الله در بیروت علیه دولت لبنان به گزارش نیویورک تایمز، پایتخت لبنان، بیروت، میزبان یکی از بزرگ‌ترین تظاهرات‌ها در جریان اعتراضات چند هفته‌ای حامیان این شبه‌نظامی مورد حمایت ایران بود."
   }
  ],
  "usage": {
   "date": "2026-12-20",
-  "requests": 49
+  "requests": 51
  },
- "flip": 8053,
- "quote_n": 3940,
+ "flip": 8054,
+ "quote_n": 3941,
  "feed": [
-  {
-   "t": 1797690359.0,
-   "tx": "💢رئیس اورژانس تهران: شهید لاریجانی در حال سجده بود و کربلایی شهید شدند."
-  },
   {
    "t": 1797690422.0,
    "tx": "⭕️حرف های شهریاری نماینده مجلس در مورد صادرات نفت"
@@ -1848,6 +1850,10 @@
   {
    "t": 1797766307.0,
    "tx": "⭕️فیدان، وزیر خارجه ترکیه:\n\nاحتمال شعله ور شدن مجدد درگیری در منطقه وجود دارد."
+  },
+  {
+   "t": 1797766456.0,
+   "tx": "⭕️ تظاهرات حامیان حزب‌الله در بیروت علیه دولت لبنان\n\nبه گزارش نیویورک تایمز، پایتخت لبنان، بیروت، میزبان یکی از بزرگ‌ترین تظاهرات‌ها در جریان اعتراضات چند هفته‌ای حامیان این شبه‌نظامی مورد حمایت ایران بود."
   }
  ],
  "signals": [
@@ -2510,6 +2516,11 @@
    "t": 1797766552.4253476,
    "s": 4,
    "p": 35
+  },
+  {
+   "t": 1797766864.033556,
+   "s": 3,
+   "p": 40
   }
  ],
  "risk": {
