@@ -16,9 +16,7 @@
    "last_id": 122270
   }
  },
- "fails": {
-  "web:NYT/185080272": 1
- },
+ "fails": {},
  "web": {
   "Fox News": {
    "seen": [
@@ -1156,7 +1154,9 @@
     "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
     "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
     "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-    "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html"
+    "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+    "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+    "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html"
    ]
   },
   "Treasury": {
@@ -1456,19 +1456,20 @@
    "t": 1797848161.0,
    "n": "نتانیاهو ستاد سرنگونی آیزنکوت تشکیل داد یک رسانه عبری زبان فاش کرد بنیامین نتانیاهو تیمی را برای تلاش جهت سرنگونی کابینه آیزنکوت تشکیل داده است",
    "fa": "⭕️نتانیاهو ستاد سرنگونی آیزنکوت تشکیل داد یک رسانه عبری زبان فاش کرد: بنیامین نتانیاهو تیمی را برای تلاش جهت سرنگونی کابینه آیزنکوت تشکیل داده است"
+  },
+  {
+   "t": 1797847848.0,
+   "n": "iran s military has seized the country s oil wealth to fund a war machine an analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost ordinary iranians paid the price",
+   "fa": "⭕️ ارتش ایران ثروت نفتی کشور را برای تأمین مالی ماشین جنگی تصاحب کرد به گزارش نیویورک تایمز تحلیل سال‌ها هزینه‌های عمومی نشان می‌دهد که چگونه ژنرال‌ها زرادخانه‌ای ساختند که می‌تواند بقای آن‌ها را به هر قیمتی تضمین کند و شهروندان عادی ایران بهای آن را پرداختند."
   }
  ],
  "usage": {
   "date": "2026-12-21",
-  "requests": 41
+  "requests": 47
  },
- "flip": 8157,
- "quote_n": 3980,
+ "flip": 8158,
+ "quote_n": 3981,
  "feed": [
-  {
-   "t": 1797779798.0,
-   "tx": "⭕️کارشناس صداوسیما:\n\nرهبر همه کاره و رئیس جمهور مملکت هست و پزشکیان فقط رئیس دولته"
-  },
   {
    "t": 1797780431.0,
    "tx": "🇱🇧🇱🇧⚡️ — یک فرد مخالف حزب‌الله اقدام به تیراندازی جمعی به سوی تظاهرکنندگان حامی حزب‌الله در منطقه کولا در جنوب مرکزی بیروت کرد. در این تیراندازی یک تن از تظاهرکنندگان حامی حزب‌الله کشته و چند نفر زخمی شدند.\n\nفرد ضارب توسط ارتش لبنان دستگیر شد."
@@ -1864,6 +1865,10 @@
   {
    "t": 1797848161.0,
    "tx": "⭕️نتانیاهو ستاد سرنگونی آیزنکوت تشکیل داد\n\nیک رسانه عبری زبان فاش کرد: بنیامین نتانیاهو تیمی را برای تلاش جهت سرنگونی کابینه آیزنکوت تشکیل داده است"
+  },
+  {
+   "t": 1797847848.0,
+   "tx": "⭕️ ارتش ایران ثروت نفتی کشور را برای تأمین مالی ماشین جنگی تصاحب کرد\n\nبه گزارش نیویورک تایمز تحلیل سال‌ها هزینه‌های عمومی نشان می‌دهد که چگونه ژنرال‌ها زرادخانه‌ای ساختند که می‌تواند بقای آن‌ها را به هر قیمتی تضمین کند و شهروندان عادی ایران بهای آن را پرداختند."
   }
  ],
  "signals": [
@@ -2566,6 +2571,11 @@
    "t": 1797848463.3640018,
    "s": 4,
    "p": 30
+  },
+  {
+   "t": 1797848776.0730917,
+   "s": 3,
+   "p": 40
   }
  ],
  "risk": {
