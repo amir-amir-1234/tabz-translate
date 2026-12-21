@@ -1153,7 +1153,8 @@
     "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
     "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
     "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-    "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html"
+    "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+    "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html"
    ]
   },
   "Treasury": {
@@ -1452,7 +1453,7 @@
  ],
  "usage": {
   "date": "2026-12-21",
-  "requests": 37
+  "requests": 38
  },
  "flip": 8156,
  "quote_n": 3979,
@@ -1859,16 +1860,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797760880.687816,
-   "s": 3,
-   "p": 40
-  },
-  {
-   "t": 1797760887.6403787,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1797761758.3684633,
    "s": 4,
