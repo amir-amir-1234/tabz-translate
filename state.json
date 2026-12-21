@@ -7,16 +7,18 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138785
+   "last_id": 138786
   },
   "TelNews_Magazine": {
    "last_id": 106369
   },
   "NE_WG": {
-   "last_id": 122280
+   "last_id": 122281
   }
  },
- "fails": {},
+ "fails": {
+  "TelNews_Magazine/106370": 1
+ },
  "web": {
   "Fox News": {
    "seen": [
@@ -1505,7 +1507,7 @@
  ],
  "usage": {
   "date": "2026-12-21",
-  "requests": 67
+  "requests": 69
  },
  "flip": 8167,
  "quote_n": 3987,
