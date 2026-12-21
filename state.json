@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138863
+   "last_id": 138864
   },
   "TelNews_Magazine": {
    "last_id": 106408
@@ -1236,7 +1236,8 @@
     "https://home.treasury.gov/news/press-releases/sb0716/",
     "https://home.treasury.gov/news/press-releases/sb0717/",
     "https://home.treasury.gov/news/press-releases/sb0718/",
-    "https://home.treasury.gov/news/press-releases/sb0719/"
+    "https://home.treasury.gov/news/press-releases/sb0719/",
+    "https://home.treasury.gov/news/press-releases/sb0720/"
    ]
   },
   "OFAC": {
@@ -1588,7 +1589,7 @@
  ],
  "usage": {
   "date": "2026-12-21",
-  "requests": 194
+  "requests": 196
  },
  "flip": 8222,
  "quote_n": 4028,
