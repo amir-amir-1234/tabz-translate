@@ -7,20 +7,19 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138849
+   "last_id": 138851
   },
   "TelNews_Magazine": {
-   "last_id": 106404
+   "last_id": 106405
   },
   "NE_WG": {
-   "last_id": 122354
+   "last_id": 122355
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/african-nations-knifes-edge-us-embassy-warns-americans-long-range-attacks",
     "https://www.foxnews.com/world/pope-leo-undergoes-blood-tests-x-ray-following-cancer-surgery-vatican-says",
     "https://www.foxnews.com/world/cartels-use-drones-scout-border-agents-map-smuggling-routes-expert-warns",
     "https://www.foxnews.com/world/woman-found-floating-sea-going-overboard-royal-caribbean-ship",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims",
     "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
     "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
-    "https://www.foxnews.com/world/man-contact-islamist-network-visited-berlin-christmas-market-arrested"
+    "https://www.foxnews.com/world/man-contact-islamist-network-visited-berlin-christmas-market-arrested",
+    "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq"
    ]
   },
   "WSJ": {
@@ -1286,11 +1286,6 @@
  },
  "recent": [
   {
-   "t": 1797863103.0,
-   "n": "زینی وند سخنگوی وزارت کشور با توجه به نزدیک شدن به سالگرد حوادث دی ماه تو شهرهای مختلف ایست بازرسی ها رو دوباره افزایش دادیم",
-   "fa": "⭕️زینی‌وند، سخنگوی وزارت کشور: با توجه به نزدیک شدن به سالگرد حوادث دی‌ماه، تو شهرهای مختلف ایست‌بازرسی‌ها رو دوباره افزایش دادیم."
-  },
-  {
    "t": 1797863341.0,
    "n": "افزایش ۱۴۰ درصدی قیمت شوینده ها در یک سال مقایسه قیمت ها از آذر ۱۴۰۴ تا آذر ۱۴۰۵ از رشد سنگین هزینه خرید محصولات بهداشتی و نظافتی حکایت دارد",
    "fa": "📊افزایش ۱۴۰ درصدی قیمت شوینده‌ها در یک سال؛ مقایسه قیمت‌ها از آذر ۱۴۰۴ تا آذر ۱۴۰۵، از رشد سنگین هزینه خرید محصولات بهداشتی و نظافتی حکایت دارد."
@@ -1584,19 +1579,20 @@
    "t": 1797884945.0,
    "n": "ترامپ عاشق دارا خسروشاهی مدیر ایرانی اوبر هستم",
    "fa": "🇺🇸🇮🇷ترامپ: عاشق دارا خسروشاهی (مدیر ایرانی اوبر) هستم!"
+  },
+  {
+   "t": 1797885102.0,
+   "n": "قائم پناه اعتراض حق مردمه اما هدف دشمن در حوادث دی ماه فروپاشی ایران بود",
+   "fa": "⭕️ قائم‌پناه: اعتراض حق مردمه اما هدف دشمن در حوادث دی ماه فروپاشی ایران بود"
   }
  ],
  "usage": {
   "date": "2026-12-21",
-  "requests": 183
+  "requests": 184
  },
- "flip": 8213,
+ "flip": 8214,
  "quote_n": 4026,
  "feed": [
-  {
-   "t": 1797835921.0,
-   "tx": "⭕️مدیرعامل شرکت ملی گاز: گاز ۶ هزار و ۵۹۸ واحد تجاری و عمومی قطع شد\n\nدلیل قطع گاز، رعایت‌نکردن الگوی مصرف اعلام شده است"
-  },
   {
    "t": 1797836011.0,
    "tx": "‼️ حسین شریعتمداری: منظور خاتمی از «صلح شرافتمندانه»، «تسلیم بی‌شرفانه» است"
@@ -1992,6 +1988,10 @@
   {
    "t": 1797884945.0,
    "tx": "🇺🇸🇮🇷ترامپ: عاشق دارا خسروشاهی (مدیر ایرانی اوبر) هستم!"
+  },
+  {
+   "t": 1797885102.0,
+   "tx": "⭕️ قائم‌پناه: اعتراض حق مردمه اما هدف دشمن در حوادث دی ماه فروپاشی ایران بود"
   }
  ],
  "signals": [
@@ -2619,6 +2619,11 @@
    "t": 1797885076.4905357,
    "s": 3,
    "p": 20
+  },
+  {
+   "t": 1797885354.7223828,
+   "s": 3,
+   "p": 30
   }
  ],
  "risk": {
