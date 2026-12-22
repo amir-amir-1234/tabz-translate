@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/not-wanted-irish-hotel-reportedly-cancels-70-rooms-reserved-antisemitism-conference-attendees",
     "https://www.foxnews.com/world/albania-rioters-clash-police-socialist-government-european-unrest-spreads",
     "https://www.foxnews.com/world/houthis-emerge-global-threat-iran-control-saudi-attacks-says-former-envoy",
     "https://www.foxnews.com/world/autistic-teen-lured-fake-snapchat-meetup-brutally-beaten-group-teens-report",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
     "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
     "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
-    "https://www.foxnews.com/world/conservative-french-mayor-likened-milei-shakes-up-race-succeed-macron"
+    "https://www.foxnews.com/world/conservative-french-mayor-likened-milei-shakes-up-race-succeed-macron",
+    "https://www.foxnews.com/world/mike-waltz-calls-signalgate-hullabaloo-he-prepares-face-worlds-media-from-white-house-podium"
    ]
   },
   "WSJ": {
@@ -1593,7 +1593,7 @@
  ],
  "usage": {
   "date": "2026-12-22",
-  "requests": 175
+  "requests": 176
  },
  "flip": 8299,
  "quote_n": 4083,
@@ -2000,11 +2000,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797880274.8501782,
-   "s": 5,
-   "p": 85
-  },
   {
    "t": 1797881490.4730947,
    "s": 4,
