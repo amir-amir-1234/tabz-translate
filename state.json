@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138905
+   "last_id": 138906
   },
   "TelNews_Magazine": {
    "last_id": 106434
   },
   "NE_WG": {
-   "last_id": 122407
+   "last_id": 122408
   }
  },
  "fails": {},
@@ -1289,11 +1289,6 @@
  },
  "recent": [
   {
-   "t": 1797891422.0,
-   "n": "یک هواپیمای اماراتی که به سمت کویت در حرکت بود یک پیام اضطراری با کد 7700 ارسال کرد",
-   "fa": "🇦🇪🇰🇼🚨یک هواپیمای اماراتی که به سمت کویت در حرکت بود، یک پیام اضطراری با کد 7700 ارسال کرد!"
-  },
-  {
    "t": 1797891988.0,
    "n": "kata ib hezbollah controlled media sabereen news announces three deaths namely mustafa siraj al sariji mojtaba azimi and yousef pourseh likely as the result of the u s assassination strike against the car in dhi qar governorate today",
    "fa": "🔄 به‌روزرسانی 🇺🇸❌🇮🇶🇮🇷 — رسانه صابرین‌نیوز وابسته به کتائب حزب‌اللهامی اسامی سه تن به نام‌های «مصطفی سراج السریجی»، «مجتبی عظیمی» و «یوسف پورسه» را به عنوان کشته‌شدگان احتمالی حمله تروریستی خودرویی امروز ایالات متحده در استان ذی‌قار اعلام کرد."
@@ -1496,7 +1491,7 @@
  ],
  "usage": {
   "date": "2026-12-22",
-  "requests": 61
+  "requests": 63
  },
  "flip": 8254,
  "quote_n": 4050,
