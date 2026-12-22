@@ -13,7 +13,7 @@
    "last_id": 106433
   },
   "NE_WG": {
-   "last_id": 122405
+   "last_id": 122406
   }
  },
  "fails": {},
@@ -1289,26 +1289,6 @@
  },
  "recent": [
   {
-   "t": 1797890468.0,
-   "n": "تصاویری از شلیک موشک از خوزستان",
-   "fa": "⭕️تصاویری از شلیک موشک از خوزستان"
-  },
-  {
-   "t": 1797890642.0,
-   "n": "پرواز جنگنده های آمریکایی در آسمان کویت",
-   "fa": "🇺🇸🇰🇼❌〰️ پرواز جنگنده های آمریکایی در آسمان کویت"
-  },
-  {
-   "t": 1797890660.0,
-   "n": "خبرگزاری فارس وابسته به سپاه پاسداران صدای انفجار و آژیرهای هشدار در پایگاه هوایی علی السالم محل استقرار نظامیان آمریکایی در کویت شنیده شده",
-   "fa": "🚨 〰️❌🇰🇼🇺🇸 خبرگزاري فارس وابسته به سپاه پاسداران: صدای انفجار و آژیرهای هشدار در پایگاه هوایی علی‌السالم محل استقرار نظامیان آمریکایی در کویت شنیده شده."
-  },
-  {
-   "t": 1797890594.0,
-   "n": "iran s regime under pressure as bessent backs striking truckers amid trump s economic crackdown treasury secretary scott bessent highlighted the plight of iran s striking truckers monday as the trump administration s aggressive economic campaign to strangle the islamic republic continues to cause serious problems for the regime the truckers launched their strike on nov 22 over pressing economic an",
-   "fa": "🔴 واکنش اسکات بسنت به اعتصاب کامیون‌داران ایران و تشدید فشارهای اقتصادی ترامپ به گزارش فاکس نیوز اسکات بسنت، وزیر خزانه‌داری ایالات متحده، روز دوشنبه در شرایطی که کمپین فشار اقتصادی تهاجمی دولت ترامپ برای به زانو درآوردن جمهوری اسلامی همچنان مشکلات جدی برای حکومت ایجاد می‌کند، بر وضعیت دشوار کامیون‌داران اعتصابی در ایران تاکید کرد. کامیون‌داران اعتصاب خود را در تاریخ ۲۲ نوامبر (۱ آذر) به دلیل شرای"
-  },
-  {
    "t": 1797891232.0,
    "n": "a u s air force kc 46a pegasus aerial refueling tanker is flying towards kuwaiti airspace at refueling altitude likely supporting u s air force navy fighter jets on air defense missions to assist kuwait",
    "fa": "🇺🇸❌🇰🇼🇺🇸 — یک فروند تانکر سوخت‌رسان هوایی KC-46A پگاسوس نیروی هوایی ایالات متحده در ارتفاع سوخت‌رسانی به سمت حریم هوایی کویت در حال پرواز است که احتمالاً برای پشتیبانی از جنگنده‌های نیروی هوایی/نیروی دریایی آمریکا در مأموریت‌های دفاع هوایی جهت کمک به کویت است."
@@ -1516,7 +1496,7 @@
  ],
  "usage": {
   "date": "2026-12-22",
-  "requests": 58
+  "requests": 59
  },
  "flip": 8253,
  "quote_n": 4049,
@@ -1923,11 +1903,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797847279.8382657,
-   "s": 2,
-   "p": 65
-  },
   {
    "t": 1797848463.3640018,
    "s": 4,
