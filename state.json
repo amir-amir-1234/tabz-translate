@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/un-inquiry-member-says-some-genocide-claims-against-israel-unverified-gaza-reports-population-growth",
     "https://www.foxnews.com/world/not-wanted-irish-hotel-reportedly-cancels-70-rooms-reserved-antisemitism-conference-attendees",
     "https://www.foxnews.com/world/albania-rioters-clash-police-socialist-government-european-unrest-spreads",
     "https://www.foxnews.com/world/houthis-emerge-global-threat-iran-control-saudi-attacks-says-former-envoy",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
     "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
     "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
-    "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says"
+    "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
+    "https://www.foxnews.com/world/conservative-french-mayor-likened-milei-shakes-up-race-succeed-macron"
    ]
   },
   "WSJ": {
@@ -1999,11 +1999,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797870388.5832908,
-   "s": 4,
-   "p": 30
-  },
   {
    "t": 1797870676.2183197,
    "s": 4,
