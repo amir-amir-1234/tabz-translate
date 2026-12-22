@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113382
+   "last_id": 113383
   },
   "khabarfouri": {
    "last_id": 569949
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/woman-found-floating-sea-going-overboard-royal-caribbean-ship",
     "https://www.foxnews.com/world/trump-wishes-pope-leo-speedy-recovery-after-lung-cancer-diagnosis-speaks-highly-pontiffs-brother",
     "https://www.foxnews.com/world/pentagon-sends-hundreds-army-troops-latin-america-training-drug-trafficking-campaign-expands",
     "https://www.foxnews.com/world/el-salvador-bukele-announces-plan-free-half-prisoners-jailed-gang-crackdown",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/man-contact-islamist-network-visited-berlin-christmas-market-arrested",
     "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
     "https://www.foxnews.com/world/irans-regime-under-pressure-bessent-backs-striking-truckers-amid-trumps-economic-crackdown",
-    "https://www.foxnews.com/world/netanyahu-warns-iran-buying-time-wmds-irgc-vows-multifaceted-hormuz-operation"
+    "https://www.foxnews.com/world/netanyahu-warns-iran-buying-time-wmds-irgc-vows-multifaceted-hormuz-operation",
+    "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait"
    ]
   },
   "WSJ": {
@@ -1287,11 +1287,6 @@
  },
  "recent": [
   {
-   "t": 1797873193.0,
-   "n": "دفتر گادی آیزنکوت سرنگونی نظام ایران از طریق حملات هوایی ممکن نیست",
-   "fa": "⭕️دفتر گادی آیزنکوت: سرنگونی نظام ایران از طریق حملات هوایی ممکن نیست"
-  },
-  {
    "t": 1797873478.0,
    "n": "abu saleh al halfi confirms he is alive",
    "fa": "🔄 به‌روزرسانی 🇮🇶⚡️ — ابوصالح الحلقی زنده بودن خود را تأیید کرد."
@@ -1585,19 +1580,20 @@
    "t": 1797898663.0,
    "n": "iran s irgc has published footage of two ballistic missile launches towards ali al salem ab kuwait",
    "fa": "🇮🇷❌🇺🇸🇰🇼 — سپاه پاسداران ایران تصاویری از شلیک دو فروند موشک بالستیک به سمت پایگاه هوایی علی‌السالم در کویت را منتشر کرد."
+  },
+  {
+   "t": 1797898906.0,
+   "n": "kata ib sayyid al shuhada has published a statement condemning the u s strike against kata ib hezbollah fighters at freeway 1 dhi qar governorate saying this strike was aimed to undo progress achieved in iraq in overcoming crises and avoiding discord among the iraqi people",
+   "fa": "🇮🇶🇺🇸⚡️ — کتائب سیدالشهدا با انتشار بیانیه‌ای حمله ایالات متحده علیه رزمندگان کتائب حزب‌الله در اتوبان ۱ در استان ذی‌قار را محکوم کرد و گفت این حمله با هدف از بین بردن پیشرفت‌های حاصل شده در عراق برای غلبه بر بحران‌ها و جلوگیری از فتنه میان مردم عراق انجام شده است."
   }
  ],
  "usage": {
   "date": "2026-12-22",
-  "requests": 2
+  "requests": 3
  },
- "flip": 8233,
+ "flip": 8234,
  "quote_n": 4037,
  "feed": [
-  {
-   "t": 1797859103.0,
-   "tx": "⭕️ تعیین مهلت ۹۰ روزه وزیر دفاع اسرائیل برای خلع سلاح حماس\n\nبه گزارش نیویورک تایمز آویگدور لیبرمن، وزیر دفاع جدید و جنگ‌طلب این کشور، اعلام کرد که اگر گروه شبه‌نظامی حماس ظرف مدت ۹۰ روز خلع سلاح نشود، اسرائیل با استفاده از «تمامی ابزارهای در اختیار خود» دست به این اقدام خواهد زد."
-  },
   {
    "t": 1797859125.0,
    "tx": "⭕️وزارت خارجه:\n\nموضوع شهادت دو دانشمند ایرانی در حال بررسی است و به زودی اعلام خواهد شد."
@@ -1993,6 +1989,10 @@
   {
    "t": 1797898663.0,
    "tx": "🇮🇷❌🇺🇸🇰🇼 — سپاه پاسداران ایران تصاویری از شلیک دو فروند موشک بالستیک به سمت پایگاه هوایی علی‌السالم در کویت را منتشر کرد."
+  },
+  {
+   "t": 1797898906.0,
+   "tx": "🇮🇶🇺🇸⚡️ — کتائب سیدالشهدا با انتشار بیانیه‌ای حمله ایالات متحده علیه رزمندگان کتائب حزب‌الله در اتوبان ۱ در استان ذی‌قار را محکوم کرد و گفت این حمله با هدف از بین بردن پیشرفت‌های حاصل شده در عراق برای غلبه بر بحران‌ها و جلوگیری از فتنه میان مردم عراق انجام شده است."
   }
  ],
  "signals": [
@@ -2710,6 +2710,11 @@
    "t": 1797898871.41844,
    "s": 5,
    "p": 90
+  },
+  {
+   "t": 1797899154.2405672,
+   "s": 4,
+   "p": 60
   }
  ],
  "risk": {
