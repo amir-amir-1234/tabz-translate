@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/albania-rioters-clash-police-socialist-government-european-unrest-spreads",
     "https://www.foxnews.com/world/houthis-emerge-global-threat-iran-control-saudi-attacks-says-former-envoy",
     "https://www.foxnews.com/world/autistic-teen-lured-fake-snapchat-meetup-brutally-beaten-group-teens-report",
     "https://www.foxnews.com/world/recovering-lung-surgery-pope-leo-urges-putin-agree-ceasefire-russian-held-ukraine-city",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
     "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
     "https://www.foxnews.com/world/conservative-french-mayor-likened-milei-shakes-up-race-succeed-macron",
-    "https://www.foxnews.com/world/mike-waltz-calls-signalgate-hullabaloo-he-prepares-face-worlds-media-from-white-house-podium"
+    "https://www.foxnews.com/world/mike-waltz-calls-signalgate-hullabaloo-he-prepares-face-worlds-media-from-white-house-podium",
+    "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops"
    ]
   },
   "WSJ": {
@@ -1162,7 +1162,8 @@
     "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
     "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
     "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-    "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+    "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+    "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
    ]
   },
   "Treasury": {
@@ -1290,11 +1291,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1797944410.0,
-   "n": "گادی آیزنکوت من 7 جلسه با مقامات ارشد امنیتی در مورد جمهوری اسلامی برگزار کردم و معتقدم باید این رژیم رو مهار کنیم",
-   "fa": "🇮🇱❌〰️🇮🇷 گادی آیزنکوت: من 7 جلسه با مقامات ارشد امنیتی در مورد جمهوری اسلامی برگزار کردم و معتقدم باید این رژیم رو مهار کنیم."
-  },
   {
    "t": 1797944515.0,
    "n": "آیزنکوت هیچ برنامه ای برای حمله علیه رژیم ایران نبود اگر بود من جلوش رو نمیگرفتم",
@@ -1589,19 +1585,20 @@
    "t": 1797972229.0,
    "n": "ارتش دقایقی قبل یک نفتکش متخلف در شرق تنگه هرمز نیز با مین دریایی برخور کرد و دچار آتش سوزی شد نیروی دریایی ارتش دقایقی قبل دومین نفتکش متخلف که همچون دیگر نفتکش های متخلف سامانه های ناوبری خود را خاموش کرده و در حال تردد در منطقه ممنوعه در شرق تنگه هرمز بود با مین دریایی برخورد کرد و دچار آتش سوزی شد بار دیگر به مالکان شناورهایی که قصد تردد در تنگه هرمز را دارند توصیه می کنیم برای عبور امن از این",
    "fa": "🇮🇷ارتش: دقایقی قبل؛ یک نفتکش متخلف در شرق تنگه هرمز نیز با مین دریایی برخور کرد و دچار آتش‌سوزی شد 💢نیروی دریایی ارتش: دقایقی قبل، دومین نفتکش متخلف که همچون دیگر نفتکش‌های متخلف، سامانه‌های ناوبری خود را خاموش کرده و در حال تردد در منطقه ممنوعه در شرق تنگه هرمز بود، با مین دریایی برخورد کرد و دچار آتش‌سوزی شد. 💢بار دیگر به مالکان شناورهایی که قصد تردد در تنگه هرمز را دارند توصیه می‌کنیم، برای عبو"
+  },
+  {
+   "t": 1797972292.0,
+   "n": "on israeli streets and u s media netanyahu pushes to topple new government the former prime minister took his campaign to the american airwaves shortly before his successor gadi eisenkot was set to meet president trump",
+   "fa": "🔴 تلاش نتانیاهو برای سرنگونی دولت جدید اسرائیل در رسانه‌های آمریکایی به گزارش نیویورک تایمز نخست‌وزیر سابق کارزار خود را به امواج رادیو و تلویزیون آمریکا کشاند، این اقدام درست پیش از آن انجام شد که جانشین او، گادی آیزنکوت، برای دیدار با رئیس‌جمهور ترامپ آماده شود."
   }
  ],
  "usage": {
   "date": "2026-12-22",
-  "requests": 189
+  "requests": 191
  },
- "flip": 8302,
- "quote_n": 4085,
+ "flip": 8303,
+ "quote_n": 4086,
  "feed": [
-  {
-   "t": 1797923879.0,
-   "tx": "⭕️وزارت خارجه عراق: اجازه نمی‌دهیم از خاک کشورمان برای حمله به دیگر کشورها استفاده شود"
-  },
   {
    "t": 1797923908.0,
    "tx": "🔴گزارش های اولیه از شنیده‌شدن صدای انفجار در بندرعباس حکایت دارند"
@@ -1997,6 +1994,10 @@
   {
    "t": 1797972229.0,
    "tx": "🇮🇷ارتش: دقایقی قبل؛ یک نفتکش متخلف در شرق تنگه هرمز نیز با مین دریایی برخور کرد و دچار آتش‌سوزی شد\n\n💢نیروی دریایی ارتش: دقایقی قبل، دومین نفتکش متخلف که همچون دیگر نفتکش‌های متخلف، سامانه‌های ناوبری خود را خاموش کرده و در حال تردد در منطقه ممنوعه در شرق تنگه هرمز بود، با مین دریایی برخورد کرد و دچار آتش‌سوزی شد.\n\n💢بار دیگر به مالکان شناورهایی که قصد تردد در تنگه هرمز را دارند توصیه می‌کنیم، برای عبور امن از این تنگه راهبردی، حتما هماهنگی‌های لازم را با نیروهای مسلح جمهوری اسلامی ایران به‎‌عمل آورند."
+  },
+  {
+   "t": 1797972292.0,
+   "tx": "🔴 تلاش نتانیاهو برای سرنگونی دولت جدید اسرائیل در رسانه‌های آمریکایی\n\nبه گزارش نیویورک تایمز نخست‌وزیر سابق کارزار خود را به امواج رادیو و تلویزیون آمریکا کشاند، این اقدام درست پیش از آن انجام شد که جانشین او، گادی آیزنکوت، برای دیدار با رئیس‌جمهور ترامپ آماده شود."
   }
  ],
  "signals": [
@@ -2694,6 +2695,11 @@
    "t": 1797972367.1669815,
    "s": 4,
    "p": 75
+  },
+  {
+   "t": 1797972672.6999636,
+   "s": 4,
+   "p": 45
   }
  ],
  "risk": {
