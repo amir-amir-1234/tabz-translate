@@ -16,7 +16,9 @@
    "last_id": 122453
   }
  },
- "fails": {},
+ "fails": {
+  "TelNews_Magazine/106475": 1
+ },
  "web": {
   "Fox News": {
    "seen": [
@@ -1161,7 +1163,8 @@
     "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
     "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
     "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-    "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html"
+    "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+    "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
    ]
   },
   "Treasury": {
@@ -1289,11 +1292,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1797936480.0,
-   "n": "congress cracks down on u s ai chips to china what you need to know here s what you need to know about the export controls modernization act of 2026",
-   "fa": "⭕️ اقدام کنگره آمریکا برای تشدید کنترل صادرات تراشه‌های هوش مصنوعی به چین به گزارش وال‌استریت ژورنال، آن چه باید درباره قانون مدرنیزاسیون کنترل‌های صادراتی سال ۲۰۲۶ بدانید."
-  },
   {
    "t": 1797937222.0,
    "n": "trump set to host israeli pm gadi eisenkot at mar a lago with iran strategy topping the agenda president donald trump hosts new israeli prime minister gadi eisenkot at mar a lago tuesday for their first face to face meeting with the future of the campaign against iran regional peace agreements and the u s israel strategic partnership expected to dominate the talks for eisenkot who replaced benjami",
@@ -1588,19 +1586,20 @@
    "t": 1797963151.0,
    "n": "ترامپ ایران را به زودی به پایان کار می رسانیم حمله به ایران یک پیروزی کامل بود دونالد ترامپ در پیامی در شبکه اجتماعی تروث سوشال ضمن دفاع از عملکرد دولت خود در جنگ با ایران مدعی شد حمله نظامی و محاصره دریایی ایران یک پیروزی کامل بوده و محاصره موفق ترین عملیات در تاریخ نیروی دریایی آمریکا محسوب می شود ترامپ ادعا کرد آمریکا در هشت ماه گذشته اقتصاد ایران را عملا فلج کرده و درگیری نظامی مستقیم تنها بخش",
    "fa": "🔄 به‌روزرسانی 🇺🇸🇮🇷ترامپ: ایران را به‌زودی به پایان کار می‌رسانیم؛ حمله به ایران یک پیروزی کامل بود! 🔴دونالد ترامپ در پیامی در شبکه اجتماعی تروث سوشال، ضمن دفاع از عملکرد دولت خود در جنگ با ایران، مدعی شد حمله نظامی و محاصره دریایی ایران «یک پیروزی کامل» بوده و محاصره، موفق‌ترین عملیات در تاریخ نیروی دریایی آمریکا محسوب می‌شود. 🔴ترامپ ادعا کرد آمریکا در هشت ماه گذشته اقتصاد ایران را عملاً فلج کرده "
+  },
+  {
+   "t": 1797963880.0,
+   "n": "what to know about the anti government protests in israel thousands of right wing israelis have rallied against prime minister gadi eisenkot s government in demonstrations that have often targeted the arab minority and turned violent",
+   "fa": "🔴 تظاهرات هزاران اسرائیلی راست‌گرا علیه دولت گادی آیزنکوت به گزارش نیویورک تایمز هزاران نفر از اسرائیلی‌های راست‌گرا در تظاهراتی علیه دولت نخست‌وزیر گادی آیزنکوت گرد هم آمدند. این تظاهرات اغلب اقلیت عرب را هدف قرار داده و به خشونت کشیده شده است."
   }
  ],
  "usage": {
   "date": "2026-12-22",
-  "requests": 163
+  "requests": 165
  },
- "flip": 8294,
- "quote_n": 4078,
+ "flip": 8295,
+ "quote_n": 4079,
  "feed": [
-  {
-   "t": 1797895572.0,
-   "tx": "🇮🇶کمیسیون امنیت و دفاع پارلمان عراق: هدف قرار دادن میهمانان عراق، نقض خطرناک حاکمیت کشور است!"
-  },
   {
    "t": 1797896281.0,
    "tx": "🇺🇸🇮🇷🇮🇶📲جو کنت، مدیر سابق مبارزه با تروریسم در دولت ترامپ:\n\n💢حمله امروز در داخل عراق، یک تشدید جدی با ایران است و فشار غیرضروری بر دولت عراق در یک مرحله حساس وارد می‌کند."
@@ -1996,6 +1995,10 @@
   {
    "t": 1797963151.0,
    "tx": "🔄 به‌روزرسانی\n🇺🇸🇮🇷ترامپ: ایران را به‌زودی به پایان کار می‌رسانیم؛ حمله به ایران یک پیروزی کامل بود!\n\n🔴دونالد ترامپ در پیامی در شبکه اجتماعی تروث سوشال، ضمن دفاع از عملکرد دولت خود در جنگ با ایران، مدعی شد حمله نظامی و محاصره دریایی ایران «یک پیروزی کامل» بوده و محاصره، موفق‌ترین عملیات در تاریخ نیروی دریایی آمریکا محسوب می‌شود.\n\n🔴ترامپ ادعا کرد آمریکا در هشت ماه گذشته اقتصاد ایران را عملاً فلج کرده و درگیری نظامی مستقیم تنها بخش کوچکی از این دوره بوده است.\n\n🔴او همچنین با انتقاد از روزنامه نیویورک‌تایمز و منتقدان جنگ، مدعی شد برخلاف جنگ‌های دولت‌های پیشین، آمریکا در ونزوئلا و ایران پیروز شده است.\n\n🔴رئیس‌جمهور آمریکا در ادامه نوشت: «گرینلند را به دست آوردم، ونزوئلا را به دست آوردم و بسیار به پایان دادن به پرونده ایران نزدیک هستم.»"
+  },
+  {
+   "t": 1797963880.0,
+   "tx": "🔴 تظاهرات هزاران اسرائیلی راست‌گرا علیه دولت گادی آیزنکوت\n\nبه گزارش نیویورک تایمز هزاران نفر از اسرائیلی‌های راست‌گرا در تظاهراتی علیه دولت نخست‌وزیر گادی آیزنکوت گرد هم آمدند. این تظاهرات اغلب اقلیت عرب را هدف قرار داده و به خشونت کشیده شده است."
   }
  ],
  "signals": [
@@ -2698,6 +2701,11 @@
    "t": 1797963365.4936368,
    "s": 5,
    "p": 85
+  },
+  {
+   "t": 1797964279.7587335,
+   "s": 4,
+   "p": 35
   }
  ],
  "risk": {
