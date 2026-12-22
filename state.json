@@ -10,7 +10,7 @@
    "last_id": 138921
   },
   "TelNews_Magazine": {
-   "last_id": 106442
+   "last_id": 106443
   },
   "NE_WG": {
    "last_id": 122422
@@ -1289,11 +1289,6 @@
  },
  "recent": [
   {
-   "t": 1797899227.0,
-   "n": "iran orders third nationwide shutdown as energy shortages gas crisis spark blackouts tehran ordered a third nationwide shutdown for tuesday when government offices will close and school classes suspended as worsening natural gas shortages and rolling blackouts plunge parts of the country into winter darkness a new cabinet directive issued dec 20 follows two earlier shutdowns on dec 9 and dec 12 un",
-   "fa": "🔴 دستور تعطیلی سراسری سوم در ایران به دلیل بحران شدید انرژی و کمبود گاز به گزارش فاکس نیوز تهران دستور سومین تعطیلی سراسری را برای روز سه‌شنبه صادر کرد که طی آن ادارات دولتی تعطیل شده و کلاس‌های مدارس به حالت تعلیق درمی‌آیند، زیرا کمبود رو به وخامت گاز طبیعی و قطعی‌های برنامه‌ریزی‌شده برق، بخش‌هایی از کشور را در تاریکی زمستانی فرو برده است. یک بخشنامه جدید کابینه که در تاریخ ۲۰ دسامبر صادر شد، به "
-  },
-  {
    "t": 1797905040.0,
    "n": "south korea raises growth inflation forecasts for 2026 2027 the government cited strong semiconductor exports investment in artificial intelligence and the ai boom s growing benefits for the broader economy",
    "fa": "⭕️ افزایش پیش‌بینی‌های رشد و تورم کره جنوبی برای سال‌های ۲۰۲۶ و ۲۰۲۷ به گزارش وال‌استریت ژورنال دولت کره جنوبی پیش‌بینی‌های خود را درباره رشد اقتصادی و تورم برای سال‌های ۲۰۲۶ و ۲۰۲۷ افزایش داده است. دولت این کشور دلیل این تصمیم را صادرات قوی نیمه‌هادی‌ها، سرمایه‌گذاری در حوزه هوش مصنوعی و مزایای رو به رشد رونق هوش مصنوعی برای اقتصاد گسترده‌تر عنوان کرده است."
@@ -1536,7 +1531,7 @@
  ],
  "usage": {
   "date": "2026-12-22",
-  "requests": 97
+  "requests": 99
  },
  "flip": 8266,
  "quote_n": 4055,
@@ -1943,11 +1938,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797855974.845757,
-   "s": 4,
-   "p": 35
-  },
   {
    "t": 1797857470.7553787,
    "s": 4,
