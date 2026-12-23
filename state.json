@@ -13,7 +13,7 @@
    "last_id": 106493
   },
   "NE_WG": {
-   "last_id": 122478
+   "last_id": 122479
   }
  },
  "fails": {},
@@ -1293,16 +1293,6 @@
  },
  "recent": [
   {
-   "t": 1797963880.0,
-   "n": "what to know about the anti government protests in israel thousands of right wing israelis have rallied against prime minister gadi eisenkot s government in demonstrations that have often targeted the arab minority and turned violent",
-   "fa": "🔴 تظاهرات هزاران اسرائیلی راست‌گرا علیه دولت گادی آیزنکوت به گزارش نیویورک تایمز هزاران نفر از اسرائیلی‌های راست‌گرا در تظاهراتی علیه دولت نخست‌وزیر گادی آیزنکوت گرد هم آمدند. این تظاهرات اغلب اقلیت عرب را هدف قرار داده و به خشونت کشیده شده است."
-  },
-  {
-   "t": 1797963840.0,
-   "n": "u s friends and foes align in opposing chip export laws china japan and the netherlands said the act would hurt the industry and violate countries sovereignty",
-   "fa": "⭕️ مخالفت دوستان و دشمنان ایالات متحده با قوانین صادرات تراشه به گزارش وال‌استریت ژورنال چین، ژاپن و هلند اعلام کردند که این قانون به صنعت آسیب می‌رساند و حاکمیت کشورها را نقض می‌کند."
-  },
-  {
    "t": 1797963966.0,
    "n": "اکسیوس ترامپ گفت تغییر رژیم کار دشواری است حتی نمی توان دقیقا تعریف کرد که منظور از آن چیست",
    "fa": "⭕️اکسیوس: ترامپ گفت: «تغییر رژیم کار دشواری است. حتی نمی‌توان دقیقاً تعریف کرد که منظور از آن چیست.»"
@@ -1505,7 +1495,7 @@
  ],
  "usage": {
   "date": "2026-12-23",
-  "requests": 18
+  "requests": 19
  },
  "flip": 8322,
  "quote_n": 4094,
