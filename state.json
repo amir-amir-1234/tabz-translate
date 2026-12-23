@@ -1165,7 +1165,8 @@
     "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
     "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
     "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-    "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html"
+    "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html",
+    "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
    ]
   },
   "Treasury": {
@@ -1294,24 +1295,9 @@
  },
  "recent": [
   {
-   "t": 1797978365.0,
-   "n": "سؤال خبرنگار نتانیاهو خواستار برگزاری تظاهرات علیه دولت آیزنکوت شده است نظرت چیه دونالد ترامپ من هیچ اطلاعی در این باره ندارم",
-   "fa": "🇺🇸🇮🇱🇮🇱سؤال خبرنگار: نتانیاهو خواستار برگزاری تظاهرات علیه دولت آیزنکوت شده است! نظرت چیه!؟ 〰️دونالد ترامپ: «من هیچ اطلاعی در این باره ندارم.»"
-  },
-  {
-   "t": 1797978435.0,
-   "n": "ukmto has announced four vessels being struck by projectiles today ukmto announces one oil tanker was struck in the vicinity of iraq s basrah oil terminal one lng tanker and one cargo ship was struck near the uae s fujairah anchorage and one tanker was struck by two projectiles near al faw iraq",
-   "fa": "🇮🇷⚡️ — سازمان تجارت دریایی بریتانیا (UKMTO) اعلام کرد که امروز چهار فروند شناور مورد اصابت پرتابه‌ها قرار گرفته‌اند. این سازمان اعلام کرد یک نفتکش در نزدیکی پایانه نفتی بصره در عراق، یک نفتکش ال‌ان‌جی و یک کشتی باری در نزدیکی لنگرگاه فجیره در امارات، و یک نفتکش در نزدیکی الفاو در عراق مورد اصابت دو پرتابه قرار گرفته است."
-  },
-  {
    "t": 1797978721.0,
    "n": "ترامپ و آیزنکوت وارد یک جلسه خصوصی شدند",
    "fa": "🇮🇱🇺🇸💢ترامپ و آیزنکوت وارد یک جلسه خصوصی شدند."
-  },
-  {
-   "t": 1797978471.0,
-   "n": "iran vows painful revenge for iraq tehran assassinations targeting irgc iranian officials threatened retaliation tuesday following back to back vehicle strikes that killed iranians outside tehran and in southern iraq the twin attacks a drone strike on a highway in iraq and a blast to the west of tehran appeared to rattle the regime with its leadership blaming washington for what it described as ha",
-   "fa": "🔄 به‌روزرسانی 🚨 تهدید مقامات ایرانی به انتقام دردناک پس از ترورهای هدفمند در عراق و اطراف تهران به گزارش فاکس نیوز مقامات ایرانی روز سه‌شنبه به دنبال وقوع حملات خودرویی پیاپی که به کشته شدن ایرانیان در خارج از تهران و جنوب عراق منجر شد، تهدید به تلافی کردند. این حملات دوگانه که شامل یک حمله پهپادی در بزرگراهی در عراق و یک انفجار در غرب تهران بود، به نظر می‌رسد حکومت را به لرزه درآورده است و رهبری "
   },
   {
    "t": 1797979228.0,
@@ -1496,7 +1482,7 @@
  ],
  "usage": {
   "date": "2026-12-23",
-  "requests": 53
+  "requests": 54
  },
  "flip": 8340,
  "quote_n": 4102,
