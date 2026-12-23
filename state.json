@@ -7,20 +7,19 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 138994
+   "last_id": 138995
   },
   "TelNews_Magazine": {
    "last_id": 106514
   },
   "NE_WG": {
-   "last_id": 122500
+   "last_id": 122501
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/violence-erupts-france-protests-macron-warns-unrest-being-exploited",
     "https://www.foxnews.com/world/former-us-ambassador-says-south-korea-prosecuted-him-over-speech-made-american-soil",
     "https://www.foxnews.com/world/three-men-158-years-murdering-american-australian-surfers-dumping-bodies-mexican-well",
     "https://www.foxnews.com/world/limoges-town-hall-largely-lost-after-far-left-rioters-set-historic-building-fire-amid-french-unrest",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
     "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
     "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
-    "https://www.foxnews.com/world/alleged-conman-tapped-useful-channel-us-iran-deal-talks-white-house-confirms"
+    "https://www.foxnews.com/world/alleged-conman-tapped-useful-channel-us-iran-deal-talks-white-house-confirms",
+    "https://www.foxnews.com/world/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move"
    ]
   },
   "WSJ": {
@@ -1495,19 +1495,20 @@
    "t": 1798025450.0,
    "n": "پزشکیان خدایا یاری ام کن تا در حق مردمی که سرپرستی آنها را بر عهده دارم چنان باشم که علی از کارگزاران خویش خواسته بود",
    "fa": "⭕️پزشکیان: خدایا، یاری‌ام کن تا در حق مردمی که سرپرستی آنها را بر عهده دارم، چنان باشم که علی از کارگزاران خویش خواسته بود"
+  },
+  {
+   "t": 1798025691.0,
+   "n": "چمران رئیس شورای شهر تهران فعالیت های هسته ای رو از سر گرفتیم و برای این کار منتظر اجازه ترامپ یا هیچ کس دیگه نمی مونیم در صورت دخالت بیشتر گروسی از پیمان npt خارج میشیم",
+   "fa": "🔄 به‌روزرسانی ☢🇺🇸🇮🇷چمران، رئیس شورای شهر تهران: فعالیت‌های هسته‌ای رو از سر گرفتیم و برای این کار منتظر اجازه ترامپ یا هیچ کس دیگه نمی‌مونیم. 💢در صورت دخالت بیشتر گروسی از پیمان NPT خارج میشیم."
   }
  ],
  "usage": {
   "date": "2026-12-23",
-  "requests": 64
+  "requests": 65
  },
- "flip": 8346,
+ "flip": 8347,
  "quote_n": 4105,
  "feed": [
-  {
-   "t": 1797951002.0,
-   "tx": "⭕️کنایه وزیر خزانه داری آمریکا به تعطیلی امروز کشور: به زودی هر روز تعطیل می شود\n\n‏بسنت: تعطیلات بر رژیم ایران مبارک؛ رژیمی که به‌جای اعتراف به اینکه دیگر هیچ راه چاره‌ای برایش باقی نمانده، باز هم یک «تعطیلی برای صرفه‌جویی در سوخت» اعلام کرده است.\n\n‏رژیم ایران شاید بتواند جهان را تهدید کند، اما حتی از تأمین برقِ داخل کشور هم عاجز است. برای رژیمی که تا این حد شیفته‌ی کسب «قدرت» است، تهران حتی توانایی تولید «برق» را هم ندارد. به‌زودی، هر روز تعطیل خواهد بود."
-  },
   {
    "t": 1797952432.0,
    "tx": "🇮🇶🇺🇸🇮🇷العربی الجدید: ترور جنوب عراق با موشک‌های هوشمند آمریکا انجام شد"
@@ -1903,14 +1904,13 @@
   {
    "t": 1798025450.0,
    "tx": "⭕️پزشکیان:\n\nخدایا، یاری‌ام کن تا در حق مردمی که سرپرستی آنها را بر عهده دارم، چنان باشم که علی از کارگزاران خویش خواسته بود"
+  },
+  {
+   "t": 1798025691.0,
+   "tx": "🔄 به‌روزرسانی\n☢🇺🇸🇮🇷چمران، رئیس شورای شهر تهران: فعالیت‌های هسته‌ای رو از سر گرفتیم و برای این کار منتظر اجازه ترامپ یا هیچ کس دیگه نمی‌مونیم.\n\n💢در صورت دخالت بیشتر گروسی از پیمان NPT خارج میشیم."
   }
  ],
  "signals": [
-  {
-   "t": 1797939075.300469,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1797939963.8020618,
    "s": 4,
@@ -2540,6 +2540,11 @@
    "t": 1798025500.511542,
    "s": 3,
    "p": 30
+  },
+  {
+   "t": 1798025758.0418293,
+   "s": 4,
+   "p": 65
   }
  ],
  "risk": {
