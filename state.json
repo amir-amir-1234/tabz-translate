@@ -10,7 +10,7 @@
    "last_id": 139068
   },
   "TelNews_Magazine": {
-   "last_id": 106573
+   "last_id": 106574
   },
   "NE_WG": {
    "last_id": 122576
@@ -1300,16 +1300,6 @@
  },
  "recent": [
   {
-   "t": 1798059413.0,
-   "n": "mysterious killing of iranian scientist puts tehran s suspected chemical weapons program in spotlight a mysterious explosion that killed an iranian scientist near tehran sunday described by iranian media as an assassination has thrust the islamic republic s suspected chemical weapons program back into the spotlight raising fresh concerns in washington and jerusalem over tehran s unconventional wea",
-   "fa": "🔴 مرگ مرموز یک دانشمند ایرانی برنامه‌ تسلیحات شیمیایی تهران را کانون توجه قرار داد به گزارش فاکس نیوز انفجار مرموزی که روز یکشنبه در نزدیکی تهران به مرگ یک دانشمند ایرانی انجامید و رسانه‌های ایران آن را ترور توصیف کردند، برنامه تسلیحات شیمیایی مشکوک جمهوری اسلامی را دوباره به کانون توجه بازگرداند و نگرانی‌های تازه‌ای را در واشنگتن و اورشلیم پیرامون مقاصد تسلیحات غیرمتعارف تهران برانگیخت. این کشتن "
-  },
-  {
-   "t": 1798059629.0,
-   "n": "تصاویری از لحظه هدف قرار گرفتن یک نفت کش خارجی در نزدیکی بندر بصره",
-   "fa": "🇮🇶تصاویری از لحظهٔ هدف قرار گرفتن یک نفت‌کش خارجی در نزدیکی بندر بصره"
-  },
-  {
    "t": 1798061620.0,
    "n": "ترامپ درباره ایران امیدوارم آن ها رفتار مناسبی داشته باشند در غیر این صورت ما کار آن ها را به پایان خواهیم رساند آن ها در آستانه نابودی قرار دارند",
    "fa": "⭕️ترامپ درباره ایران: امیدوارم آن‌ها رفتار مناسبی داشته باشند. در غیر این صورت، ما کار آن‌ها را به پایان خواهیم رساند. آن‌ها در آستانه نابودی قرار دارند."
@@ -1442,7 +1432,7 @@
  ],
  "usage": {
   "date": "2026-12-24",
-  "requests": 38
+  "requests": 39
  },
  "flip": 8408,
  "quote_n": 4148,
