@@ -1170,7 +1170,8 @@
     "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
     "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
     "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-    "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html"
+    "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+    "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html"
    ]
   },
   "Treasury": {
@@ -1522,7 +1523,7 @@
  ],
  "usage": {
   "date": "2026-12-24",
-  "requests": 81
+  "requests": 82
  },
  "flip": 8425,
  "quote_n": 4156,
