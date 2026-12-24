@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/meloni-condemns-gangs-thugs-after-protests-turned-violent-across-italy",
     "https://www.foxnews.com/world/wheres-macron-french-leader-blasted-attending-concert-riots-escalated",
     "https://www.foxnews.com/world/canadian-pm-carney-4-service-members-killed-dozens-injured-military-base-fire",
     "https://www.foxnews.com/world/french-newspaper-rips-macron-riots-erupt-across-france-indelible-stain",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes",
     "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
     "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
-    "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"
+    "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+    "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect"
    ]
   },
   "WSJ": {
