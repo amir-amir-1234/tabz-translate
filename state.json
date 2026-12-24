@@ -13,14 +13,13 @@
    "last_id": 106619
   },
   "NE_WG": {
-   "last_id": 122636
+   "last_id": 122638
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/french-newspaper-rips-macron-riots-erupt-across-france-indelible-stain",
     "https://www.foxnews.com/world/priest-killed-falling-crucifix-livestreamed-mass-worshippers-rush-help",
     "https://www.foxnews.com/world/saudi-arabia-edge-iconic-kingdom-centre-sends-workers-home-amid-houthi-attacks",
     "https://www.foxnews.com/world/4-canadian-soldiers-killed-dozens-injured-fast-moving-fire-erupts-military-base",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
     "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect",
     "https://www.foxnews.com/world/huckabee-delivers-christmas-message-faith-hope-from-holy-land",
-    "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity"
+    "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity",
+    "https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report"
    ]
   },
   "WSJ": {
@@ -1603,7 +1603,7 @@
  ],
  "usage": {
   "date": "2026-12-24",
-  "requests": 121
+  "requests": 122
  },
  "flip": 8454,
  "quote_n": 4176,
