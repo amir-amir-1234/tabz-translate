@@ -16,7 +16,9 @@
    "last_id": 122717
   }
  },
- "fails": {},
+ "fails": {
+  "NE_WG/122718": 1
+ },
  "web": {
   "Fox News": {
    "seen": [
@@ -1606,7 +1608,7 @@
  ],
  "usage": {
   "date": "2026-12-25",
-  "requests": 101
+  "requests": 102
  },
  "flip": 8532,
  "quote_n": 4217,
