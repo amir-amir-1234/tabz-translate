@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139160
+   "last_id": 139161
   },
   "TelNews_Magazine": {
    "last_id": 106647
   },
   "NE_WG": {
-   "last_id": 122671
+   "last_id": 122672
   }
  },
  "fails": {},
@@ -1302,11 +1302,6 @@
  },
  "recent": [
   {
-   "t": 1798143363.0,
-   "n": "u s officials have told i24news and axios that the united states was not involved in the airstrikes against two cars in jurf al sakhar kata ib hezbollah controlled iraq if this is true the attacks may have been conducted by the saudi military",
-   "fa": "🇮🇶⚡️ — مقامات آمریکایی به آی۲۴نیوز و اکسیوس گفته‌اند که ایالات متحده در حملات هوایی به دو خودرو در جرف‌الصخر، منطقه تحت کنترل کتائب حزب‌الله در عراق، دخالتی نداشته است. اگر این موضوع صحت داشته باشد، این حملات ممکن است توسط ارتش عربستان سعودی انجام شده باشد."
-  },
-  {
    "t": 1798143801.0,
    "n": "لیبرمن وزیر جنگ جدید اسرائیل نتانیاهو با سپاه پاسداران هم دست است",
    "fa": "🇮🇱🇮🇷لیبرمن؛ وزیر جنگ جدید اسرائیل: نتانیاهو با سپاه پاسداران هم دست است! 🤡"
@@ -1459,7 +1454,7 @@
  ],
  "usage": {
   "date": "2026-12-25",
-  "requests": 25
+  "requests": 26
  },
  "flip": 8487,
  "quote_n": 4193,
@@ -1866,16 +1861,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798100165.264045,
-   "s": 4,
-   "p": 35
-  },
-  {
-   "t": 1798100170.1022842,
-   "s": 4,
-   "p": 75
-  },
   {
    "t": 1798101972.7304263,
    "s": 4,
