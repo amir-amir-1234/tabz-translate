@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/saudi-arabia-edge-iconic-kingdom-centre-sends-workers-home-amid-houthi-attacks",
     "https://www.foxnews.com/world/4-canadian-soldiers-killed-dozens-injured-fast-moving-fire-erupts-military-base",
     "https://www.foxnews.com/world/strait-hormuz-crisis-traps-6000-sailors-attacks-ships-mount-un-maritime-chief-says",
     "https://www.foxnews.com/world/whos-who-inside-frances-chaos-inc-franchise-communist-groups-labor-unions-global-activists",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/huckabee-delivers-christmas-message-faith-hope-from-holy-land",
     "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity",
     "https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report",
-    "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff"
+    "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
+    "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
    ]
   },
   "WSJ": {
@@ -1603,7 +1603,7 @@
  ],
  "usage": {
   "date": "2026-12-25",
-  "requests": 1
+  "requests": 2
  },
  "flip": 8479,
  "quote_n": 4191,
