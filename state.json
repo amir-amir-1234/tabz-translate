@@ -10,7 +10,7 @@
    "last_id": 139156
   },
   "TelNews_Magazine": {
-   "last_id": 106637
+   "last_id": 106638
   },
   "NE_WG": {
    "last_id": 122668
@@ -1302,21 +1302,6 @@
  },
  "recent": [
   {
-   "t": 1798135021.0,
-   "n": "گفت وگوی تلفنی رؤسای جمهور ایران و فرانسه مسعود پزشکیان و امانوئل مکرون رئیس جمهور فرانسه عصر امروز پنجشنبه سوم دی ماه ۱۴۰۵ در گفت وگویی تلفنی ضمن مرور آخرین وضعیت روابط دوجانبه درباره طیف گسترده ای از موضوعات و مسائل منطقه ای و بین المللی تبادل نظر کردند",
-   "fa": "📞 گفت‌وگوی تلفنی رؤسای جمهور ایران و فرانسه ▫️مسعود پزشکیان و امانوئل مکرون رئیس‌جمهور فرانسه، عصر امروز پنجشنبه سوم دی‌ماه ۱۴۰۵، در گفت‌وگویی تلفنی، ضمن مرور آخرین وضعیت روابط دوجانبه، درباره طیف گسترده‌ای از موضوعات و مسائل منطقه‌ای و بین‌المللی تبادل نظر کردند."
-  },
-  {
-   "t": 1798135055.0,
-   "n": "iran s irgc aerospace force announces intercepting a u s air force mq 9a reaper ucav above the northwestern persian gulf with electronic warfare irgc aerospace force also claims two additional usaf mq 9a reaper ucavs being controlled from ali al salem ab kuwait launched agm 114 hellfire air to surface missiles towards the wreckage of the downed mq 9a likely to prevent iran from taking what would b",
-   "fa": "🔄 به‌روزرسانی 🇮🇷❌🇺🇸 نیروی هوافضای سپاه پاسداران اعلام کرد یک فروند پهپاد رزمی MQ-9A Reaper نیروی هوایی ایالات متحده را بر فراز شمال‌غربی خلیج فارس با جنگ الکترونیک رهگیری و سرنگون کرده است. نیروی هوافضای سپاه همچنین ادعا کرد دو فروند پهپاد دیگر MQ-9A Reaper آمریکایی که از پایگاه هوایی علی‌السالم در کویت کنترل می‌شدند، به سمت لاشه پهپاد سرنگون‌شده موشک هوابه‌زمین AGM-114 هلفایر شلیک کردند تا از افت"
-  },
-  {
-   "t": 1798135145.0,
-   "n": "در ۵۰ دقیقه گذشته به دلیل حملات هوایی با استفاده از پهپادها هشدارهای اضطراری در کویت فعال شده است",
-   "fa": "🔄 به‌روزرسانی 🇰🇼🇮🇷⚡️در ۵۰ دقیقه گذشته، به دلیل حملات هوایی با استفاده از پهپادها، هشدارهای اضطراری در کویت فعال شده است."
-  },
-  {
    "t": 1798135313.0,
    "n": "ukmto announces an oil tanker transiting the southern route of the strait of hormuz 19 nautical miles northeast of khasab oman reported experiencing a maritime security incident maritime security incident is strangely vague wording likely intended to avoid directly acknowledging an iranian strike",
    "fa": "🇬🇧⚡️ — سازمان تجارت دریایی بریتانیا اعلام کرد یک نفتکش در حال گذر از مسیر جنوبی تنگه هرمز در ۱۹ مایلی دریایی شمال شرقی خصب عمان، دچار یک «حادثه امنیتی» شده است."
@@ -1584,7 +1569,7 @@
  ],
  "usage": {
   "date": "2026-12-25",
-  "requests": 14
+  "requests": 15
  },
  "flip": 8483,
  "quote_n": 4193,
