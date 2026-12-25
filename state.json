@@ -13,14 +13,13 @@
    "last_id": 106678
   },
   "NE_WG": {
-   "last_id": 122705
+   "last_id": 122706
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/strait-hormuz-crisis-traps-6000-sailors-attacks-ships-mount-un-maritime-chief-says",
     "https://www.foxnews.com/world/whos-who-inside-frances-chaos-inc-franchise-communist-groups-labor-unions-global-activists",
     "https://www.foxnews.com/world/us-lawmakers-sound-alarm-violence-grips-nato-ally-albania-amid-anti-government-protests",
     "https://www.foxnews.com/world/alberta-holds-non-binding-separation-vote-independence-fight-grips-canada",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report",
     "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
     "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-    "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms"
+    "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
+    "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire"
    ]
   },
   "WSJ": {
@@ -1173,7 +1173,8 @@
     "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
     "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
     "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-    "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html"
+    "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
    ]
   },
   "Treasury": {
@@ -1561,19 +1562,20 @@
    "t": 1798212686.0,
    "n": "آیزنکوت و نتانیاهو به مدت ۹۰ دقیقه درباره ایران و دیدار نخست وزیر اسرائیل با ترامپ گفتگو کردند",
    "fa": "⭕️آیزنکوت و نتانیاهو به مدت ۹۰ دقیقه درباره ایران و دیدار نخست‌وزیر اسرائیل با ترامپ گفتگو کردند"
+  },
+  {
+   "t": 1798212872.0,
+   "n": "iranian drones and u s politics test the gulf s a i ambitions the war is forcing the united arab emirates and others to defend their emerging a i infrastructure now the countries face a turn in the politics of access to u s tech",
+   "fa": "⭕️ چالش هوش مصنوعی در خلیج فارس با سایه جنگ و سیاست‌های ایالات متحده به گزارش نیویورک تایمز جنگ، امارات متحده عربی و دیگر کشورها را ناچار می‌سازد تا از زیرساخت‌های نوظهور هوش مصنوعی خود دفاع کنند. اکنون این کشورها با چرخشی در سیاست‌های مربوط به دسترسی به فناوری ایالات متحده روبه‌رو هستند."
   }
  ],
  "usage": {
   "date": "2026-12-25",
-  "requests": 87
+  "requests": 89
  },
- "flip": 8523,
- "quote_n": 4211,
+ "flip": 8524,
+ "quote_n": 4212,
  "feed": [
-  {
-   "t": 1798135578.0,
-   "tx": "🇺🇸❌〰️🇮🇷 روزنامه‌ی واشینگتن اگزمینر:\n\n\"ترامپ باید کار رژیم ایران را تمام کند، پیش از اینکه آمریکایی‌ها کشته شوند.\""
-  },
   {
    "t": 1798135681.0,
    "tx": "🇮🇱 بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، پنج‌شنبه سوم دی در جریان نشست خبری در پارلمان این کشور گفت امیدوار است اسرائیل از گزینه نظامی علیه جمهوری اسلامی صرف‌نظر نکند.\n\n💢او افزود اسرائیل ابتدا به‌طور مستقل علیه برنامه هسته‌ای ایران اقدام کرد و سپس دونالد ترامپ را در جریان تصمیم خود قرار داد و از آمریکا خواست به این عملیات بپیوندد.\n\nنتانیاهو گفت اسرائیل پس از مشاهده تلاش علی خامنه‌ای برای بازسازی و انتقال برنامه هسته‌ای به اعماق زمین، عملیات دیگری انجام داد و به دانشمندان و تاسیسات هسته‌ای ایران ضربه زد. او افزود حکومت ایران اکنون علاوه بر بازسازی توان هسته‌ای، در حال توسعه قابلیت‌های دیگری است که امنیت اسرائیل را تهدید می‌کنند.\n\nنخست‌وزیر پیشین اسرائیل اعلام کرد عملیات مشترک دیگری برای مقابله با این توانمندی‌ها برنامه‌ریزی شده بود، اما بارها به تعویق افتاد. او گفت هم‌زمان به ارتش دستور داده بود برای حمله مستقل آماده شود تا اگر آمریکا به اسرائیل نپیوندد، این کشور به‌تنهایی اقدام کند."
@@ -1969,14 +1971,13 @@
   {
    "t": 1798212686.0,
    "tx": "⭕️آیزنکوت و نتانیاهو به مدت ۹۰ دقیقه درباره ایران و دیدار نخست‌وزیر اسرائیل با ترامپ گفتگو کردند"
+  },
+  {
+   "t": 1798212872.0,
+   "tx": "⭕️ چالش هوش مصنوعی در خلیج فارس با سایه جنگ و سیاست‌های ایالات متحده\n\nبه گزارش نیویورک تایمز جنگ، امارات متحده عربی و دیگر کشورها را ناچار می‌سازد تا از زیرساخت‌های نوظهور هوش مصنوعی خود دفاع کنند. اکنون این کشورها با چرخشی در سیاست‌های مربوط به دسترسی به فناوری ایالات متحده روبه‌رو هستند."
   }
  ],
  "signals": [
-  {
-   "t": 1798126551.259155,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1798126859.9278162,
    "s": 4,
@@ -2621,6 +2622,11 @@
    "t": 1798212970.690114,
    "s": 4,
    "p": 40
+  },
+  {
+   "t": 1798213259.8732228,
+   "s": 4,
+   "p": 45
   }
  ],
  "risk": {
