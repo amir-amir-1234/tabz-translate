@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/alberta-holds-non-binding-separation-vote-independence-fight-grips-canada",
     "https://www.foxnews.com/world/hungary-poland-defend-tough-migration-policies-france-reels-from-violent-unrest",
     "https://www.foxnews.com/world/beleaguered-macron-cites-us-iran-war-factor-protests-amid-trump-vance-criticism",
     "https://www.foxnews.com/world/some-synagogues-canceled-prayers-french-jews-faced-warnings-amid-violent-protests",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
     "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
     "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-    "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount"
+    "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+    "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
    ]
   },
   "WSJ": {
@@ -2506,16 +2506,16 @@
  ],
  "risk": {
   "base": 70,
-  "ts": 1798230672.109859,
+  "ts": 1798241469.4211578,
   "attack": false,
   "decay": false,
-  "n": 100,
-  "raw": 66.2,
+  "n": 98,
+  "raw": 67.4,
   "shares": {
    "1": 0,
    "2": 1,
-   "3": 34,
-   "4": 59,
+   "3": 40,
+   "4": 53,
    "5": 6
   }
  },
