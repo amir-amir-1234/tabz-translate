@@ -1176,7 +1176,8 @@
     "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
     "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
     "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-    "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html"
+    "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
    ]
   },
   "Treasury": {
@@ -1449,19 +1450,20 @@
    "t": 1798285638.0,
    "n": "کتائب حزب الله عراق هشدار داد به نقطه ای رسیدیم که دیگه نه صبر کارسازه و نه سکوت",
    "fa": "⭕️کتائب حزب‌الله عراق هشدار داد: به نقطه‌ای رسیدیم که دیگه نه صبر کارسازه و نه سکوت"
+  },
+  {
+   "t": 1798285788.0,
+   "n": "thousands set to heed netanyahu s call for new antigovernment rally in israel right wing supporters of benjamin netanyahu the former prime minister were expected to protest in tel aviv on saturday previous rallies have devolved into violence and anti arab attacks",
+   "fa": "🔴 تعداد زیادی از هواداران نتانیاهو برای برگزاری تجمع جدید ضددولتی آماده می‌شوند به گزارش نیویورک تایمز انتظار می‌رفت حامیان راست‌گرای بنیامین نتانیاهو، نخست‌وزیر سابق، روز شنبه در تل‌آویو دست به اعتراض بزنند. تجمع‌های پیشین به خشونت و حملات ضدعربی منجر شده بود."
   }
  ],
  "usage": {
   "date": "2026-12-26",
-  "requests": 49
+  "requests": 51
  },
- "flip": 8576,
- "quote_n": 4239,
+ "flip": 8577,
+ "quote_n": 4240,
  "feed": [
-  {
-   "t": 1798197176.0,
-   "tx": "‼️بانک‌های بزرگ جهانی برای سال ۲۰۲۷ کاهش قیمت نفت و عادی‌شدن اوضاع را پیش بینی میکنند"
-  },
   {
    "t": 1798198322.0,
    "tx": "⭕️دستور دولت عراق عکس های ایت الله خامنه‌ای از سطح شهر های عراق جمع شد"
@@ -1857,6 +1859,10 @@
   {
    "t": 1798285638.0,
    "tx": "⭕️کتائب حزب‌الله عراق هشدار داد: به نقطه‌ای رسیدیم که دیگه نه صبر کارسازه و نه سکوت"
+  },
+  {
+   "t": 1798285788.0,
+   "tx": "🔴 تعداد زیادی از هواداران نتانیاهو برای برگزاری تجمع جدید ضددولتی آماده می‌شوند\n\nبه گزارش نیویورک تایمز انتظار می‌رفت حامیان راست‌گرای بنیامین نتانیاهو، نخست‌وزیر سابق، روز شنبه در تل‌آویو دست به اعتراض بزنند. تجمع‌های پیشین به خشونت و حملات ضدعربی منجر شده بود."
   }
  ],
  "signals": [
@@ -2344,6 +2350,11 @@
    "t": 1798285861.6984866,
    "s": 4,
    "p": 35
+  },
+  {
+   "t": 1798286154.1031363,
+   "s": 3,
+   "p": 30
   }
  ],
  "risk": {
