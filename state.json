@@ -10,10 +10,10 @@
    "last_id": 139234
   },
   "TelNews_Magazine": {
-   "last_id": 106717
+   "last_id": 106718
   },
   "NE_WG": {
-   "last_id": 122766
+   "last_id": 122767
   }
  },
  "fails": {},
@@ -1441,7 +1441,7 @@
  ],
  "usage": {
   "date": "2026-12-26",
-  "requests": 27
+  "requests": 28
  },
  "flip": 8563,
  "quote_n": 4230,
