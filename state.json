@@ -1179,7 +1179,8 @@
     "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
     "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
     "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-    "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
+    "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
    ]
   },
   "Treasury": {
@@ -1611,7 +1612,7 @@
  ],
  "usage": {
   "date": "2026-12-26",
-  "requests": 149
+  "requests": 150
  },
  "flip": 8640,
  "quote_n": 4268,
