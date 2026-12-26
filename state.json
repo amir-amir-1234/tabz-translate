@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113509
+   "last_id": 113511
   },
   "khabarfouri": {
    "last_id": 569949
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/sea-mine-crisis-re-emerges-strait-hormuz-tehran-urges-washington-accept-deal",
     "https://www.foxnews.com/world/reporters-notebook-france-braces-more-unrest-after-parts-paris-spun-out-control",
     "https://www.foxnews.com/world/stephen-hubbard-russia-american-prisoner-release",
     "https://www.foxnews.com/world/ukraines-zelenskyy-open-freezing-front-lines-ceasefire-russia",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
     "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
     "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
-    "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
+    "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+    "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives"
    ]
   },
   "WSJ": {
@@ -1609,7 +1609,7 @@
  ],
  "usage": {
   "date": "2026-12-26",
-  "requests": 96
+  "requests": 97
  },
  "flip": 8607,
  "quote_n": 4250,
@@ -2016,11 +2016,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798216879.0901332,
-   "s": 4,
-   "p": 60
-  },
   {
    "t": 1798217157.3518245,
    "s": 3,
