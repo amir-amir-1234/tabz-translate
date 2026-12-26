@@ -424,7 +424,6 @@
   },
   "WSJ": {
    "seen": [
-    "WP-WSJ-0004099055",
     "SB11388017491371113356004593588902321013448",
     "SB10509620679872893536304593598383129334640",
     "SB12108661991275863563304593600062915123982",
@@ -823,7 +822,8 @@
     "SB10448383424413394410004593652502885287628",
     "WP-WSJ-0004169494",
     "WP-WSJ-0004135836",
-    "WP-WSJ-0004169752"
+    "WP-WSJ-0004169752",
+    "WP-WSJ-0004170130"
    ]
   },
   "NYT": {
@@ -1177,7 +1177,8 @@
     "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
     "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
     "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+    "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html"
    ]
   },
   "Treasury": {
@@ -1609,7 +1610,7 @@
  ],
  "usage": {
   "date": "2026-12-26",
-  "requests": 99
+  "requests": 100
  },
  "flip": 8608,
  "quote_n": 4251,
