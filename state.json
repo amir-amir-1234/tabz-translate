@@ -13,14 +13,13 @@
    "last_id": 106814
   },
   "NE_WG": {
-   "last_id": 122882
+   "last_id": 122883
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/bibas-family-relative-takes-fight-icc-after-mother-two-young-boys-murdered-hamas",
     "https://www.foxnews.com/world/pope-leo-xiv-needs-no-further-cancer-treatment-after-lung-tumor-removed-doctors-say",
     "https://www.foxnews.com/world/macron-has-one-more-chance-save-country-its-lost-france-business-owner-warns",
     "https://www.foxnews.com/world/frances-macron-blames-protests-ultra-left-groups-aim-bring-down-republic",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives",
     "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
     "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
-    "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
+    "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+    "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response"
    ]
   },
   "WSJ": {
@@ -1529,19 +1529,20 @@
    "t": 1798375710.0,
    "n": "دبیر انجمن انرژی های تجدیدپذیر یا انرژی ارزان را فراموش کنید یا مثل لبنان روزی ۱۱ ساعت بدون برق بمانید",
    "fa": "💢دبیر انجمن انرژی‌های تجدیدپذیر: یا انرژی ارزان را فراموش کنید یا مثل لبنان روزی ۱۱ ساعت بدون برق بمانید!"
+  },
+  {
+   "t": 1798375946.0,
+   "n": "پلیس اسرائیل از بازداشت ۱۰۰ نفر از معترضان و هواداران نتانیاهو در پی بروز ناآرامی های شب گذشته در تل آویو خبر داد",
+   "fa": "📰🇮🇱پلیس اسرائیل از بازداشت ۱۰۰ نفر از معترضان و هواداران نتانیاهو در پی بروز ناآرامی‌های شب گذشته در تل‌آویو خبر داد"
   }
  ],
  "usage": {
   "date": "2026-12-27",
-  "requests": 85
+  "requests": 87
  },
- "flip": 8682,
- "quote_n": 4280,
+ "flip": 8683,
+ "quote_n": 4281,
  "feed": [
-  {
-   "t": 1798301387.0,
-   "tx": "🏴❌🇱🇧 هواداران حزب‌الله پس از دو روز تعلیق اعتراضات به مناسبت کریسمس، بار دیگر با شورش خیابانی و آتش زدن لاستیک‌ها و ایجاد موانع بتنی و خاکریزی، تمامی مسیرهای منتهی به فرودگاه بیروت را بستند."
-  },
   {
    "t": 1798302449.0,
    "tx": "🇮🇶❌🏴🇮🇶حرکت ده ها خودرو ارتش عراق به سمت منطقه سبز بغداد"
@@ -1937,6 +1938,10 @@
   {
    "t": 1798375710.0,
    "tx": "💢دبیر انجمن انرژی‌های تجدیدپذیر: یا انرژی ارزان را فراموش کنید یا مثل لبنان روزی ۱۱ ساعت بدون برق بمانید!"
+  },
+  {
+   "t": 1798375946.0,
+   "tx": "📰🇮🇱پلیس اسرائیل از بازداشت ۱۰۰ نفر از معترضان و هواداران نتانیاهو در پی بروز ناآرامی‌های شب گذشته در تل‌آویو خبر داد"
   }
  ],
  "signals": [
@@ -2579,6 +2584,11 @@
    "t": 1798375870.649512,
    "s": 3,
    "p": 40
+  },
+  {
+   "t": 1798376153.6550953,
+   "s": 3,
+   "p": 30
   }
  ],
  "risk": {
