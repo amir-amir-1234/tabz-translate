@@ -7,20 +7,19 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139369
+   "last_id": 139370
   },
   "TelNews_Magazine": {
-   "last_id": 106821
+   "last_id": 106822
   },
   "NE_WG": {
-   "last_id": 122892
+   "last_id": 122893
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/pope-leo-xiv-needs-no-further-cancer-treatment-after-lung-tumor-removed-doctors-say",
     "https://www.foxnews.com/world/macron-has-one-more-chance-save-country-its-lost-france-business-owner-warns",
     "https://www.foxnews.com/world/frances-macron-blames-protests-ultra-left-groups-aim-bring-down-republic",
     "https://www.foxnews.com/world/two-suspected-gunmen-killed-shooting-wounds-5-israelis-west-bank",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
     "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
     "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
-    "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response"
+    "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+    "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china"
    ]
   },
   "WSJ": {
@@ -1568,7 +1568,7 @@
  ],
  "usage": {
   "date": "2026-12-27",
-  "requests": 101
+  "requests": 102
  },
  "flip": 8690,
  "quote_n": 4284,
@@ -1975,16 +1975,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798294261.436992,
-   "s": 4,
-   "p": 60
-  },
-  {
-   "t": 1798294264.8976116,
-   "s": 4,
-   "p": 55
-  },
   {
    "t": 1798295166.6046062,
    "s": 4,
