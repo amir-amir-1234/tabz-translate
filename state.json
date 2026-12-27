@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139343
+   "last_id": 139344
   },
   "TelNews_Magazine": {
    "last_id": 106804
   },
   "NE_WG": {
-   "last_id": 122860
+   "last_id": 122861
   }
  },
  "fails": {},
@@ -1180,7 +1180,8 @@
     "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
     "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
     "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+    "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html"
    ]
   },
   "Treasury": {
@@ -1309,16 +1310,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798322588.0,
-   "n": "گشت زنی پهباد های شناسایی در آسمان بندر لنگه",
-   "fa": "💢گشت زنی پهباد های شناسایی در آسمان بندر لنگه"
-  },
-  {
-   "t": 1798322640.0,
-   "n": "صفحات عبری رؤسای ستاد حزب الله که از ۷ اکتبر به قتل رسیده اند",
-   "fa": "🏴🇮🇱 صفحات عبری: رؤسای ستاد حزب‌الله که از ۷ اکتبر به قتل رسیده‌اند."
-  },
   {
    "t": 1798323343.0,
    "n": "منابع عربی ساختمان مورد حمله در جبل لبنان هدف ۸ موشک اسرائیلی قرار گرفته",
@@ -1512,7 +1503,7 @@
  ],
  "usage": {
   "date": "2026-12-27",
-  "requests": 54
+  "requests": 55
  },
  "flip": 8670,
  "quote_n": 4279,
