@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113539
+   "last_id": 113540
   },
   "khabarfouri": {
    "last_id": 569949
@@ -1181,7 +1181,8 @@
     "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
     "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
     "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-    "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html"
+    "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+    "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
    ]
   },
   "Treasury": {
@@ -1608,7 +1609,7 @@
  ],
  "usage": {
   "date": "2026-12-27",
-  "requests": 115
+  "requests": 116
  },
  "flip": 8698,
  "quote_n": 4287,
