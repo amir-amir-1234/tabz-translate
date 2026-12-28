@@ -10,7 +10,7 @@
    "last_id": 139453
   },
   "TelNews_Magazine": {
-   "last_id": 106889
+   "last_id": 106891
   },
   "NE_WG": {
    "last_id": 122976
@@ -1312,11 +1312,6 @@
  },
  "recent": [
   {
-   "t": 1798410178.0,
-   "n": "انفجار در بیروت",
-   "fa": "🚨🚨🚨انفجار در بیروت"
-  },
-  {
    "t": 1798410378.0,
    "n": "notam for moody air force base southern georgia moves to round the clock operations through january 1 and scraped any planned holidays",
    "fa": "🇺🇸⚡- اخطار هوانوردی (NOTAM) برای پایگاه نیروی هوایی مودی در جنوب جورجیا حاکی از انتقال به عملیات شبانه‌روزی تا اول ژانویه و لغو تمامی تعطیلات برنامه‌ریزی‌شده است."
@@ -1554,7 +1549,7 @@
  ],
  "usage": {
   "date": "2026-12-28",
-  "requests": 74
+  "requests": 75
  },
  "flip": 8769,
  "quote_n": 4335,
