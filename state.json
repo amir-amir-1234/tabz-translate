@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139463
+   "last_id": 139464
   },
   "TelNews_Magazine": {
    "last_id": 106902
   },
   "NE_WG": {
-   "last_id": 122988
+   "last_id": 122989
   }
  },
  "fails": {},
@@ -1312,11 +1312,6 @@
  },
  "recent": [
   {
-   "t": 1798418340.0,
-   "n": "a lebanese security source tells al jazeera that a preliminary examination of the dahieh explosion shows there was no assassination attempt",
-   "fa": "🇱🇧⚡️ — یک منبع امنیتی لبنانی به الجزیره گفت که بررسی اولیه انفجار ضاحیه نشان می‌دهد هیچ تلاش تروری در کار نبوده است."
-  },
-  {
    "t": 1798418560.0,
    "n": "in our opinion the explosion was an accident and originated from inside the building in question we re not sure why the israeli jets went up it could ve been for an unrelated preplanned event it could ve been locals mistaking military aircraft for civilian aircraft the whole thing is rather confusing the explosions don t point towards airstrikes and reporting from lebanese locals on the scene have",
    "fa": "🇱🇧⚡️ — به نظر ما، این انفجار یک حادثه بوده و از داخل ساختمان مورد نظر منشا گرفته است. ما مطمئن نیستیم که چرا جنگنده‌های اسرائیلی به پرواز درآمده‌اند، ممکن است برای یک رویداد از پیش برنامه‌ریزی‌شده بی‌ربط بوده باشد، ممکن است مردم محلی هواپیماهای نظامی را با هواپیماهای غیرنظامی اشتباه گرفته باشند، کل ماجرا نسبتاً گیج‌کننده است. انفجارها نشان‌دهنده حملات هوایی نیستند و گزارش‌های محلی از سوی ساکنان لب"
@@ -1544,7 +1539,7 @@
  ],
  "usage": {
   "date": "2026-12-28",
-  "requests": 98
+  "requests": 99
  },
  "flip": 8778,
  "quote_n": 4340,
@@ -1951,11 +1946,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798374972.1119905,
-   "s": 4,
-   "p": 30
-  },
   {
    "t": 1798375870.649512,
    "s": 3,
