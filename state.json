@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113571
+   "last_id": 113572
   },
   "khabarfouri": {
    "last_id": 569949
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/macron-has-one-more-chance-save-country-its-lost-france-business-owner-warns",
     "https://www.foxnews.com/world/frances-macron-blames-protests-ultra-left-groups-aim-bring-down-republic",
     "https://www.foxnews.com/world/two-suspected-gunmen-killed-shooting-wounds-5-israelis-west-bank",
     "https://www.foxnews.com/world/43-years-after-beirut-terror-attack-killed-241-americans-rabbi-recalls-chaplains-extraordinary-response",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
     "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
     "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
-    "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china"
+    "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
+    "https://www.foxnews.com/world/christmas-day-travelers-stranded-hundreds-miles-from-destination-after-airport-curfew-derails-flight"
    ]
   },
   "WSJ": {
@@ -1614,7 +1614,7 @@
  ],
  "usage": {
   "date": "2026-12-28",
-  "requests": 1
+  "requests": 2
  },
  "flip": 8741,
  "quote_n": 4314,
