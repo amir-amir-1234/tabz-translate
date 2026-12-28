@@ -1,13 +1,13 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113602
+   "last_id": 113603
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139432
+   "last_id": 139433
   },
   "TelNews_Magazine": {
    "last_id": 106872
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/frances-macron-blames-protests-ultra-left-groups-aim-bring-down-republic",
     "https://www.foxnews.com/world/two-suspected-gunmen-killed-shooting-wounds-5-israelis-west-bank",
     "https://www.foxnews.com/world/43-years-after-beirut-terror-attack-killed-241-americans-rabbi-recalls-chaplains-extraordinary-response",
     "https://www.foxnews.com/world/first-fox-50-antifa-groups-france-mobilize-growing-network-287-organizations-chaos-inc",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
     "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
     "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
-    "https://www.foxnews.com/world/christmas-day-travelers-stranded-hundreds-miles-from-destination-after-airport-curfew-derails-flight"
+    "https://www.foxnews.com/world/christmas-day-travelers-stranded-hundreds-miles-from-destination-after-airport-curfew-derails-flight",
+    "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime"
    ]
   },
   "WSJ": {
@@ -1312,11 +1312,6 @@
  },
  "recent": [
   {
-   "t": 1798399832.0,
-   "n": "هم اکنون شلیک موشک به سوی تنگه",
-   "fa": "🚨هم‌اکنون شلیک موشک به‌سوی تنگه"
-  },
-  {
    "t": 1798400481.0,
    "n": "کوروش احمدی تحلیلگر وابسته اگه دوباره رهبر رو ترور کردن بعدش باید به این فکر بیوفتیم که بمب اتم میخوایم یا نه",
    "fa": "🇮🇷💢کوروش احمدی، تحلیلگر وابسته: اگه دوباره رهبر رو ترور کردن، بعدش باید به این فکر بیوفتیم که بمب اتم میخوایم یا نه!"
@@ -1565,19 +1560,20 @@
    "t": 1798441742.0,
    "n": "ترامپ به فاکس نیوز این زیاده روی های ایران نتیجه اینه که من اخیرا کمی مهربان شده بودم",
    "fa": "⭕️ترامپ به فاکس نیوز: این زیاده روی های ایران نتیجه اینه که من اخیرا کمی مهربان شده بودم"
+  },
+  {
+   "t": 1798443003.0,
+   "n": "دونالد ترامپ رئیس جمهور آمریکا مدعی شد ارتش این کشور یک حمله دقیق علیه یک تأسیسات نظامی و کارخانه کشتی سازی نیروی دریایی کوبا در هاوانا انجام داده است",
+   "fa": "🚨🇺🇸🇨🇺دونالد ترامپ، رئیس‌جمهور آمریکا، مدعی شد ارتش این کشور یک حمله دقیق علیه یک تأسیسات نظامی و کارخانه کشتی‌سازی نیروی دریایی کوبا در هاوانا انجام داده است."
   }
  ],
  "usage": {
   "date": "2026-12-28",
-  "requests": 44
+  "requests": 45
  },
  "flip": 8758,
  "quote_n": 4325,
  "feed": [
-  {
-   "t": 1798371561.0,
-   "tx": "🔴 ‏🇮🇷 پزشکیان: سال آینده مبلغ کارت امید مادران به ۳ میلیون تومان افزایش می‌یابد."
-  },
   {
    "t": 1798372742.0,
    "tx": "🇮🇶🇮🇷کاربران عراقی خواستار تحریم محصولات ایرانی در عراق شدند‼️"
@@ -1973,6 +1969,10 @@
   {
    "t": 1798441742.0,
    "tx": "⭕️ترامپ به فاکس نیوز:\n\nاین زیاده روی های ایران نتیجه اینه که من اخیرا کمی مهربان شده بودم"
+  },
+  {
+   "t": 1798443003.0,
+   "tx": "🚨🇺🇸🇨🇺دونالد ترامپ، رئیس‌جمهور آمریکا، مدعی شد ارتش این کشور یک حمله دقیق علیه یک تأسیسات نظامی و کارخانه کشتی‌سازی نیروی دریایی کوبا در هاوانا انجام داده است."
   }
  ],
  "signals": [
@@ -2560,20 +2560,25 @@
    "t": 1798441861.4925833,
    "s": 4,
    "p": 30
+  },
+  {
+   "t": 1798443071.806528,
+   "s": 4,
+   "p": 65
   }
  ],
  "risk": {
   "base": 70,
-  "ts": 1798435882.4320135,
+  "ts": 1798443074.8106194,
   "attack": false,
   "decay": false,
-  "n": 123,
-  "raw": 70.5,
+  "n": 117,
+  "raw": 69.1,
   "shares": {
    "1": 0,
-   "2": 2,
-   "3": 39,
-   "4": 50,
+   "2": 3,
+   "3": 33,
+   "4": 55,
    "5": 9
   }
  },
