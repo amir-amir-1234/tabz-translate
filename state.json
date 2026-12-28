@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139450
+   "last_id": 139452
   },
   "TelNews_Magazine": {
-   "last_id": 106884
+   "last_id": 106885
   },
   "NE_WG": {
-   "last_id": 122974
+   "last_id": 122976
   }
  },
  "fails": {},
@@ -1312,11 +1312,6 @@
  },
  "recent": [
   {
-   "t": 1798405063.0,
-   "n": "officials familiar with the war s conduct tell nyt that iran repeatedly made its ballistic missile facilities operational after strikes by u s forces causing them to need to be struck over and over by u s forces iranian air defenses were also more resilient than expected causing u s central command to rely on less common and more expensive long range projectiles instead of cheaper and more common ",
-   "fa": "🇺🇸🇮🇷⚡️ — مقامات مطلع از روند جنگ به نیویورک‌تایمز گفتند که ایران بارها تأسیسات موشک‌های بالستیک خود را پس از حملات نیروهای آمریکایی دوباره عملیاتی کرده است؛ امری که باعث شد نیروهای آمریکایی مجبور شوند بارها و بارها به آن‌ها حمله کنند. پدافند هوایی ایران نیز مقاوم‌تر از حد انتظار بود و سنتکام را ناچار ساخت تا به جای پرتابه‌های کوتاه‌برد ارزان‌تر و رایج‌تر، به پرتابه‌های دوربرد نامعمول‌تر و گران‌تر "
-  },
-  {
    "t": 1798405407.0,
    "n": "u s officials tell nyt that chairman of the joint chiefs of staff general dan caine became concerned with the state of operation epic fury s air campaign soon after it started causing him to recall the commander of u s forces korea s air force component lieutenant general david r iverson who have known each other for most of their careers to u s air forces central command alongside another team of",
    "fa": "🇺🇸🇮🇷⚡️ — مقامات آمریکایی به نیویورک تایمز گفتند که ژنرال دن کین، رئیس ستاد مشترک ارتش آمریکا، به محض آغاز عملیات هوایی «اپیک فیوری» نسبت به وضعیت آن ابراز نگرانی کرد و این امر باعث شد سپهبد دیوید آر. آیورسون، فرمانده مؤلفه نیروی هوایی نیروهای آمریکایی در کره جنوبی که بیشتر دوران حرفه‌ای خود را با یکدیگر آشنا بوده‌اند، را به همراه تیمی دیگر از افسران جوان‌تر نیروی هوایی آمریکا برای کمک به برنامه‌ری"
@@ -1555,19 +1550,20 @@
    "t": 1798448013.0,
    "n": "president trump told fox news that u s jets flew through cuban airspace during the strikes without facing attempts by cuban forces to shoot them down trump said the aircraft were stealth jets f 35s and had successfully hit all their intended targets",
    "fa": "🇺🇸❌🇨🇺 — رئیس‌جمهور ترامپ به فاکس نیوز گفت که جنگنده‌های آمریکایی در جریان حملات بدون مواجهه با تلاشی از سوی نیروهای کوبایی برای سرنگونی آن‌ها، از حریم هوایی کوبا عبور کردند. ترامپ گفت این هواپیماها جنگنده‌های رادارگریز (اف-۳۵) بودند و با موفقیت به تمام اهداف مورد نظر خود اصابت کردند."
+  },
+  {
+   "t": 1798448194.0,
+   "n": "ترامپ ما قصد نداریم دوباره به کوبا حمله کنیم مگر اینکه کوبا اقدامی انجام دهد",
+   "fa": "⭕️ترامپ: ما قصد نداریم دوباره به کوبا حمله کنیم مگر اینکه کوبا اقدامی انجام دهد"
   }
  ],
  "usage": {
   "date": "2026-12-28",
-  "requests": 64
+  "requests": 65
  },
- "flip": 8765,
- "quote_n": 4331,
+ "flip": 8766,
+ "quote_n": 4332,
  "feed": [
-  {
-   "t": 1798379641.0,
-   "tx": "⭕️مالکی، عضو کمیسیون امنیت ملی مجلس : سرنوشت صدام باید آینه تمام‌نمایی برای نخست‌وزیر عراق باشه."
-  },
   {
    "t": 1798381862.0,
    "tx": "⭕️ریال دیجیتال با سقف آزمایشی ۱۰ هزار میلیارد تومان وارد چرخه هدفمندسازی اعتبار شد"
@@ -1963,14 +1959,13 @@
   {
    "t": 1798448013.0,
    "tx": "🇺🇸❌🇨🇺 — رئیس‌جمهور ترامپ به فاکس نیوز گفت که جنگنده‌های آمریکایی در جریان حملات بدون مواجهه با تلاشی از سوی نیروهای کوبایی برای سرنگونی آن‌ها، از حریم هوایی کوبا عبور کردند. ترامپ گفت این هواپیماها جنگنده‌های رادارگریز (اف-۳۵) بودند و با موفقیت به تمام اهداف مورد نظر خود اصابت کردند."
+  },
+  {
+   "t": 1798448194.0,
+   "tx": "⭕️ترامپ:\n\nما قصد نداریم دوباره به کوبا حمله کنیم مگر اینکه کوبا اقدامی انجام دهد"
   }
  ],
  "signals": [
-  {
-   "t": 1798361753.958744,
-   "s": 4,
-   "p": 65
-  },
   {
    "t": 1798362078.1403348,
    "s": 4,
@@ -2580,6 +2575,11 @@
    "t": 1798448156.2619002,
    "s": 4,
    "p": 45
+  },
+  {
+   "t": 1798448481.3090646,
+   "s": 4,
+   "p": 40
   }
  ],
  "risk": {
