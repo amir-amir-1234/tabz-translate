@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139551
+   "last_id": 139552
   },
   "TelNews_Magazine": {
    "last_id": 106969
@@ -1315,11 +1315,6 @@
  },
  "recent": [
   {
-   "t": 1798496553.0,
-   "n": "we don t know if the uavs are cuban american or hobbyist we are watching this situation very closely",
-   "fa": "⭕️ ما نمی‌دانیم که پهپادها کوبایی، آمریکایی یا تفریحی هستند. ما این وضعیت را از نزدیک زیر نظر داریم."
-  },
-  {
    "t": 1798496873.0,
    "n": "situation appears to be over aircraft are descending at miami int l airport and the closed runway appears to be operational again",
    "fa": "🇺🇸🇨🇺⚡️ — وضعیت به حالت عادی بازمی‌گردد. هواپیماها در فرودگاه بین‌المللی میامی در حال فرود هستند و باند بسته شده به نظر می‌رسد دوباره عملیاتی شده است."
@@ -1512,7 +1507,7 @@
  ],
  "usage": {
   "date": "2026-12-29",
-  "requests": 48
+  "requests": 49
  },
  "flip": 8893,
  "quote_n": 4395,
