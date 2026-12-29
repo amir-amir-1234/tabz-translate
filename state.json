@@ -1265,7 +1265,8 @@
     "https://home.treasury.gov/news/press-releases/sb0718/",
     "https://home.treasury.gov/news/press-releases/sb0719/",
     "https://home.treasury.gov/news/press-releases/sb0720/",
-    "https://home.treasury.gov/news/press-releases/sb0721/"
+    "https://home.treasury.gov/news/press-releases/sb0721/",
+    "https://home.treasury.gov/news/press-releases/sb0722/"
    ]
   },
   "OFAC": {
@@ -1617,7 +1618,7 @@
  ],
  "usage": {
   "date": "2026-12-29",
-  "requests": 82
+  "requests": 83
  },
  "flip": 8913,
  "quote_n": 4409,
