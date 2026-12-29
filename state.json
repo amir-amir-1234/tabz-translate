@@ -10,7 +10,7 @@
    "last_id": 139558
   },
   "TelNews_Magazine": {
-   "last_id": 106974
+   "last_id": 106975
   },
   "NE_WG": {
    "last_id": 123102
@@ -1315,11 +1315,6 @@
  },
  "recent": [
   {
-   "t": 1798499640.0,
-   "n": "trump calls cuba strike phase one as officials question the drone rationale plus iran rebuffed washington s latest effort to end the war and municipal bonds are offering stock like returns at a fraction of the risk",
-   "fa": "🚨 ترامپ حمله به کوبا را فاز اول خواند و مقامات درباره توجیه پهپادی ابهام دارند به گزارش وال‌استریت ژورنال، ترامپ حمله به کوبا را «فاز اول» نامید، در حالی که مقامات درباره توجیه این پهپادها پرسش‌هایی مطرح می‌کنند. به علاوه، ایران آخرین تلاش واشنگتن برای پایان دادن به جنگ را رد کرد و اوراق قرضه شهرداری بازدهی‌هایی شبیه به سهام را با کسری از ریسک ارائه می‌دهند."
-  },
-  {
    "t": 1798502937.0,
    "n": "u s central command announces conducting an airstrike against an iranian usv suspected to be attempting to lay naval mines in the strait of hormuz today",
    "fa": "🇺🇸❌🇮🇷 — فرماندهی مرکزی ایالات متحده (سنتکام) اعلام کرد که امروز یک حمله هوایی علیه یک شناور بدون سرنشین ایرانی که مظنون به تلاش برای مین‌گذاری دریایی در تنگه هرمز بود، انجام داده است."
@@ -1532,7 +1527,7 @@
  ],
  "usage": {
   "date": "2026-12-29",
-  "requests": 59
+  "requests": 60
  },
  "flip": 8899,
  "quote_n": 4398,
