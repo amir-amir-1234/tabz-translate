@@ -1185,7 +1185,8 @@
     "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
     "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
     "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-    "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
+    "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+    "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html"
    ]
   },
   "Treasury": {
@@ -1618,7 +1619,7 @@
  ],
  "usage": {
   "date": "2026-12-29",
-  "requests": 114
+  "requests": 115
  },
  "flip": 8936,
  "quote_n": 4420,
@@ -2025,11 +2026,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798476372.572828,
-   "s": 4,
-   "p": 30
-  },
   {
    "t": 1798476953.4265006,
    "s": 4,
