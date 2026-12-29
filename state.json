@@ -13,14 +13,13 @@
    "last_id": 107015
   },
   "NE_WG": {
-   "last_id": 123174
+   "last_id": 123175
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/gunmen-kill-7-christian-church-jordan-king-calls-act-terrorism",
     "https://www.foxnews.com/world/chaos-inc-whos-who-global-mayhem-network-communists-antifa-agitators-red-green-alliance",
     "https://www.foxnews.com/world/brazils-rapid-election-count-puts-spotlight-voting-security-ahead-us-midterms",
     "https://www.foxnews.com/world/chaos-inc-communists-antifa-agitators-red-green-alliance",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
     "https://www.foxnews.com/world/inside-financial-empire-behind-cubas-communist-regime",
     "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
-    "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba"
+    "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba",
+    "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana"
    ]
   },
   "WSJ": {
@@ -1619,7 +1619,7 @@
  ],
  "usage": {
   "date": "2026-12-29",
-  "requests": 156
+  "requests": 157
  },
  "flip": 8960,
  "quote_n": 4433,
