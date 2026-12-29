@@ -10,13 +10,15 @@
    "last_id": 139568
   },
   "TelNews_Magazine": {
-   "last_id": 106979
+   "last_id": 106980
   },
   "NE_WG": {
    "last_id": 123112
   }
  },
- "fails": {},
+ "fails": {
+  "NE_WG/123113": 1
+ },
  "web": {
   "Fox News": {
    "seen": [
@@ -1567,7 +1569,7 @@
  ],
  "usage": {
   "date": "2026-12-29",
-  "requests": 72
+  "requests": 73
  },
  "flip": 8905,
  "quote_n": 4402,
