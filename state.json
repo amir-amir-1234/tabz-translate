@@ -16,7 +16,9 @@
    "last_id": 123192
   }
  },
- "fails": {},
+ "fails": {
+  "web:WSJ/3593968164": 1
+ },
  "web": {
   "Fox News": {
    "seen": [
@@ -1619,7 +1621,7 @@
  ],
  "usage": {
   "date": "2026-12-29",
-  "requests": 174
+  "requests": 176
  },
  "flip": 8965,
  "quote_n": 4436,
