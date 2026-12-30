@@ -7,10 +7,10 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139643
+   "last_id": 139644
   },
   "TelNews_Magazine": {
-   "last_id": 107045
+   "last_id": 107046
   },
   "NE_WG": {
    "last_id": 123215
@@ -1317,11 +1317,6 @@
  },
  "recent": [
   {
-   "t": 1798584780.0,
-   "n": "opinion what will 2027 bring students make their predictions the ai singularity peace in the middle east and other moving targets",
-   "fa": "⭕️ پیش‌بینی دانشجویان درباره سال ۲۰۲۷ و تحولات آینده به گزارش وال‌استریت ژورنال دانشجویان درباره اینکه سال ۲۰۲۷ چه چیزی به همراه خواهد آورد پیش‌بینی‌هایی کرده‌اند. این پیش‌بینی‌ها شامل تکینگی هوش مصنوعی، صلح در خاورمیانه و سایر اهداف متحرک می‌شود."
-  },
-  {
    "t": 1798594340.0,
    "n": "us strike on cuba shipyard crushed iran style drone blockade in florida strait expert says the u s military strike on a havana shipyard monday aimed to eliminate cuba s ability to mass produce drones and deploy an iranian style maritime blockade in the straits of florida a drone industry executive told fox news digital on tuesday cameron chell ceo of drone manufacturer draganfly said the predawn o",
    "fa": "🔴 حمله ارتش آمریکا به تأسیسات پهپادی کوبا برای خنثی‌سازی تهدید دریایی به گزارش فاکس نیوز یک مقام ارشد صنعت پهپاد روز سه‌شنبه به فاکس نیوز دیجیتال گفت که حمله نظامی ایالات متحده به یک کارخانه کشتی‌سازی در هاوانا با هدف از بین بردن توانایی کوبا در تولید انبوه پهپاد و استقرار یک محاصره دریایی به سبک ایران در تنگه فلوریدا انجام شده است. کامرون چل، مدیرعامل شرکت پهپادسازی دراگان‌فلای، اعلام کرد که عملی"
@@ -1494,7 +1489,7 @@
  ],
  "usage": {
   "date": "2026-12-30",
-  "requests": 59
+  "requests": 60
  },
  "flip": 8998,
  "quote_n": 4453,
