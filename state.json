@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139630
+   "last_id": 139632
   },
   "TelNews_Magazine": {
    "last_id": 107031
@@ -1317,11 +1317,6 @@
  },
  "recent": [
   {
-   "t": 1798574004.0,
-   "n": "الجزیره آمریکا و اسرائیل در حال آماده سازی یک عملیات هوایی فوری علیه ایران هستند جنگنده های آمریکایی به طور گسترده در حال ورود به خاورمیانه می باشند",
-   "fa": "🚨الجزیره: آمریکا و اسرائیل در حال آماده‌سازی یک عملیات هوایی فوری علیه ایران هستند، جنگنده های آمریکایی به طور گسترده در حال ورود به خاورمیانه می‌باشند."
-  },
-  {
    "t": 1798574390.0,
    "n": "vice president jd vance is scheduled to meet israeli national security adviser nitzan alon on tuesday to discuss the iran war and broader regional issues according to axios the meeting comes as trump considers resuming major military operations against iran in the coming weeks although no decision has been made",
    "fa": "🇺🇸🇮🇱🇮🇷⚡️ — بر اساس گزارش آکسیوس، جی‌دی ونس، معاون رئیس‌جمهور آمریکا، روز سه‌شنبه برای گفتگو درباره جنگ با ایران و مسائل منطقه‌ای با نیتزان آلون، مشاور امنیت ملی اسرائیل دیدار می‌کند. این دیدار در حالی انجام می‌شود که ترامپ در حال بررسی از سرگیری عملیات‌های نظامی بزرگ علیه ایران در هفته‌های آینده است، هرچند هنوز تصمیم نهایی اتخاذ نشده است."
@@ -1529,7 +1524,7 @@
  ],
  "usage": {
   "date": "2026-12-30",
-  "requests": 30
+  "requests": 31
  },
  "flip": 8986,
  "quote_n": 4445,
