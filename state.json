@@ -7,20 +7,19 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139699
+   "last_id": 139700
   },
   "TelNews_Magazine": {
    "last_id": 107090
   },
   "NE_WG": {
-   "last_id": 123279
+   "last_id": 123280
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/135-people-arrested-across-france-police-find-potential-weapons-protestors-official-says",
     "https://www.foxnews.com/world/nearly-1000-arrested-across-france-police-find-potential-weapons-protestors",
     "https://www.foxnews.com/world/former-israeli-army-chief-gadi-eisenkot-emerges-netanyahus-leading-election-challenger",
     "https://www.foxnews.com/world/brazil-becomes-next-test-latin-americas-surging-conservative-movement",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
     "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
     "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime",
-    "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal"
+    "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+    "https://www.foxnews.com/world/nato-ally-reveals-how-stops-russian-hackers-cold-warns-us-not-wait-attack"
    ]
   },
   "WSJ": {
@@ -1319,11 +1319,6 @@
  },
  "recent": [
   {
-   "t": 1798640082.0,
-   "n": "مهدی محمدی مشاور قالیباف خبر دیدار مرعشی و ویتکاف صحت دارد این دیدار را باید با تدارکات دشمن برای آشوب مرتبط دانست",
-   "fa": "🇮🇷🇺🇸 ‏مهدی محمدی (مشاور قالیباف): خبر دیدار مرعشی و ویتکاف صحت دارد. این دیدار را باید با تدارکات دشمن برای آشوب مرتبط دانست."
-  },
-  {
    "t": 1798640479.0,
    "n": "سخنگوی کمیسیون اقتصادی مجلس خجالت می کشیم در شرایطی که کشورهای همسایه در حال رشد اقتصادی هستند باید درباره گوجه صحبت کنیم",
    "fa": "🍅سخنگوی کمیسیون اقتصادی مجلس: خجالت می‌کشیم در شرایطی که کشورهای همسایه در حال رشد اقتصادی هستند باید درباره گوجه صحبت کنیم"
@@ -1617,19 +1612,20 @@
    "t": 1798664112.0,
    "n": "تاکر کارلسون ترامپ فردا تصمیم میگیره که به ایران حمله کنه یا نه",
    "fa": "🔄 به‌روزرسانی 🚨تاکر کارلسون: ترامپ فردا تصمیم میگیره که به ایران حمله کنه یا نه"
+  },
+  {
+   "t": 1798664807.0,
+   "n": "سی بی اس نیوز تعداد زیادی از مقامات نظامی و امنیتی و سیاسی به کاخ سفید احضار شده اند و ترامپ امشب تصمیم نهایی را اتخاذ می کند",
+   "fa": "🇺🇸❌〰️🇮🇷 سی بی اس نیوز : 💢تعداد زیادی از مقامات نظامی و امنیتی و سیاسی به کاخ سفید احضار شده اند و ترامپ امشب تصمیم نهایی را اتخاذ می‌کند💢"
   }
  ],
  "usage": {
   "date": "2026-12-30",
-  "requests": 160
+  "requests": 161
  },
  "flip": 9055,
- "quote_n": 4485,
+ "quote_n": 4486,
  "feed": [
-  {
-   "t": 1798614541.0,
-   "tx": "⭕️خبرنگار به کاظمی وزیر آموزش و پرورش:\nآیا تدابیری برای مقابله با سرمای کلاس های درس دارید؟\n\nکاظمی:\nتدبیر نمیخواد دیگه، ناترازیه لباس گرم بپوشید"
-  },
   {
    "t": 1798615021.0,
    "tx": "💢عضو کمیسیون امنیت ملی: اموال مرعشی را مصادره کنید و در میادین به او شلاق بزنید!"
@@ -2025,14 +2021,13 @@
   {
    "t": 1798664112.0,
    "tx": "🔄 به‌روزرسانی\n🚨تاکر کارلسون:\n\nترامپ فردا تصمیم میگیره که به ایران حمله کنه یا نه"
+  },
+  {
+   "t": 1798664807.0,
+   "tx": "🇺🇸❌〰️🇮🇷 سی بی اس نیوز :\n\n💢تعداد زیادی از مقامات نظامی و امنیتی و سیاسی به کاخ سفید احضار شده اند و ترامپ امشب تصمیم نهایی را اتخاذ می‌کند💢"
   }
  ],
  "signals": [
-  {
-   "t": 1798578361.5817792,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1798579534.8228118,
    "s": 5,
@@ -2662,6 +2657,11 @@
    "t": 1798664142.292537,
    "s": 5,
    "p": 75
+  },
+  {
+   "t": 1798665040.085142,
+   "s": 5,
+   "p": 80
   }
  ],
  "risk": {
