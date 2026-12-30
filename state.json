@@ -13,14 +13,13 @@
    "last_id": 107046
   },
   "NE_WG": {
-   "last_id": 123215
+   "last_id": 123216
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/rubio-urges-cubans-work-cia-bring-political-change-communist-run-island",
     "https://www.foxnews.com/world/death-toll-rises-9-church-attack-officials-blame-extremist-islamist-ideology",
     "https://www.foxnews.com/world/135-people-arrested-across-france-police-find-potential-weapons-protestors-official-says",
     "https://www.foxnews.com/world/nearly-1000-arrested-across-france-police-find-potential-weapons-protestors",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service",
     "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
     "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
-    "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max"
+    "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+    "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime"
    ]
   },
   "WSJ": {
@@ -1896,11 +1896,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798542068.374309,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1798545336.6513689,
    "s": 3,
