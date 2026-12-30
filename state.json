@@ -1,26 +1,25 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113741
+   "last_id": 113742
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139701
+   "last_id": 139702
   },
   "TelNews_Magazine": {
    "last_id": 107093
   },
   "NE_WG": {
-   "last_id": 123281
+   "last_id": 123282
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/nearly-1000-arrested-across-france-police-find-potential-weapons-protestors",
     "https://www.foxnews.com/world/former-israeli-army-chief-gadi-eisenkot-emerges-netanyahus-leading-election-challenger",
     "https://www.foxnews.com/world/brazil-becomes-next-test-latin-americas-surging-conservative-movement",
     "https://www.foxnews.com/world/arrests-crackdowns-how-europes-leaders-responding-protests-rock-continent",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
     "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime",
     "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
-    "https://www.foxnews.com/world/nato-ally-reveals-how-stops-russian-hackers-cold-warns-us-not-wait-attack"
+    "https://www.foxnews.com/world/nato-ally-reveals-how-stops-russian-hackers-cold-warns-us-not-wait-attack",
+    "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians"
    ]
   },
   "WSJ": {
@@ -1621,7 +1621,7 @@
  ],
  "usage": {
   "date": "2026-12-30",
-  "requests": 165
+  "requests": 166
  },
  "flip": 9055,
  "quote_n": 4488,
