@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/venezuelan-opposition-leader-maria-corina-machado-surprise-return-home-after-nearly-year-abroad",
     "https://www.foxnews.com/world/zelenskyy-can-leverage-moscow-ties-from-comedy-days-make-peace-deal-says-former-key-aide",
     "https://www.foxnews.com/world/conservative-wave-hits-roadblock-brazil-lula-holds-off-bolsonaro-challenge",
     "https://www.foxnews.com/world/israel-drills-surprise-attack-massive-military-exercise-expert-invokes-1973-war",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
     "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
     "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
-    "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard"
+    "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+    "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers"
    ]
   },
   "WSJ": {
@@ -1320,16 +1320,6 @@
  },
  "recent": [
   {
-   "t": 1798655573.0,
-   "n": "عراقچی مردم ایران آماده و عاشق شهادتن",
-   "fa": "⭕️عراقچی: مردم ایران آماده و عاشق شهادتن"
-  },
-  {
-   "t": 1798655582.0,
-   "n": "lebanese armed forces announces the targeted bus in tripoli northern lebanon did not contain any weapons or military ammunition according to a preliminary inspection",
-   "fa": "🔄 به‌روزرسانی 🇮🇱❌🇱🇧 — ارتش لبنان اعلام کرد بررسی‌های اولیه نشان می‌دهد اتوبوس هدف‌گرفته‌شده در طرابلس در شمال لبنان، فاقد هرگونه سلاح یا مهمات نظامی بوده است."
-  },
-  {
    "t": 1798656217.0,
    "n": "hezbollah issued a statement condemning the israel defense forces ucav strike against a bus in tripoli northern lebanon declaring the lebanese government bears responsibility for the idf strikes now occuring throughout lebanon due to the lebanese government s trilateral framework agreement with israel and the united states and other poor decisions made in regard to israel hezbollah has called on l",
    "fa": "🇱🇧🇮🇱🇱🇧⚡️ — حزب‌الله با انتشار بیانیه‌ای حمله پهپادی ارتش اسرائیل به یک اتوبوس در طرابلس در شمال لبنان را محکوم کرد و اعلام نمود که دولت لبنان به دلیل توافق چارچوب سه‌جانبه با اسرائیل و ایالات متحده و سایر تصمیمات نادرست در قبال اسرائیل، مسئول حملات ارتش اسرائیل در سراسر لبنان است. حزب‌الله از جوزف عون، رئیس‌جمهور لبنان، خواسته است اجرای توافق چارچوب سه‌جانبه توسط لبنان را به حالت تعلیق درآورد و از"
@@ -1558,19 +1548,20 @@
    "t": 1798698541.0,
    "n": "سی بی اس ایران پس از گذشت سه هفته هنوز پاسخی به نامه ونس و بسنت نداده",
    "fa": "⭕️سی‌بی‌اس: ایران پس از گذشت سه هفته هنوز پاسخی به نامه ونس و بسنت نداده"
+  },
+  {
+   "t": 1798698310.0,
+   "n": "treasury secretary scott bessent says us worked with thailand to strand irgc linked travelers treasury secretary scott bessent posted video this week of frantic iranian travelers packed around a thai airport counter boasting that the u s worked with bangkok to leave islamic revolutionary guard corps irgc members and their families stranded after an exotic vacation irgc members their families and c",
+   "fa": "🔴 وزیر خزانه‌داری آمریکا از همکاری با تایلند برای سرگردانی مسافران مرتبط با سپاه خبر داد به گزارش فاکس نیوز اسکات بسنت، وزیر خزانه‌داری آمریکا، ویدئویی را در شبکه اجتماعی ایکس منتشر کرد که مسافران آشفته ایرانی را دور پیشخوان فرودگاهی در تایلند نشان می‌دهد و با بالیدن به این اقدام، اعلام کرد که ایالات متحده با بانکوک همکاری کرده است تا اعضای سپاه پاسداران و خانواده‌هایشان پس از یک تعطیلات عجیب و غر"
   }
  ],
  "usage": {
   "date": "2026-12-31",
-  "requests": 19
+  "requests": 21
  },
- "flip": 9064,
+ "flip": 9065,
  "quote_n": 4500,
  "feed": [
-  {
-   "t": 1798629721.0,
-   "tx": "⭕️نماینده رهبر در سپاه: مردم ایران از مردم مدینه و عراق در زمان پیامبر برترند"
-  },
   {
    "t": 1798629858.0,
    "tx": "💢فارس: حوالی ساعت ۱۱ صبح امروز صدای چند انفجار در جزیرهٔ قشم شنیده شد\n\nپیگیری‌های خبرنگار فارس از مسئولان هرمزگان حاکی است، این انفجارها در دریا رخ داده و اصابتی در قشم صورت نگرفته است."
@@ -1966,6 +1957,10 @@
   {
    "t": 1798698541.0,
    "tx": "⭕️سی‌بی‌اس: ایران پس از گذشت سه هفته هنوز پاسخی به نامه ونس و بسنت نداده"
+  },
+  {
+   "t": 1798698310.0,
+   "tx": "🔴 وزیر خزانه‌داری آمریکا از همکاری با تایلند برای سرگردانی مسافران مرتبط با سپاه خبر داد\n\nبه گزارش فاکس نیوز اسکات بسنت، وزیر خزانه‌داری آمریکا، ویدئویی را در شبکه اجتماعی ایکس منتشر کرد که مسافران آشفته ایرانی را دور پیشخوان فرودگاهی در تایلند نشان می‌دهد و با بالیدن به این اقدام، اعلام کرد که ایالات متحده با بانکوک همکاری کرده است تا اعضای سپاه پاسداران و خانواده‌هایشان پس از یک تعطیلات عجیب و غریب سرگردان بمانند.\n\nبسنت روز سه‌شنبه در شبکه اجتماعی ایکس نوشت: «اعضای سپاه پاسداران، خانواده‌های آن‌ها و همکارانشان که در پوکت، تایلند، در تعطیلات بودند، سرگردان ماندند زیرا وزارت خزانه‌داری آمریکا با مقامات تایلندی برای زمین‌گیر کردن پروازهایشان همکاری کرد.»\n\nاو در ادامه افزود: «در حالی که هموطنانشان از فجایع اقتصادی سپاه رنج می‌برند، صدها نفر تلاش کردند برای یک تعطیلات عجیب و غریب فرار کنند، اما فقط با آشوب مواجه شدند. هر ایرانی که به خارج از جمهوری اسلامی سفر می‌کند باید انتظار داشته باشد که این اتفاق برای او رخ دهد.»\n\nبسنت یک ویدئوی حدوداً یک دقیقه‌ای از درگیری در فرودگاه را به پست خود ضمیمه کرد که مسافران را در حال فشار آوردن به پیشخوان پذیرش هواپیمایی و بحث با کارکنان پس از لغو پرواز بازگشتشان به خانه نشان می‌دهد. او نگفت که این ویدئو چه زمانی گرفته شده است.\n\nوی همچنین هیچ مدرک عمومی برای شناسایی مسافران خاص به عنوان اعضای سپاه پاسداران ارائه نکرد و مشخص نکرد چه تعداد با این حادثه مرتبط بوده‌اند، و مقامات تایلندی نیز این ادعاها را به طور مستقل تأیید نکرده‌اند.\n\nبسنت این اقدام را به «عملیات طرد اقتصادی»، یک کمپین تحریم گسترده‌تر ایالات متحده با هدف قرار دادن شبکه‌های مالی و هوانوردی ایران به دلیل اتهاماتی مبنی بر استفاده سپاه از خطوط هوایی غیرنظامی برای انتقال تسلیحات، طلا و اعضای ارتش ایران، مرتبط دانست.\n\nاو نوشت: «سپاه پاسداران از هواپیماهای مسافربری غیرنظامی به عنوان پوشش تجاری برای جابجایی تسلیحات، طلا و پرسنل نیروی قدس استفاده می‌کند. تحت عملیات طرد اقتصادی، کشورهای سراسر جهان در حال سرکوب هستند و این رژیم دیگر نمی‌تواند پشت مردم خود پنهان شود تا جهان را ترور کند.»\n\nفرودگاه بین‌المللی پوکت پیش‌تر تأیید کرده بود که ۲۹۴ مسافر بلیت‌هایی برای پرواز هواپیمایی ماهان به مقصد تهران در تاریخ ۲۴ دسامبر داشتند و خاطرنشان کرد که حدود ۱۰۰ مسافر زمانی که لغو پرواز حدود سه ساعت قبل از پرواز اعلام شد، از قبل در ترمینال حضور داشتند.\n\nشبکه رسانه‌ای جمهوری اسلامی ایران (صداوسیما) در پستی در شبکه اجتماعی ایکس ادعای بسنت را رد کرد، این گزارش را به سخره گرفت و اصرار کرد که اعضای سپاه و همسرانشان در تایلند با شلوارک یا بدون حجاب دیده نخواهند شد.\n\nبر اساس گزارش نیویورک پست، تایلند صدور مجوزهای فرود را برای هواپیمایی ماهان مستقر در تهران در تاریخ ۱۲ دسامبر متوقف کرد و سیهاساک پوانگکتکئو، وزیر امور خارجه تایلند، به دفترچه‌های راهنمای آموزشی منسوخ شده و نیاز به «توجه به تحریم‌های ثانویه» بر شرکت‌های خدمات زمینی تایلند استناد کرد.\n\nفاکس نیوز دیجیتال برای اظهار نظر با وزارت خزانه‌داری تماس گرفته است."
   }
  ],
  "signals": [
@@ -2603,6 +2598,11 @@
    "t": 1798698649.965934,
    "s": 2,
    "p": 60
+  },
+  {
+   "t": 1798698939.5105684,
+   "s": 4,
+   "p": 40
   }
  ],
  "risk": {
