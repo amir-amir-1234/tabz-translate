@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/zelenskyy-can-leverage-moscow-ties-from-comedy-days-make-peace-deal-says-former-key-aide",
     "https://www.foxnews.com/world/conservative-wave-hits-roadblock-brazil-lula-holds-off-bolsonaro-challenge",
     "https://www.foxnews.com/world/israel-drills-surprise-attack-massive-military-exercise-expert-invokes-1973-war",
     "https://www.foxnews.com/world/former-israeli-pm-emerges-wildcard-high-stakes-election-middle-easts-future-stake",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
     "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
     "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
-    "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers"
+    "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+    "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes"
    ]
   },
   "WSJ": {
@@ -1320,11 +1320,6 @@
  },
  "recent": [
   {
-   "t": 1798668333.0,
-   "n": "نقل و انتقال های نظامی آمریکا به خاورمیانه در ساعات گذشته",
-   "fa": "⭕️نقل و انتقال‌های نظامی آمریکا به خاورمیانه در ساعات گذشته."
-  },
-  {
    "t": 1798669364.0,
    "n": "local reports indicate shelters are being opened across jerusalem",
    "fa": "🇮🇱⚡️ — گزارش‌های محلی حاکی از آن است که پناهگاه‌ها در سراسر اورشلیم در حال باز شدن هستند."
@@ -1487,7 +1482,7 @@
  ],
  "usage": {
   "date": "2026-12-31",
-  "requests": 45
+  "requests": 46
  },
  "flip": 9076,
  "quote_n": 4506,
@@ -1894,11 +1889,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798625140.1141014,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1798625452.297358,
    "s": 4,
