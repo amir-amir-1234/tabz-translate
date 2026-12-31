@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139715
+   "last_id": 139716
   },
   "TelNews_Magazine": {
    "last_id": 107102
   },
   "NE_WG": {
-   "last_id": 123298
+   "last_id": 123299
   }
  },
  "fails": {},
@@ -1320,11 +1320,6 @@
  },
  "recent": [
   {
-   "t": 1798656217.0,
-   "n": "hezbollah issued a statement condemning the israel defense forces ucav strike against a bus in tripoli northern lebanon declaring the lebanese government bears responsibility for the idf strikes now occuring throughout lebanon due to the lebanese government s trilateral framework agreement with israel and the united states and other poor decisions made in regard to israel hezbollah has called on l",
-   "fa": "🇱🇧🇮🇱🇱🇧⚡️ — حزب‌الله با انتشار بیانیه‌ای حمله پهپادی ارتش اسرائیل به یک اتوبوس در طرابلس در شمال لبنان را محکوم کرد و اعلام نمود که دولت لبنان به دلیل توافق چارچوب سه‌جانبه با اسرائیل و ایالات متحده و سایر تصمیمات نادرست در قبال اسرائیل، مسئول حملات ارتش اسرائیل در سراسر لبنان است. حزب‌الله از جوزف عون، رئیس‌جمهور لبنان، خواسته است اجرای توافق چارچوب سه‌جانبه توسط لبنان را به حالت تعلیق درآورد و از"
-  },
-  {
    "t": 1798656993.0,
    "n": "والا عبری جنگ سوم بسیار نزدیک است",
    "fa": "⭕️والا عبری: جنگ سوم بسیار نزدیک است"
@@ -1557,7 +1552,7 @@
  ],
  "usage": {
   "date": "2026-12-31",
-  "requests": 21
+  "requests": 22
  },
  "flip": 9065,
  "quote_n": 4500,
