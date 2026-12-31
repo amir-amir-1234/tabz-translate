@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113781
+   "last_id": 113783
   },
   "khabarfouri": {
    "last_id": 569949
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/former-colombian-president-accused-exploiting-dozens-women-presidential-parties",
     "https://www.foxnews.com/world/israel-heads-deeply-divided-election-oct-7-reckoning-looms-what-know",
     "https://www.foxnews.com/world/ceasefire-negotiated-melania-trump-holds-russia-occupied-ukrainian-city",
     "https://www.foxnews.com/world/pakistans-top-court-upholds-christian-mans-death-sentence-blasphemy",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
     "https://www.foxnews.com/world/florida-flexes-financial-muscle-against-european-nations-over-anti-israel-boycotts",
     "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
-    "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address"
+    "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address",
+    "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike"
    ]
   },
   "WSJ": {
@@ -1628,7 +1628,7 @@
  ],
  "usage": {
   "date": "2026-12-31",
-  "requests": 148
+  "requests": 149
  },
  "flip": 9141,
  "quote_n": 4538,
@@ -2035,16 +2035,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798666838.3322506,
-   "s": 4,
-   "p": 65
-  },
-  {
-   "t": 1798666841.7899764,
-   "s": 4,
-   "p": 50
-  },
   {
    "t": 1798667440.931594,
    "s": 5,
