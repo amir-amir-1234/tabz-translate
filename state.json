@@ -1192,7 +1192,8 @@
     "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
     "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
     "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+    "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
    ]
   },
   "Treasury": {
@@ -1626,7 +1627,7 @@
  ],
  "usage": {
   "date": "2026-12-31",
-  "requests": 87
+  "requests": 88
  },
  "flip": 9105,
  "quote_n": 4522,
