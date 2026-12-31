@@ -1191,7 +1191,8 @@
     "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
     "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
     "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
    ]
   },
   "Treasury": {
@@ -2032,11 +2033,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798644671.209021,
-   "s": 4,
-   "p": 40
-  },
   {
    "t": 1798646405.8329556,
    "s": 4,
