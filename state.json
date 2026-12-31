@@ -10,7 +10,7 @@
    "last_id": 139740
   },
   "TelNews_Magazine": {
-   "last_id": 107150
+   "last_id": 107153
   },
   "NE_WG": {
    "last_id": 123330
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/netanyahu-fights-political-future-israel-heads-polls-iran-threat-looming",
     "https://www.foxnews.com/world/former-colombian-president-accused-exploiting-dozens-women-presidential-parties",
     "https://www.foxnews.com/world/israel-heads-deeply-divided-election-oct-7-reckoning-looms-what-know",
     "https://www.foxnews.com/world/ceasefire-negotiated-melania-trump-holds-russia-occupied-ukrainian-city",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes",
     "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
     "https://www.foxnews.com/world/florida-flexes-financial-muscle-against-european-nations-over-anti-israel-boycotts",
-    "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+    "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+    "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address"
    ]
   },
   "WSJ": {
@@ -1627,7 +1627,7 @@
  ],
  "usage": {
   "date": "2026-12-31",
-  "requests": 102
+  "requests": 103
  },
  "flip": 9108,
  "quote_n": 4524,
