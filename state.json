@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/israel-drills-surprise-attack-massive-military-exercise-expert-invokes-1973-war",
     "https://www.foxnews.com/world/former-israeli-pm-emerges-wildcard-high-stakes-election-middle-easts-future-stake",
     "https://www.foxnews.com/world/netanyahu-fights-political-future-israel-heads-polls-iran-threat-looming",
     "https://www.foxnews.com/world/former-colombian-president-accused-exploiting-dozens-women-presidential-parties",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
     "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
     "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes",
-    "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later"
+    "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
+    "https://www.foxnews.com/world/florida-flexes-financial-muscle-against-european-nations-over-anti-israel-boycotts"
    ]
   },
   "WSJ": {
@@ -2032,16 +2032,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798641650.9349835,
-   "s": 4,
-   "p": 40
-  },
-  {
-   "t": 1798641656.4563072,
-   "s": 4,
-   "p": 60
-  },
   {
    "t": 1798641992.3850021,
    "s": 4,
