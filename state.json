@@ -1188,7 +1188,8 @@
     "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
     "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
     "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html"
    ]
   },
   "Treasury": {
@@ -1319,11 +1320,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798669786.0,
-   "n": "channel 12 reports tomorrow israel s security cabinet will convene",
-   "fa": "🇮🇱⚡️ — کانال ۱۲ گزارش داد که فردا کابینه امنیتی اسرائیل تشکیل جلسه خواهد داد."
-  },
   {
    "t": 1798670361.0,
    "n": "a recent u s central intelligence agency found that cuba s domestically manufactured drones were not capable of reaching the continental united states and were intended to defend cuban territory against a potential u s invasion three sources familiar with the matter tell cnn cuban uavs and usvs are manufactured primarily with chinese manufactured commercial parts and chinese assistance has seeming",
@@ -1473,19 +1469,20 @@
    "t": 1798712461.0,
    "n": "روزنامه تایمز ترامپ در حال بررسی انجام حملات هوایی تخریبی تر آمریکا به ایران است",
    "fa": "🚨روزنامه تایمز: ترامپ در حال بررسی انجام حملات هوایی تخریبی‌تر آمریکا به ایران است."
+  },
+  {
+   "t": 1798712605.0,
+   "n": "iran ready for war foreign minister says as u s considers strikes the comments by the iranian minister abbas araghchi came after reports that president trump was thinking about new military action",
+   "fa": "🔴 آمادگی ایران برای جنگ همزمان با بررسی حملات احتمالی از سوی آمریکا به گزارش نیویورک تایمز این اظهارات از سوی عباس عراقچی وزیر امور خارجه ایران پس از انتشار گزارش‌هایی مبنی بر این مطرح شد که دونالد ترامپ رئیس‌جمهور آمریکا در حال بررسی اقدام نظامی جدیدی است."
   }
  ],
  "usage": {
   "date": "2026-12-31",
-  "requests": 48
+  "requests": 50
  },
- "flip": 9076,
- "quote_n": 4507,
+ "flip": 9077,
+ "quote_n": 4508,
  "feed": [
-  {
-   "t": 1798641395.0,
-   "tx": "⭕️حملات اسرائیل به لبنان"
-  },
   {
    "t": 1798641589.0,
    "tx": "‼️صدای ۴ انفجار در طرابلس، شمال لبنان، شنیده شد"
@@ -1881,6 +1878,10 @@
   {
    "t": 1798712461.0,
    "tx": "🚨روزنامه تایمز:\n\nترامپ در حال بررسی انجام حملات هوایی تخریبی‌تر آمریکا به ایران است."
+  },
+  {
+   "t": 1798712605.0,
+   "tx": "🔴 آمادگی ایران برای جنگ همزمان با بررسی حملات احتمالی از سوی آمریکا\n\nبه گزارش نیویورک تایمز این اظهارات از سوی عباس عراقچی وزیر امور خارجه ایران پس از انتشار گزارش‌هایی مبنی بر این مطرح شد که دونالد ترامپ رئیس‌جمهور آمریکا در حال بررسی اقدام نظامی جدیدی است."
   }
  ],
  "signals": [
@@ -2508,6 +2509,11 @@
    "t": 1798712732.889363,
    "s": 5,
    "p": 65
+  },
+  {
+   "t": 1798713055.7589643,
+   "s": 4,
+   "p": 45
   }
  ],
  "risk": {
