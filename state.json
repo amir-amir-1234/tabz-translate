@@ -7,20 +7,19 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 139823
+   "last_id": 139824
   },
   "TelNews_Magazine": {
    "last_id": 107211
   },
   "NE_WG": {
-   "last_id": 123429
+   "last_id": 123430
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/uk-charges-2-men-suspected-iran-linked-incident-raf-fairford-us-bombers-pulled",
     "https://www.foxnews.com/world/serbias-student-movement-topples-vucics-party-after-14-years-political-agenda-remains-unclear",
     "https://www.foxnews.com/world/sen-flavio-bolsonaro-reportedly-flees-brazil-us-election-loss",
     "https://www.foxnews.com/world/israelis-vote-record-numbers-first-national-election-since-oct-7-hamas-massacre",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike",
     "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
     "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
-    "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026"
+    "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026",
+    "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china"
    ]
   },
   "WSJ": {
@@ -1195,7 +1195,8 @@
     "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
     "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
     "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-    "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html"
+    "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+    "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html"
    ]
   },
   "Treasury": {
@@ -1326,11 +1327,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798756539.0,
-   "n": "طبق گزارش ها چندین هواپیمای وزارت خارجه آمریکا در ساعات گذشته کارکنان سفارت آمریکا در کشور های حاشیه خلیج فارس را از منطقه خارج کردند",
-   "fa": "🇺🇸〰️ طبق گزارش ها چندین هواپیمای وزارت خارجه آمریکا در ساعات گذشته کارکنان سفارت آمریکا در کشور های حاشیه خلیج فارس را از منطقه خارج کردند."
-  },
   {
    "t": 1798757565.0,
    "n": "طبق گزارش ها در ساعات گذشته جمهوری اسلامی ایران پیامی برای کشورهای حوزه خلیج فارس فرستاده است اگر جلوی حمله آمریکا را نگیرید تاوان آن را پس خواهید داد",
@@ -1625,19 +1621,20 @@
    "t": 1798797924.0,
    "n": "استانداری هرمزگان صدای انفجار ظهر امروز در بندرعباس ناشی از شلیک نیروهای خودی به سمت تنگه هرمز بوده و هیچ اصابتی در بندرعباس رخ نداده است",
    "fa": "💢استانداری هرمزگان: صدای انفجار ظهر امروز در بندرعباس ناشی از شلیک نیروهای خودی به سمت تنگه هرمز بوده و هیچ اصابتی در بندرعباس رخ نداده است"
+  },
+  {
+   "t": 1798798463.0,
+   "n": "معاریو احتمال غافلگیر کردن ایران برای سومین بار تقریبا وجود ندارد اسرائیل احتمالا تنها مدت کوتاهی پیش از حمله از سوی واشنگتن مطلع خواهد شد روزنامه معاریو گزارش داد که ارتش اسرائیل ارزیابی می کند آمریکا احتمالا تنها مدت کوتاهی پیش از هرگونه حمله اسرائیل را در جریان قرار خواهد داد و افکار عمومی این کشور نیز به احتمال زیاد از قبل مطلع نخواهد شد یک منبع نظامی می گوید دور سوم درگیری ها احتمالا با افزای",
+   "fa": "🇺🇸🇮🇱🇮🇷معاریو: احتمال غافلگیر کردن ایران برای سومین بار تقریباً وجود ندارد؛ اسرائیل احتمالاً تنها مدت کوتاهی پیش از حمله از سوی واشنگتن مطلع خواهد شد. روزنامه معاریو گزارش داد که ارتش اسرائیل ارزیابی می‌کند آمریکا احتمالاً تنها مدت کوتاهی پیش از هرگونه حمله، اسرائیل را در جریان قرار خواهد داد و افکار عمومی این کشور نیز به احتمال زیاد از قبل مطلع نخواهد شد. یک منبع نظامی می‌گوید دور سوم درگیری‌ها اح"
   }
  ],
  "usage": {
   "date": "2027-01-01",
-  "requests": 57
+  "requests": 58
  },
- "flip": 9173,
+ "flip": 9174,
  "quote_n": 4575,
  "feed": [
-  {
-   "t": 1798741798.0,
-   "tx": "🇺🇸🇶🇦❌〰️🇮🇷 رویترز:\n\nدر پی افزایش تنش‌ها با جمهوری اسلامی ایران، به نیروهای آمریکایی مستقر در پایگاه هوایی العدید در قطر اعلام شده این پایگاه را فوراً ترک کنند."
-  },
   {
    "t": 1798742128.0,
    "tx": "💢سه فروند هواپیمای تانکر نیروی هوایی ایالات متحده به سرعت از پایگاه هوایی بن گوریون در تل‌آویو، اسرائیل، برخاستند."
@@ -2033,6 +2030,10 @@
   {
    "t": 1798797924.0,
    "tx": "💢استانداری هرمزگان: صدای انفجار ظهر امروز در بندرعباس ناشی از شلیک نیروهای خودی به سمت تنگه هرمز بوده و هیچ اصابتی در بندرعباس رخ نداده است"
+  },
+  {
+   "t": 1798798463.0,
+   "tx": "🇺🇸🇮🇱🇮🇷معاریو: احتمال غافلگیر کردن ایران برای سومین بار تقریباً وجود ندارد؛ اسرائیل احتمالاً تنها مدت کوتاهی پیش از حمله از سوی واشنگتن مطلع خواهد شد.\n\nروزنامه معاریو گزارش داد که ارتش اسرائیل ارزیابی می‌کند آمریکا احتمالاً تنها مدت کوتاهی پیش از هرگونه حمله، اسرائیل را در جریان قرار خواهد داد و افکار عمومی این کشور نیز به احتمال زیاد از قبل مطلع نخواهد شد.\n\nیک منبع نظامی می‌گوید دور سوم درگیری‌ها احتمالاً با افزایش سطح فعالیت نظامی آمریکا همراه خواهد بود؛ به‌طوری‌که ایران تقریباً هر روز و هر شب در منطقه خلیج فارس حملاتی انجام می‌دهد و آمریکا نیز در پاسخ، حملاتی را علیه ایران انجام خواهد داد.\n\nمعاریو همچنین نوشت فرصت سیاسی ترامپ برای آغاز یک کارزار نظامی تا روز یکشنبه، هم‌زمان با آغاز به کار کنگره جدید، ادامه دارد.\n\nبرآوردها حاکی از آن است که ایران بین ۱۷۰۰ تا ۲۰۰۰ موشک در اختیار دارد."
   }
  ],
  "signals": [
@@ -2800,6 +2801,11 @@
    "t": 1798798256.0296545,
    "s": 3,
    "p": 40
+  },
+  {
+   "t": 1798798534.7660828,
+   "s": 5,
+   "p": 75
   }
  ],
  "risk": {
