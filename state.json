@@ -1328,11 +1328,6 @@
  },
  "recent": [
   {
-   "t": 1798759741.0,
-   "n": "it s not true that these u s strikes are routine at least for bandar abbas the 9th tactical ab bandar abbas int l airport is a rare target and the explosions were very loud heard across the bandar abbas area",
-   "fa": "🔄 به‌روزرسانی 🇺🇸🇮🇷⚡️ — این که گفته می‌شود این حملات ایالات متحده روتین هستند درست نیست. حداقل در مورد بندرعباس، پایگاه هوایی تاکتیکی نهم و فرودگاه بین‌المللی بندرعباس یک هدف کمیاب است و انفجارها بسیار بلند بودند و در سراسر منطقه بندرعباس شنیده شدند."
-  },
-  {
    "t": 1798759861.0,
    "n": "irna denies the 9th tactical ab bandar abbas int l airport was struck",
    "fa": "🇺🇸🇮🇷⚡️ — ایرنا اصابت به پایگاه هوایی نهم تاکتیکی و فرودگاه بین‌المللی بندرعباس را تکذیب کرد."
@@ -2017,11 +2012,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798716339.1938927,
-   "s": 4,
-   "p": 60
-  },
   {
    "t": 1798716659.3225644,
    "s": 4,
@@ -2765,16 +2755,16 @@
  ],
  "risk": {
   "base": 70,
-  "ts": 1798801267.5155392,
+  "ts": 1798803044.2808013,
   "attack": false,
   "decay": false,
-  "n": 151,
-  "raw": 76.3,
+  "n": 148,
+  "raw": 79.0,
   "shares": {
    "1": 2,
    "2": 0,
    "3": 17,
-   "4": 54,
+   "4": 53,
    "5": 28
   }
  },
