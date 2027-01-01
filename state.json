@@ -10,7 +10,7 @@
    "last_id": 139832
   },
   "TelNews_Magazine": {
-   "last_id": 107222
+   "last_id": 107223
   },
   "NE_WG": {
    "last_id": 123438
@@ -1329,31 +1329,6 @@
  },
  "recent": [
   {
-   "t": 1798762278.0,
-   "n": "a u s central command official told newsnation that there were no u s strikes against iran",
-   "fa": "🇺🇸🇮🇷⚡️ — یک مقام فرماندهی مرکزی ایالات متحده (سنتکام) به نیوزنیشن گفت هیچ حمله ایالات متحده‌ای علیه ایران انجام نشده است."
-  },
-  {
-   "t": 1798762332.0,
-   "n": "we have footage of explosions in bandar abbas combined with reporting from multiple local medias we also have reporting from multiple local medias regarding explosions in qeshm city we re confused we don t think strikes happened in sirik however",
-   "fa": "⭕️ ما ویدیوهایی از انفجارها در بندرعباس به همراه گزارش‌هایی از رسانه‌های محلی متعدد داریم. همچنین گزارش‌هایی از رسانه‌های محلی متعدد درباره انفجارها در شهر قشم داریم. ما گیج شده‌ایم. با این حال، فکر نمی‌کنیم حملاتی در سیریک رخ داده باشد."
-  },
-  {
-   "t": 1798762335.0,
-   "n": "خبرگزاری بین المللی وابسته به سپاه احتمال دارد که امارات متحده عربی در این حمله شرکت داشته باشد اگر این موضوع صحت داشته باشد این یک تشدید جدی محسوب می شود و سپاه به شدت واکنش نشان خواهد داد",
-   "fa": "💢‼️🇦🇪🇺🇸❌〰️🇮🇷خبرگزاری بین المللی وابسته به سپاه: احتمال دارد که امارات متحده عربی در این حمله شرکت داشته باشد، اگر این موضوع صحت داشته باشد، این یک تشدید جدی محسوب می‌شود و سپاه به شدت واکنش نشان خواهد داد."
-  },
-  {
-   "t": 1798762430.0,
-   "n": "iran says revenge for khamenei killing is certain as trump weighs tehran dust off iran s military leaders warned thursday that revenge for the killing of former supreme leader ali khamenei is now a certainty and any resumed u s strikes on the country would spark an unlimited regional war the developments came as president donald trump is reportedly weighing new strikes on iran according to officia",
-   "fa": "🚨 مقام‌های نظامی ایران انتقام خون علی خامنه‌ای را قطعی خواندند به گزارش فاکس نیوز مقام‌های نظامی ایران روز پنج‌شنبه هشدار دادند که انتقام کشته شدن علی خامنه‌ای، رهبر پیشین، اکنون قطعی است و هرگونه از سرگیری حملات ایالات متحده به این کشور به جنگی منطقه‌ای و بی‌سقف منجر خواهد شد. این تحولات در حالی رخ می‌دهد که گزارش شده دونالد ترامپ، رئیس‌جمهور، در حال سبک‌س سنگین کردن حملات جدید به ایران است. به گ"
-  },
-  {
-   "t": 1798762518.0,
-   "n": "در پاسخ به حملات ایران به یک کشتی در عمان حمله کرد",
-   "fa": "🚨در پاسخ به حملات، ایران به یک کشتی در عمان حمله کرد."
-  },
-  {
    "t": 1798762879.0,
    "n": "۴فروند تانکر سوخت رسانی هوایی نیروی هوایی ایالات متحده و یک فروند هواپیمای p 8a poseidon در حال پرواز در آسمان منطقه هستند",
    "fa": "🛰🇺🇸 ۴فروند تانکر سوخت‌رسانی هوایی نیروی هوایی ایالات متحده و یک فروند هواپیمای P-8A Poseidon در حال پرواز در آسمان منطقه هستند."
@@ -1586,7 +1561,7 @@
  ],
  "usage": {
   "date": "2027-01-01",
-  "requests": 72
+  "requests": 73
  },
  "flip": 9183,
  "quote_n": 4581,
@@ -1993,11 +1968,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798719054.979284,
-   "s": 3,
-   "p": 40
-  },
   {
    "t": 1798719349.5446014,
    "s": 4,
