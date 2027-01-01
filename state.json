@@ -10,7 +10,7 @@
    "last_id": 139830
   },
   "TelNews_Magazine": {
-   "last_id": 107218
+   "last_id": 107219
   },
   "NE_WG": {
    "last_id": 123436
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/serbias-student-movement-topples-vucics-party-after-14-years-political-agenda-remains-unclear",
     "https://www.foxnews.com/world/sen-flavio-bolsonaro-reportedly-flees-brazil-us-election-loss",
     "https://www.foxnews.com/world/israelis-vote-record-numbers-first-national-election-since-oct-7-hamas-massacre",
     "https://www.foxnews.com/world/netanyahu-defies-exit-polls-vote-shifts-his-favor-majority-remains-elusive",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
     "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
     "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026",
-    "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china"
+    "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+    "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes"
    ]
   },
   "WSJ": {
@@ -1329,16 +1329,6 @@
  },
  "recent": [
   {
-   "t": 1798760476.0,
-   "n": "ویدیویی از موج انفجار در نزدیکی محل حمله در بندرعباس",
-   "fa": "💢ویدیویی از موج انفجار در نزدیکی محل حمله در بندرعباس"
-  },
-  {
-   "t": 1798760578.0,
-   "n": "فاکس نیوز ایالات متحده در ۱ساعت گذشته ۲نقطه در بندر عباس ۲نقطه در قشم و ۱نقطه در سیریک را هدف قرار داده است",
-   "fa": "⭕️فاکس نیوز: ایالات متحده در ۱ساعت گذشته ۲نقطه در بندر عباس، ۲نقطه در قشم و ۱نقطه در سیریک را هدف قرار داده است"
-  },
-  {
    "t": 1798760851.0,
    "n": "صدای انفجار در بوشهر",
    "fa": "💢صدای انفجار در بوشهر"
@@ -1601,7 +1591,7 @@
  ],
  "usage": {
   "date": "2027-01-01",
-  "requests": 66
+  "requests": 67
  },
  "flip": 9181,
  "quote_n": 4579,
@@ -2008,16 +1998,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798717243.6324627,
-   "s": 4,
-   "p": 55
-  },
-  {
-   "t": 1798717251.9593863,
-   "s": 5,
-   "p": 75
-  },
   {
    "t": 1798717542.5900538,
    "s": 3,
