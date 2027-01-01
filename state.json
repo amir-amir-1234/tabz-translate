@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113812
+   "last_id": 113813
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,7 +10,7 @@
    "last_id": 139877
   },
   "TelNews_Magazine": {
-   "last_id": 107242
+   "last_id": 107243
   },
   "NE_WG": {
    "last_id": 123483
@@ -20,7 +20,6 @@
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/israelis-vote-record-numbers-first-national-election-since-oct-7-hamas-massacre",
     "https://www.foxnews.com/world/netanyahu-defies-exit-polls-vote-shifts-his-favor-majority-remains-elusive",
     "https://www.foxnews.com/world/spain-high-speed-train-crash-deaths",
     "https://www.foxnews.com/world/attacker-shouting-allahu-akbar-killed-outside-israeli-embassy-serbia-police-say",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026",
     "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
     "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
-    "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes"
+    "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+    "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique"
    ]
   },
   "WSJ": {
@@ -1633,7 +1633,7 @@
  ],
  "usage": {
   "date": "2027-01-01",
-  "requests": 115
+  "requests": 116
  },
  "flip": 9213,
  "quote_n": 4600,
@@ -2040,16 +2040,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798735241.2310472,
-   "s": 4,
-   "p": 85
-  },
-  {
-   "t": 1798735245.5943274,
-   "s": 4,
-   "p": 50
-  },
   {
    "t": 1798735848.1015437,
    "s": 4,
