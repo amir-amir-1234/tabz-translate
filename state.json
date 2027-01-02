@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 114089
+   "last_id": 114091
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,7 +10,7 @@
    "last_id": 140108
   },
   "TelNews_Magazine": {
-   "last_id": 107475
+   "last_id": 107476
   },
   "NE_WG": {
    "last_id": 123756
@@ -828,7 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/14/world/middleeast/turkey-erdogan-opposition-halk-tv.html",
     "https://www.nytimes.com/2026/10/14/business/energy-environment/trump-russia-diesel-prices.html",
     "https://www.nytimes.com/2026/10/14/technology/openai-engineer-hidden-device-saudi-government.html",
     "https://www.nytimes.com/2026/10/15/world/middleeast/saudi-arabia-defense-houthi-attacks-yemen.html",
@@ -1227,7 +1226,8 @@
     "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
     "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
     "https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html",
-    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html"
+    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html"
    ]
   },
   "Treasury": {
@@ -1358,16 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798876726.0,
-   "n": "alerts were issued at raf akrotiri cyprus for the second time today around 30 minutes ago",
-   "fa": "🇮🇷❌🇨🇾 — هشدارها در پایگاه هوایی سلطنتی آکروتیری در قبرس برای دومین بار امروز، حدود ۳۰ دقیقه پیش، صادر شد."
-  },
-  {
-   "t": 1798876742.0,
-   "n": "حمله آمریکا به شهر کربلا عراق",
-   "fa": "🚨 حمله آمریکا به شهر کربلا عراق"
-  },
   {
    "t": 1798876969.0,
    "n": "شنیده شدن صدای انفجار در راسک خبرنگار خبرگزاری صداوسیما دقایقی قبل صدای انفجار در منطقه پیشین راسک شنیده شد",
@@ -1657,23 +1647,25 @@
    "t": 1798888265.0,
    "n": "the idf says it is conducting extensive strikes on iran s largest uranium enrichment facility in natanz the military says iran had been secretly rebuilding the facility and working to restore its enrichment capabilities",
    "fa": "🔄 به‌روزرسانی 🇮🇱❌🇮🇷 — ارتش اسرائیل اعلام کرد که در حال انجام حملات گسترده به بزرگترین تاسیسات غنی‌سازی اورانیوم ایران در نطنز است. ارتش می‌گوید ایران مخفیانه در حال بازسازی این تاسیسات و تلاش برای احیای توان غنی‌سازی خود بوده است."
+  },
+  {
+   "t": 1798888579.0,
+   "n": "us israeli airstrikes on iran have killed 97 people and injured 389 others as of 12 45 p m local time according to iranian health ministry spokesperson hossein kermanpour",
+   "fa": "🇺🇸🇮🇱❌🇮🇷 — به گفته حسین کرمان‌پور، سخنگوی وزارت بهداشت ایران، حملات هوایی آمریکا و اسرائیل به ایران تا ساعت ۱۲:۴۵ به وقت محلی، ۹۷ کشته و ۳۸۹ مجروح برجای گذاشته است."
+  },
+  {
+   "t": 1798888585.0,
+   "n": "al jazeera reports that a senior iranian figure was assassinated in an airstrike in the kadhimiya district of baghdad iraq",
+   "fa": "🇺🇸🇮🇱❌🇮🇶🇮🇷 — الجزیره گزارش داد که یک مقام ارشد ایرانی در حمله هوایی به منطقه کاظمین در بغداد ترور شده است."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 194
+  "requests": 196
  },
  "flip": 9412,
- "quote_n": 4979,
+ "quote_n": 4981,
  "feed": [
-  {
-   "t": 1798868652.0,
-   "tx": "🇮🇷❌🇮🇱 — آژیرهای هشدار به تل‌آویو رسیدند. بدون هشدار قبلی."
-  },
-  {
-   "t": 1798868762.0,
-   "tx": "⭕️نتبلاکس:\n\nاینترنت ایران مجددا قطع شده و دسترسی به ۲ درصد رسیده."
-  },
   {
    "t": 1798868771.0,
    "tx": "🇺🇸🇮🇱❌🇮🇷 — تصاویری از تخریب پل شهید کلانتری که ارومیه و تبریز را به هم متصل می‌کند، منتشر شده است."
@@ -2065,14 +2057,17 @@
   {
    "t": 1798888265.0,
    "tx": "🔄 به‌روزرسانی\n🇮🇱❌🇮🇷 — ارتش اسرائیل اعلام کرد که در حال انجام حملات گسترده به بزرگترین تاسیسات غنی‌سازی اورانیوم ایران در نطنز است.\n\nارتش می‌گوید ایران مخفیانه در حال بازسازی این تاسیسات و تلاش برای احیای توان غنی‌سازی خود بوده است."
+  },
+  {
+   "t": 1798888579.0,
+   "tx": "🇺🇸🇮🇱❌🇮🇷 — به گفته حسین کرمان‌پور، سخنگوی وزارت بهداشت ایران، حملات هوایی آمریکا و اسرائیل به ایران تا ساعت ۱۲:۴۵ به وقت محلی، ۹۷ کشته و ۳۸۹ مجروح برجای گذاشته است."
+  },
+  {
+   "t": 1798888585.0,
+   "tx": "🇺🇸🇮🇱❌🇮🇶🇮🇷 — الجزیره گزارش داد که یک مقام ارشد ایرانی در حمله هوایی به منطقه کاظمین در بغداد ترور شده است."
   }
  ],
  "signals": [
-  {
-   "t": 1798802139.4225273,
-   "s": 3,
-   "p": 30
-  },
   {
    "t": 1798803635.7406216,
    "s": 2,
@@ -5032,6 +5027,16 @@
    "t": 1798888534.951051,
    "s": 5,
    "p": 90
+  },
+  {
+   "t": 1798888843.738346,
+   "s": 5,
+   "p": 90
+  },
+  {
+   "t": 1798888847.2938316,
+   "s": 5,
+   "p": 80
   }
  ],
  "risk": {
