@@ -10,10 +10,10 @@
    "last_id": 140102
   },
   "TelNews_Magazine": {
-   "last_id": 107458
+   "last_id": 107459
   },
   "NE_WG": {
-   "last_id": 123750
+   "last_id": 123754
   }
  },
  "fails": {},
@@ -828,9 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/12/business/economy/imf-global-economic-outlook.html",
-    "https://www.nytimes.com/2026/10/13/world/middleeast/israel-october-7-attacks-elections.html",
-    "https://www.nytimes.com/2026/10/13/business/saudi-arabia-houthi-oil.html",
     "https://www.nytimes.com/2026/10/13/world/middleeast/saudi-arabia-yemen-houthis-aramco-threat.html",
     "https://www.nytimes.com/2026/10/14/science/electromagnetic-pulse-nuke-trump-officials.html",
     "https://www.nytimes.com/2026/10/14/world/middleeast/houthi-airport-attack-victims-saudi-arabia.html",
@@ -1227,7 +1224,10 @@
     "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
     "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html",
     "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
-    "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html"
+    "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
+    "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+    "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
+    "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest"
    ]
   },
   "Treasury": {
@@ -1358,26 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798871058.0,
-   "n": "صداوسیما رئیس جمهور ایران مسعود پزشکیان زنده است و به زودی بیانیه ای منتشر خواهد کرد",
-   "fa": "⭕️صداوسیما: رئیس‌جمهور ایران، مسعود پزشکیان، زنده است و به زودی بیانیه‌ای منتشر خواهد کرد."
-  },
-  {
-   "t": 1798909274.0,
-   "n": "israel braces for prolonged iran war but rules out regime change as military objective israel is preparing for a potentially prolonged military campaign against iran alongside the united states with an israeli military official saying friday that the offensive is designed to significantly weaken the islamic republic s military capabilities but that overthrowing the regime is not a military objecti",
-   "fa": "⭕️ آمادگی اسرائیل برای جنگ طولانی با ایران و رد تغییر رژیم به عنوان هدف نظامی به گزارش فاکس نیوز اسرائیل در حال آماده شدن برای یک کارزار نظامی بالقوه طولانی‌مدت علیه ایران در کنار ایالات متحده است، و یک مقام نظامی اسرائیل روز جمعه اعلام کرد که این تهاجم برای تضعیف چشمگیر قابلیت‌های نظامی جمهوری اسلامی طراحی شده است، اما سرنگونی رژیم یک هدف نظامی به شمار نمی‌رود. این تفکیک در شرایطی مطرح می‌شود که "
-  },
-  {
-   "t": 1798871282.0,
-   "n": "at least one iranian kamikaze uav struck a kurdistan democratic party of iran militia base in balisan erbil governorate a kdpi official tells the new region",
-   "fa": "🇮🇷❌🇮🇶 — یک مقام حزب دمکرات کردستان ایران به پایگاه خبری «د نیو ریجن» گفت که دست‌کم یک پهپاد انتحاری ایرانی به مقر این حزب در بالیسان واقع در استان اربیل اصابت کرده است."
-  },
-  {
-   "t": 1798871849.0,
-   "n": "blasts in yazd iran",
-   "fa": "🇺🇸🇮🇱❌🇮🇷 — وقوع انفجارهایی در یزد، ایران."
-  },
   {
    "t": 1798871990.0,
    "n": "رسانه های غربی آژیر هشدار در امارات به صدا درآمد",
@@ -1657,31 +1637,35 @@
    "t": 1798882771.0,
    "n": "تسنیم شایعه حمله زمینی از مرز سراوان صحت ندارد",
    "fa": "🚨تسنیم: شایعه حمله زمینی از مرز سراوان صحت ندارد"
+  },
+  {
+   "t": 1798854741.0,
+   "n": "kuwait says it is intercepting missile attacks from iran",
+   "fa": "🚨 کویت از رهگیری حملات موشکی منسوب به ایران خبر داد به گزارش نیویورک تایمز کویت اعلام کرده است که در حال رهگیری حملات موشکی از سوی ایران است."
+  },
+  {
+   "t": 1798883102.0,
+   "n": "what we know about the u s israeli strikes and iran s retaliation after a heavy u s israeli attack on iran tehran said it launched retaliatory strikes on american military targets in the region at least six countries reported incoming missile fire",
+   "fa": "🚨 جزئیاتی درباره حملات آمریکا و اسرائیل و تلافی جویانه ایران به گزارش نیویورک تایمز پس از یک حمله سنگین از سوی ایالات متحده و اسرائیل به ایران، تهران اعلام کرد که حملات تلافی‌جویانه‌ای را علیه اهداف نظامی آمریکا در منطقه آغاز کرده است. حداقل شش کشور گزارش دادند که آتش موشکی به سمت آن‌ها ورودی داشته است."
+  },
+  {
+   "t": 1798883164.0,
+   "n": "انفجارها در النخیب عراق در پی حمله آمریکا و اسرائیل",
+   "fa": "🚨انفجارها در النخیب عراق در پی حمله آمریکا و اسرائیل"
+  },
+  {
+   "t": 1798883172.0,
+   "n": "here s the latest",
+   "fa": "🚨 آخرین تحولات منطقه پس از حملات متقابل به گزارش نیویورک تایمز آخرین تحولات در این زمینه منتشر شده است."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 171
+  "requests": 174
  },
  "flip": 9403,
- "quote_n": 4956,
+ "quote_n": 4960,
  "feed": [
-  {
-   "t": 1798864726.0,
-   "tx": "🇺🇸🇮🇱❌🇮🇷 — در ۳۰ دقیقه گذشته، انفجارهایی در شهرهای زیر رخ داده است:\n\n- زنجان\n- آبادان\n- جنوب غربی تهران\n- خرمشهر"
-  },
-  {
-   "t": 1798864848.0,
-   "tx": "🇺🇸❌🇮🇷 — فرماندهی مرکزی ایالات متحده تصاویری از حملات آمریکا علیه پرتابگرهای موشکی نیمه‌تریلی مستقر در ایران را منتشر کرد."
-  },
-  {
-   "t": 1798864900.0,
-   "tx": "🇺🇸❌🇮🇷 — سنتکام دو بار امشب این عملیات حمله در مقیاس بزرگ را ازسرگیری عملیات خشم حماسی نامید، نه یک چارچوب جدید."
-  },
-  {
-   "t": 1798865146.0,
-   "tx": "📲قالیباف: نامحدود و با دقت به دشمنان ضربات ویرانگر وارد می‌کنیم"
-  },
   {
    "t": 1798865802.0,
    "tx": "🇮🇷❌🇨🇾 — کمی پیش، آژیرهای هشدار در قبرس به صدا درآمدند. یک انفجار در این جزیره شنیده شد."
@@ -2065,6 +2049,22 @@
   {
    "t": 1798882771.0,
    "tx": "🚨تسنیم: شایعه حمله زمینی از مرز سراوان صحت ندارد"
+  },
+  {
+   "t": 1798854741.0,
+   "tx": "🚨 کویت از رهگیری حملات موشکی منسوب به ایران خبر داد\n\nبه گزارش نیویورک تایمز کویت اعلام کرده است که در حال رهگیری حملات موشکی از سوی ایران است."
+  },
+  {
+   "t": 1798883102.0,
+   "tx": "🚨 جزئیاتی درباره حملات آمریکا و اسرائیل و تلافی جویانه ایران\n\nبه گزارش نیویورک تایمز پس از یک حمله سنگین از سوی ایالات متحده و اسرائیل به ایران، تهران اعلام کرد که حملات تلافی‌جویانه‌ای را علیه اهداف نظامی آمریکا در منطقه آغاز کرده است. حداقل شش کشور گزارش دادند که آتش موشکی به سمت آن‌ها ورودی داشته است."
+  },
+  {
+   "t": 1798883164.0,
+   "tx": "🚨انفجارها در النخیب عراق در پی حمله آمریکا و اسرائیل"
+  },
+  {
+   "t": 1798883172.0,
+   "tx": "🚨 آخرین تحولات منطقه پس از حملات متقابل\n\nبه گزارش نیویورک تایمز آخرین تحولات در این زمینه منتشر شده است."
   }
  ],
  "signals": [
@@ -4947,6 +4947,26 @@
    "t": 1798882830.4988205,
    "s": 4,
    "p": 30
+  },
+  {
+   "t": 1798883438.5027795,
+   "s": 5,
+   "p": 85
+  },
+  {
+   "t": 1798883441.8696866,
+   "s": 5,
+   "p": 90
+  },
+  {
+   "t": 1798883445.2530375,
+   "s": 5,
+   "p": 75
+  },
+  {
+   "t": 1798883448.6722143,
+   "s": 5,
+   "p": 80
   }
  ],
  "risk": {
