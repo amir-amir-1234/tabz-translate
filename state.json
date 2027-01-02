@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 114181
+   "last_id": 114182
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,13 +10,15 @@
    "last_id": 140130
   },
   "TelNews_Magazine": {
-   "last_id": 107526
+   "last_id": 107527
   },
   "NE_WG": {
    "last_id": 123779
   }
  },
- "fails": {},
+ "fails": {
+  "tabzlive/114183": 1
+ },
  "web": {
   "Fox News": {
    "seen": [
@@ -828,7 +830,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/16/world/middleeast/israel-mansour-abbas.html",
     "https://www.nytimes.com/2026/10/16/world/middleeast/saudi-arabia-houthi-attack-fii-events.html",
     "https://www.nytimes.com/2026/10/16/world/middleeast/israeli-settlers-washington-post-palestinians.html",
     "https://www.nytimes.com/2026/10/16/world/middleeast/oldest-shipwreck-amphora-turkey.html",
@@ -1227,7 +1228,8 @@
     "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
     "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say",
     "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
-    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html"
+    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html",
+    "https://www.nytimes.com/2027/01/02/world/middleeast/world-leaders-condemn-strikes-on-iran.html"
    ]
   },
   "Treasury": {
@@ -1358,21 +1360,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798896841.0,
-   "n": "مقامات قبرسی دستور تخلیه روستاهای نزدیک پایگاه هوایی انگلستان را دادند",
-   "fa": "⭕️مقامات قبرسی دستور تخلیه روستاهای نزدیک پایگاه هوایی انگلستان را دادند"
-  },
-  {
-   "t": 1798896811.0,
-   "n": "oil prices expected to jump when trading resumes after latest strikes since the start of the war iran has regularly attacked tankers in the persian gulf disrupting energy flows",
-   "fa": "🔴 پیش‌بینی افزایش قیمت نفت پس از حملات اخیر و اختلال در جریان انرژی به گزارش نیویورک تایمز از زمان آغاز جنگ، ایران به طور منظم به نفتکش‌ها در خلیج فارس حمله کرده و جریان انرژی را مختل ساخته است."
-  },
-  {
-   "t": 1798897299.0,
-   "n": "kuwaiti air defenses are active due to an iranian missile attack",
-   "fa": "🇰🇼🇮🇷⚡️ — پدافند هوایی کویت در پی یک حمله موشکی ایران فعال شد."
-  },
   {
    "t": 1798897425.0,
    "n": "iran s irgc says its ground forces shot down a mq 1 reconnaissance and combat drone over bandar abbas",
@@ -1657,27 +1644,30 @@
    "t": 1798903397.0,
    "n": "around two hours ago a projectile was intercepted in the southeastern kuwait metropolitan area exclusive media of the interception",
    "fa": "🇮🇷❌🇺🇸🇰🇼 — حدود دو ساعت پیش، یک پرتابه در منطقه کلان‌شهری جنوب شرقی کویت رهگیری شد. رسانه اختصاصی این رهگیری."
+  },
+  {
+   "t": 1798903528.0,
+   "n": "cia director john ratcliffe on iran for the past two months iran has been accelerating the development of chemical weapons filled warheads warheads that include deadly carfentanil for the stated purpose of targeting u s military forces as well as civilians in the region",
+   "fa": "🇺🇸❌🇮🇷 — جان راتکلیف، رئیس سیا، درباره ایران: در دو ماه گذشته، ایران سرعت توسعه کلاهک‌های جنگی پرشده از تسلیحات شیمیایی را افزایش داده است. کلاهک‌هایی که حاوی کارفنتانیل مرگبار با هدف اعلام‌شده حمله به نیروهای نظامی ایالات متحده و همچنین غیرنظامیان در منطقه هستند."
+  },
+  {
+   "t": 1798903589.0,
+   "n": "وضعیت عجیب پایگاه آمریکایی در اربیل برای مقابله با پهپادها",
+   "fa": "⭕️وضعیت عجیب پایگاه آمریکایی در اربیل برای مقابله با پهپادها"
+  },
+  {
+   "t": 1798903630.0,
+   "n": "world leaders condemn strikes on iran fearing wider conflict the latest round of u s and israeli led strikes and iranian counterattacks have raised concerns that the global economy will be disrupted",
+   "fa": "🔴 واکنش رهبران جهان به حملات متقابل میان ایران، آمریکا و اسرائیل و نگرانی از تبعات اقتصادی به گزارش نیویورک تایمز آخرین دور حملات به رهبری ایالات متحده و اسرائیل و همچنین حملات متقابل ایران، نگرانی‌هایی را در خصوص اختلال در اقتصاد جهانی برانگیخته است."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 268
+  "requests": 271
  },
- "flip": 9474,
- "quote_n": 5059,
+ "flip": 9477,
+ "quote_n": 5061,
  "feed": [
-  {
-   "t": 1798889555.0,
-   "tx": "🇺🇸❌🇮🇷 — تماشا کنید: سنتکام تصاویر بیشتری از حملات به سکوهای پرتاب موشک ایران منتشر کرد."
-  },
-  {
-   "t": 1798889626.0,
-   "tx": "⭕️صداوسیما: آغاز شلیک موج جدید موشک‌ها از ایران به سوی اسرائیل"
-  },
-  {
-   "t": 1798889661.0,
-   "tx": "🇺🇸🇮🇱❌🇮🇷 — آژانس بین‌المللی انرژی اتمی از سوی ایران مطلع شده است که مجتمع هسته‌ای اصفهان نیز بامداد امروز به وقت محلی هدف حملات هوایی و موشکی آمریکا و اسرائیل قرار گرفته است.\n\nمقامات ایرانی اعلام کردند که هیچ افزایشی در سطح تشعشعات خارج از سایت گزارش نشده است."
-  },
   {
    "t": 1798889755.0,
    "tx": "🇮🇷❌🇮🇱 — موشک‌های بالستیک ایران منطقه تل‌آویو در مرکز اسرائیل را هدف قرار داده‌اند."
@@ -2065,24 +2055,21 @@
   {
    "t": 1798903397.0,
    "tx": "🇮🇷❌🇺🇸🇰🇼 — حدود دو ساعت پیش، یک پرتابه در منطقه کلان‌شهری جنوب شرقی کویت رهگیری شد. رسانه اختصاصی این رهگیری."
+  },
+  {
+   "t": 1798903528.0,
+   "tx": "🇺🇸❌🇮🇷 — جان راتکلیف، رئیس سیا، درباره ایران:\nدر دو ماه گذشته، ایران سرعت توسعه کلاهک‌های جنگی پرشده از تسلیحات شیمیایی را افزایش داده است.\n\nکلاهک‌هایی که حاوی کارفنتانیل مرگبار با هدف اعلام‌شده حمله به نیروهای نظامی ایالات متحده و همچنین غیرنظامیان در منطقه هستند."
+  },
+  {
+   "t": 1798903589.0,
+   "tx": "⭕️وضعیت عجیب پایگاه آمریکایی در اربیل برای مقابله با پهپادها"
+  },
+  {
+   "t": 1798903630.0,
+   "tx": "🔴 واکنش رهبران جهان به حملات متقابل میان ایران، آمریکا و اسرائیل و نگرانی از تبعات اقتصادی\n\nبه گزارش نیویورک تایمز آخرین دور حملات به رهبری ایالات متحده و اسرائیل و همچنین حملات متقابل ایران، نگرانی‌هایی را در خصوص اختلال در اقتصاد جهانی برانگیخته است."
   }
  ],
  "signals": [
-  {
-   "t": 1798837304.8682995,
-   "s": 4,
-   "p": 50
-  },
-  {
-   "t": 1798837308.5199468,
-   "s": 4,
-   "p": 20
-  },
-  {
-   "t": 1798837313.4877293,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1798837317.3245413,
    "s": 5,
@@ -5082,6 +5069,21 @@
    "t": 1798903549.143198,
    "s": 4,
    "p": 60
+  },
+  {
+   "t": 1798903852.8202424,
+   "s": 4,
+   "p": 65
+  },
+  {
+   "t": 1798903863.1518078,
+   "s": 4,
+   "p": 40
+  },
+  {
+   "t": 1798903866.6378145,
+   "s": 3,
+   "p": 30
   }
  ],
  "risk": {
