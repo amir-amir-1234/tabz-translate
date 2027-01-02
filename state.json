@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 114006
+   "last_id": 114008
   },
   "khabarfouri": {
    "last_id": 569949
@@ -1359,16 +1359,6 @@
  },
  "recent": [
   {
-   "t": 1798858871.0,
-   "n": "new strikes on tehran",
-   "fa": "🇺🇸❌🇮🇷 — حملات جدید به تهران!"
-  },
-  {
-   "t": 1798859007.0,
-   "n": "iran s irgc aerospace force announces launching ballistic missiles and a large number of uavs towards palmachim ab israel ramat david ab israel a control radar at ali al salem ab kuwait and u s positions at king khalid base ksa i m not sure what the irgcaf is referring to with king khalid base",
-   "fa": "🇮🇷❌🇺🇸🇮🇱 — نیروی هوافضای سپاه پاسداران انقلاب اسلامی از شلیک موشک‌های بالستیک و «تعداد زیادی» پهپاد به سمت پایگاه هوایی پالماخیم در اسرائیل، پایگاه هوایی رمات دیوید در اسرائیل، یک رادار کنترلی در پایگاه هوایی علی السالم در کویت و مواضع ایالات متحده در «پایگاه ملک خالد» در عربستان سعودی خبر داد."
-  },
-  {
    "t": 1798859230.0,
    "n": "blasts in west tehran central tehran east tehran and karaj",
    "fa": "🇺🇸🇮🇱❌🇮🇷 — انفجارهایی در غرب تهران، مرکز تهران، شرق تهران و کرج."
@@ -1657,23 +1647,25 @@
    "t": 1798866026.0,
    "n": "iran s irgc announces that in nine hours from now oil tankers are prohibited from docking at any terminal in the persian gulf and gulf of oman and that any oil terminal violating this rule will be considered a legitimate target",
    "fa": "🇮🇷⚡️ — سپاه پاسداران ایران اعلام کرد که از ۹ ساعت دیگر، پهلوگیری نفت‌کش‌ها در هر گونه پایانه‌ای در تنگه هرمز و خلیج فارس و دریای عمان ممنوع است و هر پایانه نفتی که این قانون را نقض کند، هدف مشروعی در نظر گرفته خواهد شد."
+  },
+  {
+   "t": 1798866088.0,
+   "n": "iran s irgc announces infrastructure will be targeted if strikes against civilian infrastructure and prominent targets continue",
+   "fa": "🇮🇷⚡️ — سپاه پاسداران ایران اعلام کرد اگر حملات علیه زیرساخت‌های غیرنظامی و اهداف برجسته ادامه یابد، زیرساخت‌ها هدف قرار خواهند گرفت."
+  },
+  {
+   "t": 1798866168.0,
+   "n": "israel defense forces announces beginning a wave of strikes targeting iranian ballistic missiles and air defenses",
+   "fa": "🇮🇱❌🇮🇷 — ارتش اسرائیل آغاز موجی از حملات با هدف قراردادن موشک‌های بالستیک و پدافند هوایی ایران را اعلام کرد."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 100
+  "requests": 102
  },
  "flip": 9378,
- "quote_n": 4887,
+ "quote_n": 4889,
  "feed": [
-  {
-   "t": 1798854091.0,
-   "tx": "🇮🇱🇺🇸❌🇮🇶 — حملاتی علیه مواضع حشد الشعبی در بغداد و کربلا، عراق انجام شد."
-  },
-  {
-   "t": 1798854202.0,
-   "tx": "💢کارشناس: صداوسیما: کشور به فرد وابسته نیست!"
-  },
   {
    "t": 1798854235.0,
    "tx": "🇮🇷❌🇮🇱 — هشدار زودهنگام در مرکز اسرائیل."
@@ -2065,6 +2057,14 @@
   {
    "t": 1798866026.0,
    "tx": "🇮🇷⚡️ — سپاه پاسداران ایران اعلام کرد که از ۹ ساعت دیگر، پهلوگیری نفت‌کش‌ها در هر گونه پایانه‌ای در تنگه هرمز و خلیج فارس و دریای عمان ممنوع است و هر پایانه نفتی که این قانون را نقض کند، هدف مشروعی در نظر گرفته خواهد شد."
+  },
+  {
+   "t": 1798866088.0,
+   "tx": "🇮🇷⚡️ — سپاه پاسداران ایران اعلام کرد اگر حملات علیه زیرساخت‌های غیرنظامی و اهداف برجسته ادامه یابد، زیرساخت‌ها هدف قرار خواهند گرفت."
+  },
+  {
+   "t": 1798866168.0,
+   "tx": "🇮🇱❌🇮🇷 — ارتش اسرائیل آغاز موجی از حملات با هدف قراردادن موشک‌های بالستیک و پدافند هوایی ایران را اعلام کرد."
   }
  ],
  "signals": [
@@ -4577,6 +4577,16 @@
    "t": 1798866055.2551377,
    "s": 5,
    "p": 95
+  },
+  {
+   "t": 1798866333.1843793,
+   "s": 5,
+   "p": 85
+  },
+  {
+   "t": 1798866336.5777528,
+   "s": 5,
+   "p": 80
   }
  ],
  "risk": {
