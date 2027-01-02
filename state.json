@@ -1,19 +1,19 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 114148
+   "last_id": 114153
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 140122
+   "last_id": 140123
   },
   "TelNews_Magazine": {
-   "last_id": 107515
+   "last_id": 107518
   },
   "NE_WG": {
-   "last_id": 123770
+   "last_id": 123771
   }
  },
  "fails": {},
@@ -1359,21 +1359,6 @@
  },
  "recent": [
   {
-   "t": 1798890932.0,
-   "n": "iranian armed forces chief of staff and khatam al anbiya central headquarters commander major general abdollahi has vowed to launch intense and devastating attacks against u s and israeli targets and interests he says iran s military capabilities had been strengthened and noted iranian forces launched waves of missile and drone attacks within minutes of the latest strikes",
-   "fa": "🇮🇷❌🇮🇱🇺🇸 — سرلشکر عبداللهی، رئیس ستاد کل نیروهای مسلح و فرمانده قرارگاه مرکزی خاتم‌الانبیاء ایران، متعهد شد که «حملات شدید و ویرانگری» علیه اهداف و منافع ایالات متحده و اسرائیل آغاز کند. وی گفت که توانمندی‌های نظامی ایران تقویت شده و نیروهای ایرانی چند دقیقه پس از آخرین حملات، امواج حملات موشکی و پهپادی را آغاز کردند."
-  },
-  {
-   "t": 1798891032.0,
-   "n": "new iran s irgc says the u s has opened the door to attacks on oil refining and petrochemical infrastructure by striking several iranian petrochemical plants and refineries warning that a response is coming",
-   "fa": "🇮🇷❌🇺🇸 — جدید: سپاه پاسداران ایران اعلام کرد که ایالات متحده با حمله به چندین پالایشگاه و مجتمع پتروشیمی ایران، «درهای حملات به زیرساخت‌های پالایش نفت و پتروشیمی را گشوده است» و هشدار داد که «پاسخی در راه است»."
-  },
-  {
-   "t": 1798891122.0,
-   "n": "iran s national petrochemical company says u s israeli strikes hit parts of the abadan petrochemical complex and the karun bandar imam and razi petrochemical facilities in mahshahr projectiles struck sections of the facilities with firefighters working to contain the resulting fires the shazand petrochemical complex had also been targeted early this morning",
-   "fa": "🔄 به‌روزرسانی 🇮🇷🇺🇸🇮🇱⚡️ — شرکت ملی صنایع پتروشیمی ایران اعلام کرد حملات آمریکا و اسرائیل بخش‌هایی از مجتمع پتروشیمی آبادان و تاسیسات پتروشیمی کارون، بندر امام و رازی در ماهشهر را هدف قرار داده است. پرتابه‌ها به بخش‌هایی از این تاسیسات اصابت کرده و آتش‌نشانان در حال مهار آتش‌سوزی‌های ناشی از آن هستند. مجتمع پتروشیمی شازند نیز بامداد امروز هدف قرار گرفته بود."
-  },
-  {
    "t": 1798891320.0,
    "n": "u s israeli strikes on iran trigger mideast wide retaliation plus the u s prepares for a possible second round of strikes on cuba and a jetblue plane skids to a stop on its nose in fort lauderdale",
    "fa": "⭕️ حملات آمریکا و اسرائیل به ایران و واکنش‌های متقابل در خاورمیانه به گزارش وال‌استریت ژورنال حملات ایالات متحده و اسرائیل به ایران واکنش‌های تلافی‌جویانه‌ای را در سراسر خاورمیانه به راه انداخته است. علاوه بر این، ایالات متحده در حال آماده شدن برای دور دوم احتمالی حملات به کوبا است و یک هواپیمای شرکت جت‌بلو در فورت لادردیل روی بینی خود سر خورد و متوقف شد."
@@ -1657,27 +1642,30 @@
    "t": 1798900983.0,
    "n": "president trump on iran the iranians pursued plans to dispense aerosolized fentanyl over large population centers to kill and maim thousands and thousands",
    "fa": "🇺🇸❌🇮🇷 — دونالد ترامپ درباره ایران: ایرانی‌ها برنامه‌هایی را برای پخش کردن فنتانیل آئروسل‌شده بر فراز مراکز پرجمعیت به منظور کشتن و مجروح کردن هزاران و هزاران نفر دنبال کردند."
+  },
+  {
+   "t": 1798901134.0,
+   "n": "president trump on iran at the end of the day this is not about political calculation it s about protecting america and protecting big parts of the world the iran war is a little bit like men playing in women s sports everybody knows that what we re doing is right",
+   "fa": "🇺🇸❌🇮🇷 — رئیس‌جمهور ترامپ درباره ایران: در نهایت، موضوع محاسبه سیاسی نیست. موضوع حفاظت از آمریکا و بخش‌های بزرگی از جهان است. جنگ با ایران یک جورایی شبیه حضور مردها در مسابقات ورزشی زنان است. همه می‌دانند کاری که ما داریم انجام می‌دهیم درست است."
+  },
+  {
+   "t": 1798901337.0,
+   "n": "ترامپ تا زمانی که ماشین جنگی این رژیم به طور کامل خاموش نشود به نابودی و حملات علیه آنهه ادامه خواهیم داد",
+   "fa": "⭕️ترامپ: تا زمانی که ماشین جنگی این رژیم به طور کامل خاموش نشود؛ به نابودی و حملات علیه آنهه ادامه خواهیم داد"
+  },
+  {
+   "t": 1798901353.0,
+   "n": "president trump on iran it would have been very easy for me to let iran get a nuclear weapon let them start hitting different places with nuclear weapons let them hit a couple of our cities with a nuclear weapon",
+   "fa": "🇺🇸❌🇮🇷 — رئیس‌جمهور ترامپ درباره ایران: برای من خیلی آسان بود که بگذارم ایران به سلاح هسته‌ای دست پیدا کند. بگذارم آن‌ها با سلاح‌های هسته‌ای به مکان‌های مختلف حمله کنند. بگذارم آن‌ها با سلاح هسته‌ای به چند تا از شهرهای ما حمله کنند."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 255
+  "requests": 256
  },
- "flip": 9447,
- "quote_n": 5034,
+ "flip": 9450,
+ "quote_n": 5037,
  "feed": [
-  {
-   "t": 1798883172.0,
-   "tx": "🚨 آخرین تحولات منطقه پس از حملات متقابل\n\nبه گزارش نیویورک تایمز آخرین تحولات در این زمینه منتشر شده است."
-  },
-  {
-   "t": 1798883448.0,
-   "tx": "🇺🇸🇮🇱❌🇮🇷هم اکنون بندر عباس"
-  },
-  {
-   "t": 1798883618.0,
-   "tx": "🇮🇱⚡️ — اسرائیل وضعیت اضطراری گاز طبیعی اعلام کرد و وزارت انرژی این کشور گفت که به دنبال ارزیابی‌های امنیتی، فعالیت در چندین میدان گازی فراساحلی را به طور موقت به حالت تعلیق درآورده است."
-  },
   {
    "t": 1798883821.0,
    "tx": "⭕️پاکستان : آماده میانجیگری بین ایران و آمریکا هستیم."
@@ -2065,29 +2053,21 @@
   {
    "t": 1798900983.0,
    "tx": "🇺🇸❌🇮🇷 — دونالد ترامپ درباره ایران:\n\nایرانی‌ها برنامه‌هایی را برای پخش کردن فنتانیل آئروسل‌شده بر فراز مراکز پرجمعیت به منظور کشتن و مجروح کردن هزاران و هزاران نفر دنبال کردند."
+  },
+  {
+   "t": 1798901134.0,
+   "tx": "🇺🇸❌🇮🇷 — رئیس‌جمهور ترامپ درباره ایران:\nدر نهایت، موضوع محاسبه سیاسی نیست. موضوع حفاظت از آمریکا و بخش‌های بزرگی از جهان است.\n\nجنگ با ایران یک جورایی شبیه حضور مردها در مسابقات ورزشی زنان است.\n\nهمه می‌دانند کاری که ما داریم انجام می‌دهیم درست است."
+  },
+  {
+   "t": 1798901337.0,
+   "tx": "⭕️ترامپ: تا زمانی که ماشین جنگی این رژیم به طور کامل خاموش نشود؛ به نابودی و حملات علیه آنهه ادامه خواهیم داد"
+  },
+  {
+   "t": 1798901353.0,
+   "tx": "🇺🇸❌🇮🇷 — رئیس‌جمهور ترامپ درباره ایران:\nبرای من خیلی آسان بود که بگذارم ایران به سلاح هسته‌ای دست پیدا کند.\n\nبگذارم آن‌ها با سلاح‌های هسته‌ای به مکان‌های مختلف حمله کنند.\n\nبگذارم آن‌ها با سلاح هسته‌ای به چند تا از شهرهای ما حمله کنند."
   }
  ],
  "signals": [
-  {
-   "t": 1798827935.2694428,
-   "s": 5,
-   "p": 75
-  },
-  {
-   "t": 1798827939.5813367,
-   "s": 5,
-   "p": 80
-  },
-  {
-   "t": 1798828841.505244,
-   "s": 3,
-   "p": 30
-  },
-  {
-   "t": 1798829142.5662942,
-   "s": 4,
-   "p": 30
-  },
   {
    "t": 1798829147.5290322,
    "s": 5,
@@ -5087,6 +5067,21 @@
    "t": 1798901156.1939373,
    "s": 4,
    "p": 30
+  },
+  {
+   "t": 1798901439.9767866,
+   "s": 4,
+   "p": 30
+  },
+  {
+   "t": 1798901443.4503744,
+   "s": 5,
+   "p": 40
+  },
+  {
+   "t": 1798901446.8300328,
+   "s": 4,
+   "p": 35
   }
  ],
  "risk": {
