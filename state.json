@@ -1,19 +1,19 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113941
+   "last_id": 113943
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 140054
+   "last_id": 140056
   },
   "TelNews_Magazine": {
-   "last_id": 107415
+   "last_id": 107417
   },
   "NE_WG": {
-   "last_id": 123694
+   "last_id": 123696
   }
  },
  "fails": {},
@@ -828,7 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/04/world/middleeast/flydubai-israel-debate-pilot-security.html",
     "https://www.nytimes.com/2026/10/04/world/middleeast/houthis-oil-attack-saudi-arabia-yemen.html",
     "https://www.nytimes.com/2026/10/04/world/middleeast/flydubai-flight-who-were-pilots.html",
     "https://www.nytimes.com/2026/10/11/world/middleeast/wringing-hope-from-the-rubble-of-gaza.html",
@@ -1227,7 +1226,8 @@
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
     "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
-    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation"
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran"
    ]
   },
   "Treasury": {
@@ -1358,21 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798850820.0,
-   "n": "a source familiar with the matter tells cnn that iranian energy infrastructure is not being struck out of fears of escalation targets being struck include iran s alleged chemical biological weapons sites nuclear sites and missile uav sites including launchers and storage",
-   "fa": "🇺🇸🇮🇱🇮🇷⚡️ — یک منبع آگاه به سی‌ان‌ان گفت که به دلیل ترس از تشدید تنش‌ها، به زیرساخت‌های انرژی ایران حمله نمی‌شود. اهداف مورد حمله شامل تاسیسات ادعایی تسلیحات شیمیایی/بیولوژیکی، تاسیسات هسته‌ای و تاسیسات موشکی و پهپادی از جمله پرتابگرها و انبارها است."
-  },
-  {
-   "t": 1798850944.0,
-   "n": "چندین صدای انفجار سنگین در کرمانشاه",
-   "fa": "🚨چندین صدای انفجار سنگین در کرمانشاه"
-  },
-  {
-   "t": 1798851026.0,
-   "n": "اگر ترامپ جنگ با ایران را پایان نمی دهد ما باید آن را پایان دهیم عبدل ال سید سناتور دموکرات آمریکایی هنوز یک روز هم از سال ۲۰۲۷ نگذشته که ترامپ روبیو و هگزث دور دیگری از جنگی غیرقانونی و غیراخلاقی را در ایران به راه انداخته اند مردم آمریکا سال گذشته به صراحت نظر خود را اعلام کردند آن ها خواهان این جنگ نیستند آن ها می خواهند دولتشان بر مسائلی همچون قیمت سوخت هزینه های مواد غذایی و دسترسی به خدمات پ",
-   "fa": "‼️اگر ترامپ جنگ با ایران را پایان نمی‌دهد، ما باید آن را پایان دهیم عبدل ال‌سید، سناتور دموکرات آمریکایی: هنوز یک روز هم از سال ۲۰۲۷ نگذشته که ترامپ، روبیو و هگزث، دور دیگری از جنگی غیرقانونی و غیراخلاقی را در ایران به راه انداخته‌اند. مردم آمریکا سال گذشته به صراحت نظر خود را اعلام کردند: آن‌ها خواهان این جنگ نیستند. آن‌ها می‌خواهند دولتشان بر مسائلی همچون قیمت سوخت، هزینه‌های مواد غذایی و دسترسی"
-  },
   {
    "t": 1798851031.0,
    "n": "ستون های دود در شرق تهران به هوا برخاسته اند",
@@ -1657,27 +1642,30 @@
    "t": 1798854514.0,
    "n": "saudi ministry of defense announces four bms launched towards al kharj ksa were intercepted",
    "fa": "🇮🇷❌🇺🇸🇸🇦 — وزارت دفاع عربستان اعلام کرد که چهار موشک بالستیک شلیک شده به سمت الخرج در عربستان سعودی رهگیری شدند."
+  },
+  {
+   "t": 1798854661.0,
+   "n": "تصاویری از موشک های ایرانی در راه اسرائیل از جنوب لبنان",
+   "fa": "🚨تصاویری از موشک‌های ایرانی در راه اسرائیل از جنوب لبنان"
+  },
+  {
+   "t": 1798854748.0,
+   "n": "فاکس نیوز در حمله ی اولیه بیش از ۱۲ مقام ارشد ایرانی مرتبط با برنامه ی هسته ای هدف قرار گرفتند",
+   "fa": "⭕️فاکس‌نیوز: در حمله‌ی اولیه، بیش از ۱۲ مقام ارشد ایرانیِ مرتبط با برنامه‌ی هسته‌ای هدف قرار گرفتند"
+  },
+  {
+   "t": 1798854778.0,
+   "n": "local source to tabz 4 bm launches from kashan",
+   "fa": "🇮🇷❌🇺🇸🇮🇱 — گزارش منابع محلی به تبز: ۴ پرتاب موشک بالستیک از کاشان."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 51
+  "requests": 52
  },
  "flip": 9345,
- "quote_n": 4820,
+ "quote_n": 4822,
  "feed": [
-  {
-   "t": 1798848683.0,
-   "tx": "🚨🚨🚨یک انفجار وحشتناک در پایگاه شکاری اصفهان"
-  },
-  {
-   "t": 1798848692.0,
-   "tx": "⭕️فوری/ فعال شدن پدافند ها در دبی!"
-  },
-  {
-   "t": 1798848697.0,
-   "tx": "🇮🇷❌🇺🇸🇦🇪 — گزارش‌هایی از وقوع انفجار در دبی."
-  },
   {
    "t": 1798848923.0,
    "tx": "🇮🇱🇮🇷🚨سقوط موشک به طور مستقیم در تل‌آویو"
@@ -2065,6 +2053,18 @@
   {
    "t": 1798854514.0,
    "tx": "🇮🇷❌🇺🇸🇸🇦 — وزارت دفاع عربستان اعلام کرد که چهار موشک بالستیک شلیک شده به سمت الخرج در عربستان سعودی رهگیری شدند."
+  },
+  {
+   "t": 1798854661.0,
+   "tx": "🚨تصاویری از موشک‌های ایرانی در راه اسرائیل از جنوب لبنان"
+  },
+  {
+   "t": 1798854748.0,
+   "tx": "⭕️فاکس‌نیوز: در حمله‌ی اولیه، بیش از ۱۲ مقام ارشد ایرانیِ مرتبط با برنامه‌ی هسته‌ای هدف قرار گرفتند"
+  },
+  {
+   "t": 1798854778.0,
+   "tx": "🇮🇷❌🇺🇸🇮🇱 — گزارش منابع محلی به تبز: ۴ پرتاب موشک بالستیک از کاشان."
   }
  ],
  "signals": [
@@ -4117,6 +4117,21 @@
    "t": 1798854647.4640024,
    "s": 4,
    "p": 50
+  },
+  {
+   "t": 1798854933.157818,
+   "s": 5,
+   "p": 85
+  },
+  {
+   "t": 1798854936.5162675,
+   "s": 5,
+   "p": 85
+  },
+  {
+   "t": 1798854939.8649182,
+   "s": 5,
+   "p": 75
   }
  ],
  "risk": {
