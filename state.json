@@ -7,7 +7,7 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 140106
+   "last_id": 140107
   },
   "TelNews_Magazine": {
    "last_id": 107467
@@ -828,7 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/14/science/electromagnetic-pulse-nuke-trump-officials.html",
     "https://www.nytimes.com/2026/10/14/world/middleeast/houthi-airport-attack-victims-saudi-arabia.html",
     "https://www.nytimes.com/2026/10/14/business/saudi-houthi-hormuz-oil.html",
     "https://www.nytimes.com/2026/10/14/world/middleeast/turkey-erdogan-opposition-halk-tv.html",
@@ -1227,7 +1226,8 @@
     "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
     "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
     "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
-    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html"
+    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+    "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html"
    ]
   },
   "Treasury": {
@@ -1661,7 +1661,7 @@
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 181
+  "requests": 182
  },
  "flip": 9407,
  "quote_n": 4968,
