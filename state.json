@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 114129
+   "last_id": 114130
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,17 +10,16 @@
    "last_id": 140117
   },
   "TelNews_Magazine": {
-   "last_id": 107496
+   "last_id": 107497
   },
   "NE_WG": {
-   "last_id": 123764
+   "last_id": 123765
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/netanyahu-alleges-fraud-arab-parties-score-record-gains-emerge-potential-kingmakers",
     "https://www.foxnews.com/world/netanyahu-bloc-falls-short-arab-vote-surges-qatar-election-interference-allegations-emerge",
     "https://www.foxnews.com/world/asra-nomani-106-far-left-groups-red-green-alliance-target-global-ports",
     "https://www.foxnews.com/world/houthis-hold-37-un-food-workers-trump-backed-wfp-chief-inherits-humanitarian-crises-across-globe",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
     "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
     "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
-    "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective"
+    "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+    "https://www.foxnews.com/world/rescuers-brave-freezing-cold-third-day-searching-after-kashmir-avalanches-kill-72"
    ]
   },
   "WSJ": {
@@ -828,7 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/14/technology/openai-engineer-hidden-device-saudi-government.html",
     "https://www.nytimes.com/2026/10/15/world/middleeast/saudi-arabia-defense-houthi-attacks-yemen.html",
     "https://www.nytimes.com/2026/10/15/world/middleeast/yemen-strike-aden-palace.html",
     "https://www.nytimes.com/2026/10/16/world/middleeast/israel-mansour-abbas.html",
@@ -1227,7 +1226,8 @@
     "https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html",
     "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
     "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
-    "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan"
+    "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+    "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say"
    ]
   },
   "Treasury": {
@@ -1358,21 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798885427.0,
-   "n": "وزارت خارجه طالبان آمریکا و ایران رو به کاهش تنش ها دعوت کرد",
-   "fa": "⭕️وزارت خارجه طالبان، آمریکا و ایران رو به کاهش تنش ها دعوت کرد"
-  },
-  {
-   "t": 1798885868.0,
-   "n": "پرواز پهپاد انتحاری شاهد ایرانی در حومه دیرالزور به سمت اسرائیل",
-   "fa": "🇮🇷❌🇮🇱 پرواز پهپاد انتحاری شاهد ایرانی در حومه دیرالزور به سمت اسرائیل"
-  },
-  {
-   "t": 1798885871.0,
-   "n": "سردار رادان هم بیانیه داد که نشون میده ترور نشده و زندست",
-   "fa": "⭕️سردار رادان هم بیانیه داد که نشون میده ترور نشده و زندست"
-  },
   {
    "t": 1798886109.0,
    "n": "نت بلاکس محدودیت اینترنت تو ایران بیشتر شد و فقط ۲ درصد مردم به اینترنت بین الملل دسترسی دارن",
@@ -1657,27 +1642,30 @@
    "t": 1798896019.0,
    "n": "شلیک موشک از ایران",
    "fa": "🇮🇷〰️شلیک موشک از ایران"
+  },
+  {
+   "t": 1798895928.0,
+   "n": "attacked again iran is likely to escalate not back down experts say iran s leaders hope to make the conflict so painful for everyone that the u s and israel would not do this again one analyst said",
+   "fa": "⭕️ کارشناسان: ایران پس از حملات اخیر به جای عقب‌نشینی احتمالا تنش‌زایی خواهد کرد به گزارش نیویورک تایمز، رهبران ایران امیدوارند که مناقشه را «برای همه چنان دردناک کنند که ایالات متحده و اسرائیل دیگر این کار را تکرار نکنند.» این مطلب را یک تحلیلگر بیان کرده است."
+  },
+  {
+   "t": 1798896136.0,
+   "n": "سپاه پتروشیمی الجبیل عربستان پالایشگاه الرویس امارات و پالایشگاه رأس التنوره عربستان رو زدیم",
+   "fa": "🔄 به‌روزرسانی ⭕️سپاه: پتروشیمی الجبیل عربستان، پالایشگاه الرویس امارات و پالایشگاه رأس‌التنوره عربستان رو زدیم"
+  },
+  {
+   "t": 1798896257.0,
+   "n": "iranian foreign minister abbas araghchi tells cnn that he has not been in contact with supreme leader mojtaba khamenei but remains confident that he is fine he said khamenei was not killed noting that several mid level iranian officials have been killed",
+   "fa": "🇮🇷🇺🇸🇮🇱⚡️ — عباس عراقچی، وزیر امور خارجه ایران، در گفتگو با سی‌ان‌ان اعلام کرد که با مجتبی خامنه‌ای، رهبر جمهوری اسلامی، در تماس نبوده اما اطمینان دارد که او «خوب» است. وی گفت خامنه‌ای «کشته نشده است» و خاطرنشان کرد که چند مقام رده‌میانی ایران کشته شده‌اند."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 228
+  "requests": 230
  },
- "flip": 9425,
- "quote_n": 5009,
+ "flip": 9426,
+ "quote_n": 5012,
  "feed": [
-  {
-   "t": 1798877700.0,
-   "tx": "🔄 به‌روزرسانی\n‼️‼️تصویر پخش زنده بمباران کربلا به دست اسرائیل و آمریکا و زخمی شدن خبرنگار شبکه العهد"
-  },
-  {
-   "t": 1798877716.0,
-   "tx": "‼️صداوسیما: نفس قاسمی شهید یک ساله حمله بامداد امروز دشمن آمریکایی-صهیونی به منطقه مسکونی در بندرعباس"
-  },
-  {
-   "t": 1798877858.0,
-   "tx": "‼️پتروشیمی و نیروگاه شازند اراک مورد حمله قرار گرفت"
-  },
   {
    "t": 1798877896.0,
    "tx": "‼️بلومبرگ: آمریکا پشتیبانی امنیتی از کشتی‌هایی را که از تنگه هرمز عبور می‌کنند، به حالت تعلیق درآورده است. هنوز جزئیاتی درباره زمان ازسرگیری این خدمات ارائه نشده است."
@@ -2065,19 +2053,21 @@
   {
    "t": 1798896019.0,
    "tx": "🇮🇷〰️شلیک موشک از ایران"
+  },
+  {
+   "t": 1798895928.0,
+   "tx": "⭕️ کارشناسان: ایران پس از حملات اخیر به جای عقب‌نشینی احتمالا تنش‌زایی خواهد کرد\n\nبه گزارش نیویورک تایمز، رهبران ایران امیدوارند که مناقشه را «برای همه چنان دردناک کنند که ایالات متحده و اسرائیل دیگر این کار را تکرار نکنند.» این مطلب را یک تحلیلگر بیان کرده است."
+  },
+  {
+   "t": 1798896136.0,
+   "tx": "🔄 به‌روزرسانی\n⭕️سپاه:\n\nپتروشیمی الجبیل عربستان، پالایشگاه الرویس امارات و پالایشگاه رأس‌التنوره عربستان رو زدیم"
+  },
+  {
+   "t": 1798896257.0,
+   "tx": "🇮🇷🇺🇸🇮🇱⚡️ — عباس عراقچی، وزیر امور خارجه ایران، در گفتگو با سی‌ان‌ان اعلام کرد که با مجتبی خامنه‌ای، رهبر جمهوری اسلامی، در تماس نبوده اما اطمینان دارد که او «خوب» است. وی گفت خامنه‌ای «کشته نشده است» و خاطرنشان کرد که چند مقام رده‌میانی ایران کشته شده‌اند."
   }
  ],
  "signals": [
-  {
-   "t": 1798816239.5297804,
-   "s": 4,
-   "p": 30
-  },
-  {
-   "t": 1798816836.3280113,
-   "s": 4,
-   "p": 45
-  },
   {
    "t": 1798817450.1645849,
    "s": 4,
@@ -5076,6 +5066,21 @@
   {
    "t": 1798896046.5573072,
    "s": 5,
+   "p": 50
+  },
+  {
+   "t": 1798896359.7078023,
+   "s": 4,
+   "p": 60
+  },
+  {
+   "t": 1798896363.3568301,
+   "s": 5,
+   "p": 90
+  },
+  {
+   "t": 1798896366.9302423,
+   "s": 4,
    "p": 50
   }
  ],
