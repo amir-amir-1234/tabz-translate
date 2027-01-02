@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 114004
+   "last_id": 114006
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,7 +10,7 @@
    "last_id": 140080
   },
   "TelNews_Magazine": {
-   "last_id": 107437
+   "last_id": 107438
   },
   "NE_WG": {
    "last_id": 123721
@@ -1359,16 +1359,6 @@
  },
  "recent": [
   {
-   "t": 1798858488.0,
-   "n": "asra nomani pro cuba protest groups pivot to iran nine minutes after word of new air strikes just nine minutes after president donald trump announced at 6 17 p m est that the u s had launched new military strikes against the islamic republic of iran the pro communist protest network pivoted from hands off cuba to hands off iran at 6 26 p m the freedom road socialist organization an openly communis",
-   "fa": "🔴 واکنش سریع شبکه‌های اعتراض حامی کوبا و تغییر تمرکز به ایران پس از حملات هوایی آمریکا به گزارش فاکس نیوز دقیقاً نه دقیقه پس از آنکه دونالد ترامپ در ساعت ۶:۱۷ عصر به وقت شرقی اعلام کرد ایالات متحده حملات نظامی جدیدی را علیه جمهوری اسلامی ایران آغاز کرده است، شبکه اعتراض پروکمنیست از شعار «دست از کوبا بردارید!» به شعار «دست از ایران بردارید!» تغییر مسیر داد. در ساعت ۶:۲۶ عصر، سازمان سوسیالیستی جاده"
-  },
-  {
-   "t": 1798858856.0,
-   "n": "iran unleashes ballistic missile waves under khamenei war plan we decide when it ends not you iran launched a wave of ballistic missiles and drones against u s and israeli targets across the middle east late friday under a pre approved war plan called operation fath al mubin escalating a wider regional conflict following renewed joint u s israeli airstrikes inside iran a u s official also told fox",
-   "fa": "🚨 حمله موشکی و پهپادی ایران به اهداف آمریکایی و اسرائیلی در منطقه تحت طرح «فتح المبین» به گزارش فاکس نیوز ایران اواخر روز جمعه موجی از موشک‌های بالستیک و پهپادها را علیه اهداف ایالات متحده و اسرائیل در سراسر خاورمیانه تحت یک طرح جنگی از پیش تأیید شده به نام «عملیات فتح المبین» پرتاب کرد که باعث تشدید یک درگیری منطقه‌ای وسیع‌تر به دنبال حملات هوایی مشترک جدید ایالات متحده و اسرائیل در داخل ایران شد"
-  },
-  {
    "t": 1798858871.0,
    "n": "new strikes on tehran",
    "fa": "🇺🇸❌🇮🇷 — حملات جدید به تهران!"
@@ -1657,23 +1647,25 @@
    "t": 1798865146.0,
    "n": "قالیباف نامحدود و با دقت به دشمنان ضربات ویرانگر وارد می کنیم",
    "fa": "📲قالیباف: نامحدود و با دقت به دشمنان ضربات ویرانگر وارد می‌کنیم"
+  },
+  {
+   "t": 1798865802.0,
+   "n": "a little bit ago alerts were issued in cyprus a blast was heard on the island",
+   "fa": "🇮🇷❌🇨🇾 — کمی پیش، آژیرهای هشدار در قبرس به صدا درآمدند. یک انفجار در این جزیره شنیده شد."
+  },
+  {
+   "t": 1798866026.0,
+   "n": "iran s irgc announces that in nine hours from now oil tankers are prohibited from docking at any terminal in the persian gulf and gulf of oman and that any oil terminal violating this rule will be considered a legitimate target",
+   "fa": "🇮🇷⚡️ — سپاه پاسداران ایران اعلام کرد که از ۹ ساعت دیگر، پهلوگیری نفت‌کش‌ها در هر گونه پایانه‌ای در تنگه هرمز و خلیج فارس و دریای عمان ممنوع است و هر پایانه نفتی که این قانون را نقض کند، هدف مشروعی در نظر گرفته خواهد شد."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 99
+  "requests": 100
  },
  "flip": 9378,
- "quote_n": 4885,
+ "quote_n": 4887,
  "feed": [
-  {
-   "t": 1798854052.0,
-   "tx": "⭕️ ابراز نگرانی ارشد دموکرات کمیته اطلاعات مجلس نمایندگان درباره تشدید تنش‌ها\n\nبه گزارش نیویورک تایمز ارشدترین عضو دموکرات در کمیته اطلاعات مجلس نمایندگان نگرانی خود را درباره تشدید تنش‌ها ابراز کرد."
-  },
-  {
-   "t": 1798854057.0,
-   "tx": "🔴 4 انفجار قوی در کویت، صدای انفجار ها در عراق نیز شنیده شد"
-  },
   {
    "t": 1798854091.0,
    "tx": "🇮🇱🇺🇸❌🇮🇶 — حملاتی علیه مواضع حشد الشعبی در بغداد و کربلا، عراق انجام شد."
@@ -2065,6 +2057,14 @@
   {
    "t": 1798865146.0,
    "tx": "📲قالیباف: نامحدود و با دقت به دشمنان ضربات ویرانگر وارد می‌کنیم"
+  },
+  {
+   "t": 1798865802.0,
+   "tx": "🇮🇷❌🇨🇾 — کمی پیش، آژیرهای هشدار در قبرس به صدا درآمدند. یک انفجار در این جزیره شنیده شد."
+  },
+  {
+   "t": 1798866026.0,
+   "tx": "🇮🇷⚡️ — سپاه پاسداران ایران اعلام کرد که از ۹ ساعت دیگر، پهلوگیری نفت‌کش‌ها در هر گونه پایانه‌ای در تنگه هرمز و خلیج فارس و دریای عمان ممنوع است و هر پایانه نفتی که این قانون را نقض کند، هدف مشروعی در نظر گرفته خواهد شد."
   }
  ],
  "signals": [
@@ -4567,6 +4567,16 @@
    "t": 1798865434.705473,
    "s": 4,
    "p": 60
+  },
+  {
+   "t": 1798866051.8191202,
+   "s": 5,
+   "p": 90
+  },
+  {
+   "t": 1798866055.2551377,
+   "s": 5,
+   "p": 95
   }
  ],
  "risk": {
