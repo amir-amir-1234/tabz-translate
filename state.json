@@ -7,13 +7,13 @@
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 140093
+   "last_id": 140094
   },
   "TelNews_Magazine": {
    "last_id": 107448
   },
   "NE_WG": {
-   "last_id": 123739
+   "last_id": 123740
   }
  },
  "fails": {},
@@ -828,7 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/12/world/middleeast/iran-houthis-saudi-arabia-mediate.html",
     "https://www.nytimes.com/2026/10/12/world/middleeast/iran-houthis-saudi-arabia.html",
     "https://www.nytimes.com/2026/10/12/business/economy/imf-global-economic-outlook.html",
     "https://www.nytimes.com/2026/10/13/world/middleeast/israel-october-7-attacks-elections.html",
@@ -1227,7 +1226,8 @@
     "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
     "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
     "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
-    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html"
+    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html",
+    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html"
    ]
   },
   "Treasury": {
@@ -1358,16 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798864900.0,
-   "n": "twice tonight u s central command has called this large scale strike operation the resumption of operation epic fury instead of a new framework",
-   "fa": "🇺🇸❌🇮🇷 — سنتکام دو بار امشب این عملیات حمله در مقیاس بزرگ را ازسرگیری عملیات خشم حماسی نامید، نه یک چارچوب جدید."
-  },
-  {
-   "t": 1798865146.0,
-   "n": "قالیباف نامحدود و با دقت به دشمنان ضربات ویرانگر وارد می کنیم",
-   "fa": "📲قالیباف: نامحدود و با دقت به دشمنان ضربات ویرانگر وارد می‌کنیم"
-  },
   {
    "t": 1798865802.0,
    "n": "a little bit ago alerts were issued in cyprus a blast was heard on the island",
@@ -1657,23 +1647,25 @@
    "t": 1798874394.0,
    "n": "خبرنگار الحدث کابینه اسرائیل اعلام کرده است که حملات به ایران برای چند روز ادامه خواهد داشت",
    "fa": "‼️‼️ خبرنگار الحدث: کابینه اسرائیل اعلام کرده است که حملات به ایران برای چند روز ادامه خواهد داشت"
+  },
+  {
+   "t": 1798874759.0,
+   "n": "what to know about moab the massive bomb trump says the u s dropped on iran the nearly 22 000 pound weapon which president trump said was dropped on an iranian island in the latest attacks is the most powerful nonnuclear weapon in the american arsenal",
+   "fa": "🚨 بررسی ویژگی‌های بمب سنگین موسوم به مادر همه بمب‌ها در پی اظهارات ترامپ به گزارش نیویورک تایمز این تسلیحات که وزن آن نزدیک به ۲۲۰۰۰ پوند است و رئیس‌جمهور ترامپ اعلام کرد در جریان حملات اخیر بر روی یک جزیره ایرانی فرود آمده، قوی‌ترین سلاح غیرهسته‌ای در ارتش ایالات متحده به شمار می‌رود."
+  },
+  {
+   "t": 1798874971.0,
+   "n": "اسرائیل در پی شناسایی شلیک موشک هایی از ایران آژیرهای هشدار در بیش از ۴۰۰ نقطه در قدس تل آویو و منطقه نقب به صدا درآمدند",
+   "fa": "‼️‼️اسرائیل: در پی شناسایی شلیک موشک‌هایی از ایران، آژیرهای هشدار در بیش از ۴۰۰ نقطه در قدس، تل‌آویو و منطقه نقب به صدا درآمدند"
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 138
+  "requests": 140
  },
  "flip": 9394,
- "quote_n": 4929,
+ "quote_n": 4931,
  "feed": [
-  {
-   "t": 1798861180.0,
-   "tx": "‼️‼️ وضعیت متروی تل آویو و پناه گرفتن اسرائیلی ها"
-  },
-  {
-   "t": 1798861208.0,
-   "tx": "🔴منابع عبری از قطع برق مناطقی از شرق و شمال شرق تل‌آویو در اثر حملات موشکی ایران خبر دادند"
-  },
   {
    "t": 1798861353.0,
    "tx": "🇮🇱❌🇮🇷 — تماشا کنید: ارتش اسرائیل تصاویری از یک حمله هوایی به ایران را منتشر کرد.\n\nارتش اسرائیل اعلام کرد تاسیسات پرتاب، انبارهای تسلیحات و سامانه‌های پدافند هوایی از جمله اهداف بوده‌اند."
@@ -2065,6 +2057,14 @@
   {
    "t": 1798874394.0,
    "tx": "‼️‼️ خبرنگار الحدث: کابینه اسرائیل اعلام کرده است که حملات به ایران برای چند روز ادامه خواهد داشت"
+  },
+  {
+   "t": 1798874759.0,
+   "tx": "🚨 بررسی ویژگی‌های بمب سنگین موسوم به مادر همه بمب‌ها در پی اظهارات ترامپ\n\nبه گزارش نیویورک تایمز این تسلیحات که وزن آن نزدیک به ۲۲۰۰۰ پوند است و رئیس‌جمهور ترامپ اعلام کرد در جریان حملات اخیر بر روی یک جزیره ایرانی فرود آمده، قوی‌ترین سلاح غیرهسته‌ای در ارتش ایالات متحده به شمار می‌رود."
+  },
+  {
+   "t": 1798874971.0,
+   "tx": "‼️‼️اسرائیل: در پی شناسایی شلیک موشک‌هایی از ایران، آژیرهای هشدار در بیش از ۴۰۰ نقطه در قدس، تل‌آویو و منطقه نقب به صدا درآمدند"
   }
  ],
  "signals": [
@@ -4812,6 +4812,16 @@
    "t": 1798874438.1463487,
    "s": 5,
    "p": 70
+  },
+  {
+   "t": 1798875046.3546576,
+   "s": 5,
+   "p": 90
+  },
+  {
+   "t": 1798875049.8585334,
+   "s": 5,
+   "p": 85
   }
  ],
  "risk": {
