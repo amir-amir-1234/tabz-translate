@@ -828,7 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/13/world/middleeast/saudi-arabia-yemen-houthis-aramco-threat.html",
     "https://www.nytimes.com/2026/10/14/science/electromagnetic-pulse-nuke-trump-officials.html",
     "https://www.nytimes.com/2026/10/14/world/middleeast/houthi-airport-attack-victims-saudi-arabia.html",
     "https://www.nytimes.com/2026/10/14/business/saudi-houthi-hormuz-oil.html",
@@ -1227,7 +1226,8 @@
     "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
     "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
     "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
-    "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest"
+    "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
+    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html"
    ]
   },
   "Treasury": {
@@ -1661,7 +1661,7 @@
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 178
+  "requests": 179
  },
  "flip": 9405,
  "quote_n": 4963,
