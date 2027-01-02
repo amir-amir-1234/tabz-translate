@@ -828,7 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/14/world/middleeast/houthi-airport-attack-victims-saudi-arabia.html",
     "https://www.nytimes.com/2026/10/14/business/saudi-houthi-hormuz-oil.html",
     "https://www.nytimes.com/2026/10/14/world/middleeast/turkey-erdogan-opposition-halk-tv.html",
     "https://www.nytimes.com/2026/10/14/business/energy-environment/trump-russia-diesel-prices.html",
@@ -1227,7 +1226,8 @@
     "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
     "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
     "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-    "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html"
+    "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+    "https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html"
    ]
   },
   "Treasury": {
@@ -1358,11 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798874971.0,
-   "n": "اسرائیل در پی شناسایی شلیک موشک هایی از ایران آژیرهای هشدار در بیش از ۴۰۰ نقطه در قدس تل آویو و منطقه نقب به صدا درآمدند",
-   "fa": "‼️‼️اسرائیل: در پی شناسایی شلیک موشک‌هایی از ایران، آژیرهای هشدار در بیش از ۴۰۰ نقطه در قدس، تل‌آویو و منطقه نقب به صدا درآمدند"
-  },
   {
    "t": 1798875393.0,
    "n": "حشد الشعبی ۲۰ نفر از اعضای این بسیج مردمی در حملات بامداد امروز شهید یا مجروح شدند",
@@ -1657,19 +1652,20 @@
    "t": 1798887152.0,
    "n": "بحرین",
    "fa": "🇮🇷❌🇧🇭بحرین"
+  },
+  {
+   "t": 1798887463.0,
+   "n": "gulf states are under fire again despite efforts to win over trump america s arab allies spent months urging president trump not to attack iran again only to find themselves bearing the brunt of iranian retaliatory strikes",
+   "fa": "🔴 قرار گرفتن کشورهای عربی حوزه خلیج فارس زیر آتش حملات انتقام‌جویانه ایران به گزارش نیویورک تایمز متحدان عرب ایالات متحده ماه‌ها تلاش کردند تا رئیس‌جمهور ترامپ را ترغیب کنند که بار دیگر ایران را مورد حمله قرار ندهد، اما در نهایت خود را در خط مقدم تحمل ضربات حملات انتقام‌جویانه ایران یافتند."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 188
+  "requests": 190
  },
- "flip": 9410,
- "quote_n": 4974,
+ "flip": 9411,
+ "quote_n": 4975,
  "feed": [
-  {
-   "t": 1798868282.0,
-   "tx": "🔴سایت هسته‌ای فردو هدف حمله قرار گرفت، خطر آلودگی پرتوی مردم را تهدید نمی‌کند/ دیده بان ایران"
-  },
   {
    "t": 1798868288.0,
    "tx": "🇮🇷❌🇺🇸🇮🇶 — وقوع انفجار در اربیل."
@@ -2065,6 +2061,10 @@
   {
    "t": 1798887152.0,
    "tx": "🇮🇷❌🇧🇭بحرین"
+  },
+  {
+   "t": 1798887463.0,
+   "tx": "🔴 قرار گرفتن کشورهای عربی حوزه خلیج فارس زیر آتش حملات انتقام‌جویانه ایران\n\nبه گزارش نیویورک تایمز متحدان عرب ایالات متحده ماه‌ها تلاش کردند تا رئیس‌جمهور ترامپ را ترغیب کنند که بار دیگر ایران را مورد حمله قرار ندهد، اما در نهایت خود را در خط مقدم تحمل ضربات حملات انتقام‌جویانه ایران یافتند."
   }
  ],
  "signals": [
@@ -5022,6 +5022,11 @@
    "t": 1798887352.0164855,
    "s": 4,
    "p": 70
+  },
+  {
+   "t": 1798887651.472404,
+   "s": 4,
+   "p": 60
   }
  ],
  "risk": {
