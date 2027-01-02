@@ -1,19 +1,19 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113920
+   "last_id": 113921
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 140030
+   "last_id": 140032
   },
   "TelNews_Magazine": {
-   "last_id": 107390
+   "last_id": 107392
   },
   "NE_WG": {
-   "last_id": 123669
+   "last_id": 123670
   }
  },
  "fails": {},
@@ -828,7 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/10/world/middleeast/riyadh-airport-attack-energy-congress.html",
     "https://www.nytimes.com/2026/10/10/world/middleeast/palestinian-authority-elections-abbas.html",
     "https://www.nytimes.com/2026/10/09/us/politics/trump-russia-diesel-putin.html",
     "https://www.nytimes.com/2026/10/09/world/middleeast/flydubai-pilot-attack.html",
@@ -1223,7 +1222,12 @@
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-in-dubai",
-    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump"
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+    "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+    "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport"
    ]
   },
   "Treasury": {
@@ -1354,31 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798847278.0,
-   "n": "صداوسیما دور جدید پاسخ موشکی ایران آغاز شد",
-   "fa": "‼️‼️‼️صداوسیما: دور جدید پاسخ موشکی ایران آغاز شد"
-  },
-  {
-   "t": 1798847309.0,
-   "n": "فوری طبق گزارشات سفارت آمریکا در بغداد مورد حمله قرار گرفته",
-   "fa": "⭕️فوری/ طبق گزارشات سفارت آمریکا در بغداد مورد حمله قرار گرفته"
-  },
-  {
-   "t": 1798847354.0,
-   "n": "انفجار های مجدد و مهیب در قم",
-   "fa": "🚨انفجار های مجدد و مهیب در قم"
-  },
-  {
-   "t": 1798847446.0,
-   "n": "us officials confirm to cbs news that b 1 bombers f 35 fighter jets and ea 18g growler electronic warfare aircraft participated in strikes on iran the us conducted suppression of enemy air defenses sead operations ahead of the strikes targeting command and control nodes and radar systems",
-   "fa": "🔄 به‌روزرسانی 🇺🇸🇮🇱❌🇮🇷 — مقامات آمریکایی به شبکه سی‌بی‌اس تایید کردند که بمب‌افکن‌های B-1، جنگنده‌های F-35 و هواپیماهای جنگ الکترونیک EA-18G در حملات به ایران مشارکت داشته‌اند. ایالات متحده پیش از حملات، عملیات سرکوب پدافند هوایی دشمن (SEAD) را انجام داده و گره‌های فرماندهی و کنترل و سیستم‌های راداری را هدف قرار داده است."
-  },
-  {
-   "t": 1798847550.0,
-   "n": "video shows the aftermath of blasts in mashhad",
-   "fa": "⭕️ انتشار ویدیویی از پسامد انفجارها در مشهد به گزارش نیویورک تایمز ویدیو پسامد انفجارها در مشهد را نشان می‌دهد."
-  },
   {
    "t": 1798847607.0,
    "n": "received message three minutes ago regarding a blast in shiraz",
@@ -1653,35 +1632,40 @@
    "t": 1798850403.0,
    "n": "مقر حشدالشعبی در بغداد هدف حملات آمریکا اسرائیل قرار گرفت",
    "fa": "🚨مقر حشدالشعبی در بغداد هدف حملات آمریکا-اسرائیل قرار گرفت."
+  },
+  {
+   "t": 1798850195.0,
+   "n": "iran s military says it has launched a crushing response",
+   "fa": "🔄 به‌روزرسانی 🚨 ارتش ایران از آغاز یک پاسخ کوبنده خبر داد به گزارش نیویورک تایمز ارتش ایران اعلام کرد که یک پاسخ کوبنده را به اجرا گذاشته است."
+  },
+  {
+   "t": 1798850525.0,
+   "n": "hours ago the de facto saudi leader tried to stop trump from resuming major strikes",
+   "fa": "🔴 تلاش رهبر دفاکتوی عربستان برای متوقف کردن حملات ترامپ به گزارش نیویورک تایمز ساعت‌ها پیش رهبر دفاکتوی عربستان سعودی تلاش کرد تا ترامپ را از سرگیری حملات گسترده بازدارد."
+  },
+  {
+   "t": 1798850527.0,
+   "n": "فوری آیزنکوت عملیات مشترک آمریکا و اسرائیل می تواند طولانی باشد",
+   "fa": "🚨فوری/آیزنکوت: عملیات مشترک آمریکا و اسرائیل می‌تواند طولانی باشد"
+  },
+  {
+   "t": 1798850575.0,
+   "n": "iran s supreme national security council has issued a statement announcing the islamic republic of iran armed forces will launch a trans regional war against the united states and that plans have been made beforehand to ensure governance is not disrupted by israeli american strikes",
+   "fa": "🇮🇷❌🇺🇸🇮🇱— شورای عالی امنیت ملی ایران با صدور بیانیه‌ای اعلام کرد که نیروهای مسلح جمهوری اسلامی ایران جنگی فراملی را علیه ایالات متحده آغاز خواهند کرد و برنامه‌ریزی‌های لازم از پیش برای جلوگیری از اختلال در اداره امور کشور در اثر حملات اسرائیل و آمریکا انجام شده است."
+  },
+  {
+   "t": 1798850686.0,
+   "n": "پیت هگستث وزیر جنگ آمریکا امشب با حملات دقیق موشکی هوایی و پهپادی سپاه پاسداران رو هدف قرار دادیم اطلاعاتی درباره طرح های ترور تهدید حملات شیمیایی به شهرهای آمریکا و تلاش دوباره جمهوری اسلامی برای پیشبرد برنامه هسته ای داشتیم",
+   "fa": "🚨🇺🇸❌〰️🇮🇷 پیت هگستث، وزیر جنگ آمریکا: امشب با حملات دقیق موشکی، هوایی و پهپادی، سپاه پاسداران رو هدف قرار دادیم. اطلاعاتی درباره طرح‌های ترور، تهدید حملات شیمیایی به شهرهای آمریکا و تلاش دوباره جمهوری اسلامی برای پیشبرد برنامه هسته‌ای داشتیم."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 22
+  "requests": 24
  },
- "flip": 9316,
- "quote_n": 4773,
+ "flip": 9317,
+ "quote_n": 4778,
  "feed": [
-  {
-   "t": 1798845537.0,
-   "tx": "🇮🇷❌🇺🇸🇮🇱 — پیام دریافتی سه دقیقه پیش: پرتاب موشک بالستیک از تبریز.\n\nما همچنین از پرتاب‌ها از سایر شهرهای ایران مطلع هستیم."
-  },
-  {
-   "t": 1798845569.0,
-   "tx": "⭕️توییت اتاق جنگ اسرائیل"
-  },
-  {
-   "t": 1798845597.0,
-   "tx": "‼️صداوسیما: از هرگونه فیلم‌برداری و انتشار تصاویر از محل اصابت حملات دشمن خودداری شود"
-  },
-  {
-   "t": 1798845624.0,
-   "tx": "🚨فوری/ حملات هوایی آمریکا به نیروهای حشدالشعبی در عراق"
-  },
-  {
-   "t": 1798845634.0,
-   "tx": "🇮🇷❌🇮🇱 — هشدار زودهنگام برای شمال اسرائیل. موشک‌های بالستیک در راهند."
-  },
   {
    "t": 1798845674.0,
    "tx": "⭕️کلیه فعالیت‌های عمومی در اسرائیل تعطیل شد"
@@ -2061,6 +2045,26 @@
   {
    "t": 1798850403.0,
    "tx": "🚨مقر حشدالشعبی در بغداد هدف حملات آمریکا-اسرائیل قرار گرفت."
+  },
+  {
+   "t": 1798850195.0,
+   "tx": "🔄 به‌روزرسانی\n🚨 ارتش ایران از آغاز یک پاسخ کوبنده خبر داد\n\nبه گزارش نیویورک تایمز ارتش ایران اعلام کرد که یک پاسخ کوبنده را به اجرا گذاشته است."
+  },
+  {
+   "t": 1798850525.0,
+   "tx": "🔴 تلاش رهبر دفاکتوی عربستان برای متوقف کردن حملات ترامپ\n\nبه گزارش نیویورک تایمز ساعت‌ها پیش رهبر دفاکتوی عربستان سعودی تلاش کرد تا ترامپ را از سرگیری حملات گسترده بازدارد."
+  },
+  {
+   "t": 1798850527.0,
+   "tx": "🚨فوری/آیزنکوت: عملیات مشترک آمریکا و اسرائیل می‌تواند طولانی باشد"
+  },
+  {
+   "t": 1798850575.0,
+   "tx": "🇮🇷❌🇺🇸🇮🇱— شورای عالی امنیت ملی ایران با صدور بیانیه‌ای اعلام کرد که نیروهای مسلح جمهوری اسلامی ایران جنگی فراملی را علیه ایالات متحده آغاز خواهند کرد و برنامه‌ریزی‌های لازم از پیش برای جلوگیری از اختلال در اداره امور کشور در اثر حملات اسرائیل و آمریکا انجام شده است."
+  },
+  {
+   "t": 1798850686.0,
+   "tx": "🚨🇺🇸❌〰️🇮🇷 پیت هگستث، وزیر جنگ آمریکا:\n\nامشب با حملات دقیق موشکی، هوایی و پهپادی، سپاه پاسداران رو هدف قرار دادیم.\n\nاطلاعاتی درباره طرح‌های ترور، تهدید حملات شیمیایی به شهرهای آمریکا و تلاش دوباره جمهوری اسلامی برای پیشبرد برنامه هسته‌ای داشتیم."
   }
  ],
  "signals": [
@@ -3808,6 +3812,31 @@
    "t": 1798850481.4876375,
    "s": 5,
    "p": 85
+  },
+  {
+   "t": 1798850738.7492044,
+   "s": 5,
+   "p": 80
+  },
+  {
+   "t": 1798850742.3072495,
+   "s": 4,
+   "p": 60
+  },
+  {
+   "t": 1798850745.8976207,
+   "s": 5,
+   "p": 85
+  },
+  {
+   "t": 1798850749.455062,
+   "s": 5,
+   "p": 90
+  },
+  {
+   "t": 1798850753.1439283,
+   "s": 5,
+   "p": 90
   }
  ],
  "risk": {
