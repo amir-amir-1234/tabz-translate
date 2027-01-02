@@ -1,19 +1,19 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 114034
+   "last_id": 114035
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 140085
+   "last_id": 140086
   },
   "TelNews_Magazine": {
    "last_id": 107443
   },
   "NE_WG": {
-   "last_id": 123729
+   "last_id": 123730
   }
  },
  "fails": {},
@@ -1359,11 +1359,6 @@
  },
  "recent": [
   {
-   "t": 1798862784.0,
-   "n": "u s central command has published footage of u s navy f a 18e f super hormet fighter jets taking off from a nimitz class aircraft carrier and bgm 109 tlam cruise missiles being launched from arleigh burke class guided missile destroyers centcom says both the u s navy uss theodore roosevelt and uss george h w bush carrier strike groups have participated in tonight s attack against iran",
-   "fa": "🇺🇸❌🇮🇷 — فرماندهی مرکزی ایالات متحده (سنتکام) تصاویری از برخاستن جنگنده‌های اف/آ-۱۸ سوپر هورنت نیروی دریایی آمریکا از روی یک ناو هواپیمابر کلاس نیمیتز و شلیک موشک‌های کروز توماهاوک از ناوهای محافظ کلاس آرلی برک را منتشر کرد. سنتکام اعلام کرد که هر دو گروه ضربت ناو هواپیمابر یواس‌اس تئودور روزولت و یواس‌اس جورج اچ.دبلیو. بوش در حمله امشب علیه ایران مشارکت داشته‌اند."
-  },
-  {
    "t": 1798862795.0,
    "n": "u s israeli strikes have cut off highways and railways in border regions of iran connected to iraq and afghanistan the country s authorities said",
    "fa": "🇺🇸🇮🇱❌🇮🇷 — مقامات ایران اعلام کردند که حملات ایالات متحده و اسرائیل بزرگراه‌ها و خطوط ریلی در مناطق مرزی این کشور در همسایگی با عراق و افغانستان را قطع کرده است."
@@ -1657,19 +1652,20 @@
    "t": 1798870157.0,
    "n": "blasts in shiraz and asaluyeh western iran",
    "fa": "🇺🇸🇮🇱❌🇮🇷 — وقوع انفجارهایی در شیراز و عسلویه در غرب ایران."
+  },
+  {
+   "t": 1798870322.0,
+   "n": "a security source tells oman news agency that multiple sites in oman have been struck by debris projectiles",
+   "fa": "🇮🇷❌🇴🇲 — یک منبع امنیتی به خبرگزاری عمان می‌گوید که چندین نقطه در عمان مورد اصابت ترکش‌ها/پرتابه‌ها قرار گرفته است."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 117
+  "requests": 118
  },
- "flip": 9384,
- "quote_n": 4909,
+ "flip": 9385,
+ "quote_n": 4910,
  "feed": [
-  {
-   "t": 1798857269.0,
-   "tx": "🔴 ترامپ اطلاعات محرمانه مربوط به ایران را از حالت طبقه‌بندی خارج کرد\n\nبه گزارش نیویورک تایمز کاخ سفید قصد دارد روز شنبه جزئیاتی از این مطالب را تشریح کند، در حالی که رئیس‌جمهور به دنبال توجیه از سرگیری جنگ است."
-  },
   {
    "t": 1798857541.0,
    "tx": "🇺🇸❌🇮🇷 — فرماندهی مرکزی ایالات متحده تصاویر مربوط به حمله بمب سنگرشکن GBU-43/B MOAB به یک سایت متعلق به سپاه پاسداران در جزیره فارسی، از اراضی ایران در غرب خلیج فارس را منتشر کرد.\n\nاین جزیره یک جزیره اختصاصی و میزبان یک پاسگاه نیروی دریایی سپاه وابسته به منطقه دوم دریایی امام حسین (ع) نیروی دریایی سپاه است. این جزیره سکونتگاه دیگری ندارد."
@@ -2065,6 +2061,10 @@
   {
    "t": 1798870157.0,
    "tx": "🇺🇸🇮🇱❌🇮🇷 — وقوع انفجارهایی در شیراز و عسلویه در غرب ایران."
+  },
+  {
+   "t": 1798870322.0,
+   "tx": "🇮🇷❌🇴🇲 — یک منبع امنیتی به خبرگزاری عمان می‌گوید که چندین نقطه در عمان مورد اصابت ترکش‌ها/پرتابه‌ها قرار گرفته است."
   }
  ],
  "signals": [
@@ -4722,6 +4722,11 @@
    "t": 1798870239.7231338,
    "s": 5,
    "p": 75
+  },
+  {
+   "t": 1798870536.5897539,
+   "s": 4,
+   "p": 45
   }
  ],
  "risk": {
