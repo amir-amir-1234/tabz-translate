@@ -13,7 +13,7 @@
    "last_id": 107448
   },
   "NE_WG": {
-   "last_id": 123738
+   "last_id": 123739
   }
  },
  "fails": {},
@@ -828,7 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/12/business/middle-east-oil-exports-houthi-saudi.html",
     "https://www.nytimes.com/2026/10/12/world/middleeast/iran-houthis-saudi-arabia-mediate.html",
     "https://www.nytimes.com/2026/10/12/world/middleeast/iran-houthis-saudi-arabia.html",
     "https://www.nytimes.com/2026/10/12/business/economy/imf-global-economic-outlook.html",
@@ -1227,7 +1226,8 @@
     "https://www.nytimes.com/2027/01/01/world/middleeast/congressional-democrats-vow-to-curb-trumps-use-of-military-force.html",
     "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
     "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
-    "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html"
+    "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+    "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html"
    ]
   },
   "Treasury": {
@@ -1358,16 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798864726.0,
-   "n": "in the past 30 minutes blasts have occurred in zanjan abadan southwestern tehran khorramshahr",
-   "fa": "🇺🇸🇮🇱❌🇮🇷 — در ۳۰ دقیقه گذشته، انفجارهایی در شهرهای زیر رخ داده است: - زنجان - آبادان - جنوب غربی تهران - خرمشهر"
-  },
-  {
-   "t": 1798864848.0,
-   "n": "u s central command has published footage of u s strikes against loaded semi trailer mounted missile launchers in iran",
-   "fa": "🇺🇸❌🇮🇷 — فرماندهی مرکزی ایالات متحده تصاویری از حملات آمریکا علیه پرتابگرهای موشکی نیمه‌تریلی مستقر در ایران را منتشر کرد."
-  },
   {
    "t": 1798864900.0,
    "n": "twice tonight u s central command has called this large scale strike operation the resumption of operation epic fury instead of a new framework",
@@ -1657,23 +1647,25 @@
    "t": 1798873912.0,
    "n": "u s central command has published a montage of u s navy f 35c lightning ii fighter jet f a 18e f fighter jet and ea 18g growler electronic attack jets being launched from nimitz class aircraft carriers",
    "fa": "🇺🇸❌🇮🇷 — سنتکام ویدئویی از پرواز و عملیات جنگنده‌های اف-۳۵سی، اف/آ-۱۸ و هواپیماهای جنگ الکترونیک گرولر از روی ناوهای هواپیمابر کلاس نیمیتز منتشر کرد."
+  },
+  {
+   "t": 1798873801.0,
+   "n": "why targeting iran s leadership hasn t brought regime change it was not immediately clear whether ayatollah mojtaba khamenei had been killed in the latest strikes but iran has tried to show that its government is not dependent on any one man",
+   "fa": "⭕️ چرا هدف قرار دادن رهبری ایران به تغییر نظام منجر نشده است به گزارش نیویورک تایمز در پی حملات اخیر بلافاصله مشخص نبود که آیا آیت‌الله مجتبی خامنه‌ای کشته شده است یا خیر. اما ایران تلاش کرده است نشان دهد که حکومت این کشور به هیچ فرد خاصی وابسته نیست."
+  },
+  {
+   "t": 1798874394.0,
+   "n": "خبرنگار الحدث کابینه اسرائیل اعلام کرده است که حملات به ایران برای چند روز ادامه خواهد داشت",
+   "fa": "‼️‼️ خبرنگار الحدث: کابینه اسرائیل اعلام کرده است که حملات به ایران برای چند روز ادامه خواهد داشت"
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 135
+  "requests": 137
  },
- "flip": 9393,
- "quote_n": 4927,
+ "flip": 9394,
+ "quote_n": 4929,
  "feed": [
-  {
-   "t": 1798861039.0,
-   "tx": "🔴 دموکرات‌های کنگره متعهد شدند استفاده ترامپ از نیروی نظامی را مهار کنند\n\nبه گزارش نیویورک تایمز سناتور چاک شومر در بیانیه‌ای گفت: «اکثریت جدید دموکرات سنا از هر ابزار قانون اساسی در اختیار ما برای مهار او استفاده خواهد کرد.»"
-  },
-  {
-   "t": 1798861083.0,
-   "tx": "🔄 به‌روزرسانی\n🇮🇱🇺🇸❌🇮🇷 — به گزارش آکسیوس، اسرائیل به ایالات متحده اطلاع داده است که معتقد است مجتبی خامنه‌ای، رهبر ایران، در یک حمله کشته شده است. با این حال، هنوز تأیید نهایی وجود ندارد. یک مقام ارشد آمریکایی گفت: «اگر او در آن ساختمان بوده باشد، مرده است. ساختمان کاملاً با خاک یکسان شده است.»"
-  },
   {
    "t": 1798861180.0,
    "tx": "‼️‼️ وضعیت متروی تل آویو و پناه گرفتن اسرائیلی ها"
@@ -2065,6 +2057,14 @@
   {
    "t": 1798873912.0,
    "tx": "🇺🇸❌🇮🇷 — سنتکام ویدئویی از پرواز و عملیات جنگنده‌های اف-۳۵سی، اف/آ-۱۸ و هواپیماهای جنگ الکترونیک گرولر از روی ناوهای هواپیمابر کلاس نیمیتز منتشر کرد."
+  },
+  {
+   "t": 1798873801.0,
+   "tx": "⭕️ چرا هدف قرار دادن رهبری ایران به تغییر نظام منجر نشده است\n\nبه گزارش نیویورک تایمز در پی حملات اخیر بلافاصله مشخص نبود که آیا آیت‌الله مجتبی خامنه‌ای کشته شده است یا خیر. اما ایران تلاش کرده است نشان دهد که حکومت این کشور به هیچ فرد خاصی وابسته نیست."
+  },
+  {
+   "t": 1798874394.0,
+   "tx": "‼️‼️ خبرنگار الحدث: کابینه اسرائیل اعلام کرده است که حملات به ایران برای چند روز ادامه خواهد داشت"
   }
  ],
  "signals": [
@@ -4802,6 +4802,16 @@
    "t": 1798874139.1030214,
    "s": 4,
    "p": 40
+  },
+  {
+   "t": 1798874434.647209,
+   "s": 3,
+   "p": 50
+  },
+  {
+   "t": 1798874438.1463487,
+   "s": 5,
+   "p": 70
   }
  ],
  "risk": {
