@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113959
+   "last_id": 113961
   },
   "khabarfouri": {
    "last_id": 569949
@@ -828,7 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/04/world/middleeast/houthis-oil-attack-saudi-arabia-yemen.html",
     "https://www.nytimes.com/2026/10/04/world/middleeast/flydubai-flight-who-were-pilots.html",
     "https://www.nytimes.com/2026/10/11/world/middleeast/wringing-hope-from-the-rubble-of-gaza.html",
     "https://www.nytimes.com/2026/10/11/world/middleeast/saudi-arabia-options-houthis.html",
@@ -1227,7 +1226,8 @@
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
     "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
-    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran"
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+    "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html"
    ]
   },
   "Treasury": {
@@ -1358,16 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798852737.0,
-   "n": "renewed strikes follow a rushed entry into war",
-   "fa": "🔴 حملات تازه به دنبال ورود شتاب‌زده به جنگ انجام شد به گزارش نیویورک تایمز حملات تازه به دنبال ورود شتاب‌زده به جنگ انجام شد."
-  },
-  {
-   "t": 1798852815.0,
-   "n": "اعضای دموکرات کنگره اعلام کرده اند که فرآیند استیضای رئیس جمهور ترامپ را از روز یکشنبه آغاز خواهند کرد",
-   "fa": "🚨اعضای دموکرات کنگره اعلام کرده‌اند که فرآیند استیضای رئیس‌جمهور ترامپ را از روز یکشنبه آغاز خواهند کرد."
-  },
   {
    "t": 1798852819.0,
    "n": "iraq s military command reports attacks on sites belonging to a militia linked to iran",
@@ -1657,23 +1647,25 @@
    "t": 1798857240.0,
    "n": "فوری ترامپ احتمال کشته شدن مجتبی خامنه ای و فرمانده سپاه پاسداران وحیدی 50 50 شاید 70 30 است",
    "fa": "🚨فوری/ترامپ: احتمال کشته شدن مجتبی خامنه ای و فرمانده سپاه پاسداران وحیدی \"50-50 ، شاید 70-30\" است."
+  },
+  {
+   "t": 1798857269.0,
+   "n": "trump declassifies sensitive intelligence on iran the white house plans to detail some of the material on saturday as the president seeks to justify renewing the war",
+   "fa": "🔴 ترامپ اطلاعات محرمانه مربوط به ایران را از حالت طبقه‌بندی خارج کرد به گزارش نیویورک تایمز کاخ سفید قصد دارد روز شنبه جزئیاتی از این مطالب را تشریح کند، در حالی که رئیس‌جمهور به دنبال توجیه از سرگیری جنگ است."
+  },
+  {
+   "t": 1798857541.0,
+   "n": "u s central command has published footage of a gbu 43 b moab strike against an irgc site on farsi island iranian territory in the western persian gulf this island is a private island home to an irgc navy naval outpost associated with the irgc navy s imam hossein mojtaba 2nd naval district the island has no other settlement",
+   "fa": "🇺🇸❌🇮🇷 — فرماندهی مرکزی ایالات متحده تصاویر مربوط به حمله بمب سنگرشکن GBU-43/B MOAB به یک سایت متعلق به سپاه پاسداران در جزیره فارسی، از اراضی ایران در غرب خلیج فارس را منتشر کرد. این جزیره یک جزیره اختصاصی و میزبان یک پاسگاه نیروی دریایی سپاه وابسته به منطقه دوم دریایی امام حسین (ع) نیروی دریایی سپاه است. این جزیره سکونتگاه دیگری ندارد."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 61
+  "requests": 63
  },
- "flip": 9354,
- "quote_n": 4842,
+ "flip": 9355,
+ "quote_n": 4843,
  "feed": [
-  {
-   "t": 1798850124.0,
-   "tx": "🚨کانال ۱۲ اسرائیل: تا کنون، ایران بیش از ۳۰ موشک بالستیک به سمت اسرائیل شلیک کرده است."
-  },
-  {
-   "t": 1798850134.0,
-   "tx": "‼️فاکس‌نیوز: این عملیات از لحاظ حجم و گستردگی حتی از جنگ‌ های ۴۰روزه و ۱۲روزه هم بزرگ‌تر است!"
-  },
   {
    "t": 1798850167.0,
    "tx": "‼️دود غلیظی از فرودگاه مهرآباد به آسمان برخاست!"
@@ -2065,6 +2057,14 @@
   {
    "t": 1798857240.0,
    "tx": "🚨فوری/ترامپ:\n\nاحتمال کشته شدن مجتبی خامنه ای و فرمانده سپاه پاسداران وحیدی \"50-50 ، شاید 70-30\" است."
+  },
+  {
+   "t": 1798857269.0,
+   "tx": "🔴 ترامپ اطلاعات محرمانه مربوط به ایران را از حالت طبقه‌بندی خارج کرد\n\nبه گزارش نیویورک تایمز کاخ سفید قصد دارد روز شنبه جزئیاتی از این مطالب را تشریح کند، در حالی که رئیس‌جمهور به دنبال توجیه از سرگیری جنگ است."
+  },
+  {
+   "t": 1798857541.0,
+   "tx": "🇺🇸❌🇮🇷 — فرماندهی مرکزی ایالات متحده تصاویر مربوط به حمله بمب سنگرشکن GBU-43/B MOAB به یک سایت متعلق به سپاه پاسداران در جزیره فارسی، از اراضی ایران در غرب خلیج فارس را منتشر کرد.\n\nاین جزیره یک جزیره اختصاصی و میزبان یک پاسگاه نیروی دریایی سپاه وابسته به منطقه دوم دریایی امام حسین (ع) نیروی دریایی سپاه است. این جزیره سکونتگاه دیگری ندارد."
   }
  ],
  "signals": [
@@ -4237,6 +4237,16 @@
    "t": 1798857334.403257,
    "s": 5,
    "p": 85
+  },
+  {
+   "t": 1798857633.816156,
+   "s": 4,
+   "p": 50
+  },
+  {
+   "t": 1798857652.6727173,
+   "s": 5,
+   "p": 75
   }
  ],
  "risk": {
