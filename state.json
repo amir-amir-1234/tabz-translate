@@ -1,26 +1,25 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113928
+   "last_id": 113930
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 140044
+   "last_id": 140046
   },
   "TelNews_Magazine": {
-   "last_id": 107406
+   "last_id": 107408
   },
   "NE_WG": {
-   "last_id": 123683
+   "last_id": 123685
   }
  },
  "fails": {},
  "web": {
   "Fox News": {
    "seen": [
-    "https://www.foxnews.com/world/spain-high-speed-train-crash-deaths",
     "https://www.foxnews.com/world/attacker-shouting-allahu-akbar-killed-outside-israeli-embassy-serbia-police-say",
     "https://www.foxnews.com/world/holocaust-educator-says-mamdani-could-learn-from-uks-targeted-approach-antisemitism-schools",
     "https://www.foxnews.com/world/spain-high-speed-railway-crash-kills-train-stopped-tracks",
@@ -419,7 +418,8 @@
     "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
     "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
     "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique",
-    "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran"
+    "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
+    "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials"
    ]
   },
   "WSJ": {
@@ -828,8 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/07/world/middleeast/saudi-arabia-airports-houthis.html",
-    "https://www.nytimes.com/2026/10/07/world/asia/malaysia-shipping-iran-oil-us-sanctions.html",
     "https://www.nytimes.com/video/world/middleeast/100000011168313/what-life-in-gaza-is-like-now.html",
     "https://www.nytimes.com/2026/10/07/world/middleeast/israel-october-7-attacks-hostages-twins-berman.html",
     "https://www.nytimes.com/2026/10/05/business/economy/iran-war-oil-geography.html",
@@ -1227,7 +1225,9 @@
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
     "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
-    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation"
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran"
    ]
   },
   "Treasury": {
@@ -1358,36 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798849056.0,
-   "n": "since the start of the large scale strike campaign several sites belonging to kata ib hezbollah have been struck throughout southern iraq",
-   "fa": "🇺🇸🇮🇱❌🇮🇶 — از آغاز کمپین حملات در مقیاس بزرگ، چندین پایگاه متعلق به کتائب حزب‌الله در سراسر جنوب عراق هدف قرار گرفته‌اند."
-  },
-  {
-   "t": 1798849108.0,
-   "n": "رادیو ارتش اسرائیل ایران ۵ موج موشک به سمت شمال اسرائیل شلیک کرده است و تمرکزشان بر منطقه خلیج حیفا است",
-   "fa": "‼️‼️ رادیو ارتش اسرائیل: ایران ۵ موج موشک به سمت شمال اسرائیل شلیک کرده است و تمرکزشان بر منطقه خلیج حیفا است"
-  },
-  {
-   "t": 1798849203.0,
-   "n": "هم اکنون تجمع در مقابل دانشگاه تهران در پی حملات اسرائیل و امریکا",
-   "fa": "‼️‼️هم‌اکنون تجمع در مقابل دانشگاه تهران در پی حملات اسرائیل و امریکا"
-  },
-  {
-   "t": 1798848993.0,
-   "n": "intelligence cited by trump involved lethal plotting against u s officials",
-   "fa": "🔴 اشاره ترامپ به اطلاعاتی درباره توطئه مرگبار علیه مقام‌های آمریکایی به گزارش نیویورک تایمز اطلاعاتی که دونالد ترامپ به آن استناد کرده است شامل توطئه‌ای مرگبار علیه مقام‌های آمریکایی بوده است."
-  },
-  {
-   "t": 1798849176.0,
-   "n": "با اعلام شبکه خبر مدارس و دانشگاه های سراسر کشور به دلیل حملات خارجی تا اطلاع ثانوی تعطیل اعلام شدند",
-   "fa": "‼️‼️‼️ ️با اعلام شبکهٔ خبر مدارس و دانشگاه‌های سراسر کشور به دلیل حملات خارجی تا اطلاع ثانوی تعطیل اعلام شدند"
-  },
-  {
-   "t": 1798849206.0,
-   "n": "آیزنکوت اکنون زمان آن است که یک واقعیت جدید ایجاد کنیم واقعیتی که در آن تهدید جنگ های نامتعارف که توسط یک رژیم افراطی و بی مهار ایجاد می شود دیگر بر ما سایه نیندازد",
-   "fa": "🚨آیزنکوت: اکنون زمان آن است که یک واقعیت جدید ایجاد کنیم، واقعیتی که در آن، تهدید جنگ‌های نامتعارف که توسط یک رژیم افراطی و بی‌مهار ایجاد می‌شود، دیگر بر ما سایه نیندازد."
-  },
   {
    "t": 1798849266.0,
    "n": "airstrikes on tehran targeted iran s senior leadership",
@@ -1657,39 +1627,45 @@
    "t": 1798852664.0,
    "n": "فوری صابرین نیوز غلامحسین اژه ای ترور شد و به شهادت رسید",
    "fa": "⭕️فوری/صابرین نیوز: غلامحسین اژه ای ترور شد و به شهادت رسید"
+  },
+  {
+   "t": 1798852737.0,
+   "n": "renewed strikes follow a rushed entry into war",
+   "fa": "🔴 حملات تازه به دنبال ورود شتاب‌زده به جنگ انجام شد به گزارش نیویورک تایمز حملات تازه به دنبال ورود شتاب‌زده به جنگ انجام شد."
+  },
+  {
+   "t": 1798852815.0,
+   "n": "اعضای دموکرات کنگره اعلام کرده اند که فرآیند استیضای رئیس جمهور ترامپ را از روز یکشنبه آغاز خواهند کرد",
+   "fa": "🚨اعضای دموکرات کنگره اعلام کرده‌اند که فرآیند استیضای رئیس‌جمهور ترامپ را از روز یکشنبه آغاز خواهند کرد."
+  },
+  {
+   "t": 1798852819.0,
+   "n": "iraq s military command reports attacks on sites belonging to a militia linked to iran",
+   "fa": "⭕️ فرماندهی نظامی عراق از حملات به مواضع یک شبه‌نظامی مرتبط با ایران خبر داد به گزارش نیویورک تایمز فرماندهی نظامی عراق حملاتی را علیه مواضع متعلق به یک گروه شبه‌نظامی مرتبط با ایران گزارش داده است."
+  },
+  {
+   "t": 1798852877.0,
+   "n": "استاندار تهران از دورکاری ادارات و دستگاه های اجرایی مستقر در استان تا اطلاع ثانوی خبر داد",
+   "fa": "🔴 ‏🔴 استاندار تهران از دورکاری ادارات و دستگاه‌های اجرایی مستقر در استان تا اطلاع ثانوی خبر داد. ‎"
+  },
+  {
+   "t": 1798853030.0,
+   "n": "فوری کانال ۱۲ آمریکا به کوه کلنگ حمله کرد",
+   "fa": "⭕️فوری/کانال ۱۲: آمریکا به کوه کلنگ حمله کرد"
+  },
+  {
+   "t": 1798853050.0,
+   "n": "a diplomatic source tells channel 12 that u s strikes were conducted against iran s pickaxe mountain nuclear site",
+   "fa": "🇺🇸❌🇮🇷 — یک منبع دیپلماتیک به کانال ۱۲ گفت که حملات ایالات متحده علیه تاسیسات هسته‌ای «کوه کلنگ» ایران انجام شده است."
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 37
+  "requests": 40
  },
- "flip": 9326,
- "quote_n": 4798,
+ "flip": 9329,
+ "quote_n": 4804,
  "feed": [
-  {
-   "t": 1798846723.0,
-   "tx": "🔴 وعده جفریز برای تصویب قانون الزام‌آور جهت پایان دادن به حملات آمریکا به ایران\n\nبه گزارش نیویورک تایمز، جفریز وعده داد که «قانون‌گذاری الزام‌آوری» برای پایان دادن به حملات ایالات متحده به ایران به تصویب خواهد رساند."
-  },
-  {
-   "t": 1798846922.0,
-   "tx": "🚨گزارش ها از حملات هوایی دیوانه وار به نطنز!!"
-  },
-  {
-   "t": 1798846976.0,
-   "tx": "🚨🚨🚨موشک‌ها به سمت حیفا"
-  },
-  {
-   "t": 1798847053.0,
-   "tx": "🇺🇸🇮🇱❌🇮🇷 — یک مقام ارشد آمریکایی به فاکس نیوز گفت که بمب‌افکن‌های B-1 آمریکا ساعت‌ها پیش با محموله‌های سنگین از پایگاه‌های ایالات متحده در یک ماموریت مخفیانه به پرواز درآمده‌اند.\n\nاین مقام، حملات را «از سرگیری در مقیاس بزرگ عملیات خشم حماسی» توصیف کرد که شامل صدها جنگنده آمریکایی و اسرائیلی است که از خشکی و دریا عملیات می‌کنند.\n\nانتظار می‌رود این عملیات «نه ساعت‌ها، بلکه روزها» ادامه داشته باشد."
-  },
-  {
-   "t": 1798847098.0,
-   "tx": "🇮🇷 ابراهیم عزیزی:\n\nشما این آتش را برپا کردید. شعله‌های آن هیچ مرزی نمی‌شناسند.\n\nهر تهدیدی فوراً و به طور ویرانگر پاسخ داده خواهد شد، بدون هیچ محدودیتی جغرافیایی.\n\nاکنون، تمام دارایی‌های ملموس و ناملموس متعلق به آمریکا و اسرائیل، هدف قرار خواهند گرفت.\n\nما تعیین می‌کنیم که این ماجرا چه زمانی به پایان می‌رسد، نه شما."
-  },
-  {
-   "t": 1798846904.0,
-   "tx": "⭕️ بسته شدن حریم هوایی ایران پس از حملات\n\nبه گزارش نیویورک تایمز ایران حریم هوایی خود را به دنبال حملات بسته است."
-  },
   {
    "t": 1798847150.0,
    "tx": "🔴 دیدار دو سناتور ارشد دموکرات با دولت ترامپ\n\nبه گزارش نیویورک تایمز دو سناتور ارشد دموکرات اعلام کردند که از سوی دولت ترامپ در جریان امور قرار گرفته‌اند."
@@ -2065,14 +2041,33 @@
   {
    "t": 1798852664.0,
    "tx": "⭕️فوری/صابرین نیوز:\n\nغلامحسین اژه ای ترور شد و به شهادت رسید"
+  },
+  {
+   "t": 1798852737.0,
+   "tx": "🔴 حملات تازه به دنبال ورود شتاب‌زده به جنگ انجام شد\n\nبه گزارش نیویورک تایمز حملات تازه به دنبال ورود شتاب‌زده به جنگ انجام شد."
+  },
+  {
+   "t": 1798852815.0,
+   "tx": "🚨اعضای دموکرات کنگره اعلام کرده‌اند که فرآیند استیضای رئیس‌جمهور ترامپ را از روز یکشنبه آغاز خواهند کرد."
+  },
+  {
+   "t": 1798852819.0,
+   "tx": "⭕️ فرماندهی نظامی عراق از حملات به مواضع یک شبه‌نظامی مرتبط با ایران خبر داد\n\nبه گزارش نیویورک تایمز فرماندهی نظامی عراق حملاتی را علیه مواضع متعلق به یک گروه شبه‌نظامی مرتبط با ایران گزارش داده است."
+  },
+  {
+   "t": 1798852877.0,
+   "tx": "🔴 ‏🔴 استاندار تهران از دورکاری ادارات و دستگاه‌های اجرایی مستقر در استان تا اطلاع ثانوی خبر داد.\n\n‎"
+  },
+  {
+   "t": 1798853030.0,
+   "tx": "⭕️فوری/کانال ۱۲:\n\nآمریکا به کوه کلنگ حمله کرد"
+  },
+  {
+   "t": 1798853050.0,
+   "tx": "🇺🇸❌🇮🇷 — یک منبع دیپلماتیک به کانال ۱۲ گفت که حملات ایالات متحده علیه تاسیسات هسته‌ای «کوه کلنگ» ایران انجام شده است."
   }
  ],
  "signals": [
-  {
-   "t": 1798766431.9427586,
-   "s": 4,
-   "p": 60
-  },
   {
    "t": 1798768561.1838171,
    "s": 3,
@@ -3952,6 +3947,36 @@
    "t": 1798852839.5782075,
    "s": 5,
    "p": 95
+  },
+  {
+   "t": 1798853135.0231442,
+   "s": 4,
+   "p": 40
+  },
+  {
+   "t": 1798853138.5910928,
+   "s": 4,
+   "p": 70
+  },
+  {
+   "t": 1798853142.1603403,
+   "s": 4,
+   "p": 50
+  },
+  {
+   "t": 1798853145.7874124,
+   "s": 3,
+   "p": 40
+  },
+  {
+   "t": 1798853149.3888812,
+   "s": 5,
+   "p": 80
+  },
+  {
+   "t": 1798853152.9181342,
+   "s": 5,
+   "p": 80
   }
  ],
  "risk": {
