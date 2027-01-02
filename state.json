@@ -1,22 +1,24 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113926
+   "last_id": 113927
   },
   "khabarfouri": {
    "last_id": 569949
   },
   "KH_B2": {
-   "last_id": 140040
+   "last_id": 140041
   },
   "TelNews_Magazine": {
-   "last_id": 107402
+   "last_id": 107404
   },
   "NE_WG": {
-   "last_id": 123677
+   "last_id": 123679
   }
  },
- "fails": {},
+ "fails": {
+  "TelNews_Magazine/107405": 1
+ },
  "web": {
   "Fox News": {
    "seen": [
@@ -828,9 +830,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/09/world/middleeast/flydubai-pilot-attack.html",
-    "https://www.nytimes.com/2026/10/09/world/middleeast/palestinian-authority-elections-west-bank-postponed.html",
-    "https://www.nytimes.com/2026/10/09/world/middleeast/yemen-houthi-attack-saudi-arabia-airport-riyadh.html",
     "https://www.nytimes.com/2026/10/08/business/iran-war-oil-prices.html",
     "https://www.nytimes.com/2026/10/08/world/middleeast/saudi-yemen-houthis-attack.html",
     "https://www.nytimes.com/2026/10/08/world/middleeast/israel-embassy-milstein-huckabee.html",
@@ -1227,7 +1226,10 @@
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
-    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation"
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail"
    ]
   },
   "Treasury": {
@@ -1358,26 +1360,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798848481.0,
-   "n": "به صدا درامدن اژیر خطر در مناطق مرکزی اسرائیل",
-   "fa": "🚨به صدا درامدن اژیر خطر در مناطق مرکزی اسرائیل"
-  },
-  {
-   "t": 1798848593.0,
-   "n": "همدان",
-   "fa": "🚨همدان"
-  },
-  {
-   "t": 1798848615.0,
-   "n": "local sources to tabz blasts in northeastern tehran several shiraz 3 explosions",
-   "fa": "🇺🇸🇮🇱❌🇮🇷 — منابع محلی به تبز: وقوع انفجار در: - شمال شرق تهران [چندین انفجار] - شیراز [۳ انفجار]"
-  },
-  {
-   "t": 1798848621.0,
-   "n": "اصابت جنوب اسرائیل",
-   "fa": "‼️‼️اصابت جنوب اسرائیل"
-  },
   {
    "t": 1798848635.0,
    "n": "رئیس کمیسیون امنیت ملی آتشی به جان و مال آمریکا خواهیم انداخت که همیشه به یاد داشته باشند",
@@ -1657,31 +1639,35 @@
    "t": 1798851756.0,
    "n": "locals to tabz report bms were launched in the past minutes from qom 2 kandan 2 bidnageh 1",
    "fa": "🇮🇷❌🇺🇸 — گزارش منابع محلی به تبز حاکی از پرتاب موشک‌های بالستیک در دقایق گذشته از: - قم [۲] - کندن [۲] - بیدگنه [۱]"
+  },
+  {
+   "t": 1798851944.0,
+   "n": "قطع مسیر تبریز ـ ارومیه به دلیل حمله هوایی رئیس پلیس راه آذربایجان شرقی اعلام کرد بر اثر حمله هوایی دشمن آمریکایی ـ صهیونیستی مسیر تبریز ـ ارومیه از پل شهید کلانتری قطع شده است",
+   "fa": "‼️‼️ قطع مسیر تبریز ـ ارومیه به دلیل حمله هوایی 💢رئیس پلیس راه آذربایجان شرقی اعلام کرد: بر اثر حمله هوایی دشمن آمریکایی ـ صهیونیستی، مسیر تبریز ـ ارومیه از پل شهید کلانتری قطع شده است."
+  },
+  {
+   "t": 1798852023.0,
+   "n": "hegseth says intelligence shows iran s insatiable appetite for terror",
+   "fa": "⭕️ پیت هگست مدعی شد اطلاعات نشان‌دهنده اشتهای سیری‌ناپذیر ایران برای ترور است به گزارش نیویورک تایمز پیت هگست اعلام کرد که اطلاعات موجود نشان‌دهنده اشتهای سیری‌ناپذیر ایران برای ترور است."
+  },
+  {
+   "t": 1798852032.0,
+   "n": "lebanon s prime minister calls for reason to prevail",
+   "fa": "🔴 نخست‌وزیر لبنان خواستار غلبه خرد شد به گزارش نیویورک تایمز نخست‌وزیر لبنان خواستار حاکم شدن خرد و عقلانیت شد."
+  },
+  {
+   "t": 1798852064.0,
+   "n": "هم اکنون حملات موشکی و پهپادی به بحرین",
+   "fa": "🇮🇷🇧🇭🚨هم اکنون حملات موشکی و پهپادی به بحرین"
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 30
+  "requests": 33
  },
- "flip": 9323,
- "quote_n": 4788,
+ "flip": 9325,
+ "quote_n": 4792,
  "feed": [
-  {
-   "t": 1798846226.0,
-   "tx": "⭕️ طنین‌انداز شدن صدای جنگنده‌ها، آژیرها و هشدارها در اسرائیل\n\nبه گزارش نیویورک تایمز در اسرائیل، صدای جنگنده‌ها، آژیرها و هشدارهای تلفن همراه سکوت شب را شکست."
-  },
-  {
-   "t": 1798846322.0,
-   "tx": "🔴 رهگیری شد"
-  },
-  {
-   "t": 1798846343.0,
-   "tx": "⭕️شلیک موج جدید موشک ها به سمت اسرائیل"
-  },
-  {
-   "t": 1798846421.0,
-   "tx": "🇺🇸🇧🇭❌🇮🇷 — منبع محلی به تبز: دقایقی پیش موشک‌های ارتش آمریکا از بحرین به سمت ایران پرتاب شد."
-  },
   {
    "t": 1798846481.0,
    "tx": "🇺🇸🇮🇱❌🇮🇶 — چند حمله هوایی علیه مواضعی در جنوب عراق، احتمالاً علیه پایگاه‌های حشدالشعبی و مقاومت اسلامی در عراق انجام شد."
@@ -2065,6 +2051,22 @@
   {
    "t": 1798851756.0,
    "tx": "🇮🇷❌🇺🇸 — گزارش منابع محلی به تبز حاکی از پرتاب موشک‌های بالستیک در دقایق گذشته از:\n\n- قم [۲]\n- کندن [۲]\n- بیدگنه [۱]"
+  },
+  {
+   "t": 1798851944.0,
+   "tx": "‼️‼️ قطع مسیر تبریز ـ ارومیه به دلیل حمله هوایی\n\n💢رئیس پلیس راه آذربایجان شرقی اعلام کرد: بر اثر حمله هوایی دشمن آمریکایی ـ صهیونیستی، مسیر تبریز ـ ارومیه از پل شهید کلانتری قطع شده است."
+  },
+  {
+   "t": 1798852023.0,
+   "tx": "⭕️ پیت هگست مدعی شد اطلاعات نشان‌دهنده اشتهای سیری‌ناپذیر ایران برای ترور است\n\nبه گزارش نیویورک تایمز پیت هگست اعلام کرد که اطلاعات موجود نشان‌دهنده اشتهای سیری‌ناپذیر ایران برای ترور است."
+  },
+  {
+   "t": 1798852032.0,
+   "tx": "🔴 نخست‌وزیر لبنان خواستار غلبه خرد شد\n\nبه گزارش نیویورک تایمز نخست‌وزیر لبنان خواستار حاکم شدن خرد و عقلانیت شد."
+  },
+  {
+   "t": 1798852064.0,
+   "tx": "🇮🇷🇧🇭🚨هم اکنون حملات موشکی و پهپادی به بحرین"
   }
  ],
  "signals": [
@@ -3907,6 +3909,26 @@
    "t": 1798851970.0209515,
    "s": 5,
    "p": 70
+  },
+  {
+   "t": 1798852238.3965328,
+   "s": 5,
+   "p": 70
+  },
+  {
+   "t": 1798852241.9342873,
+   "s": 4,
+   "p": 50
+  },
+  {
+   "t": 1798852245.4317322,
+   "s": 3,
+   "p": 40
+  },
+  {
+   "t": 1798852248.9924364,
+   "s": 5,
+   "p": 80
   }
  ],
  "risk": {
