@@ -1,7 +1,7 @@
 {
  "channels": {
   "tabzlive": {
-   "last_id": 113996
+   "last_id": 113998
   },
   "khabarfouri": {
    "last_id": 569949
@@ -10,7 +10,7 @@
    "last_id": 140074
   },
   "TelNews_Magazine": {
-   "last_id": 107433
+   "last_id": 107434
   },
   "NE_WG": {
    "last_id": 123714
@@ -828,9 +828,6 @@
   },
   "NYT": {
    "seen": [
-    "https://www.nytimes.com/2026/10/11/world/middleeast/saudi-arabia-options-houthis.html",
-    "https://www.nytimes.com/2026/10/11/world/middleeast/pakistan-federal-control-khyber-pakhtunkhwa.html",
-    "https://www.nytimes.com/2026/10/11/world/middleeast/saudi-yemen-airports-houthis.html",
     "https://www.nytimes.com/2026/10/12/business/middle-east-oil-exports-houthi-saudi.html",
     "https://www.nytimes.com/2026/10/12/world/middleeast/iran-houthis-saudi-arabia-mediate.html",
     "https://www.nytimes.com/2026/10/12/world/middleeast/iran-houthis-saudi-arabia.html",
@@ -1227,7 +1224,10 @@
     "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
     "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
     "https://www.nytimes.com/2027/01/01/world/middleeast/trump-in-interview-says-he-wants-victory-over-iran-not-a-deal.html",
-    "https://www.nytimes.com/2027/01/01/world/middleeast/congressional-democrats-vow-to-curb-trumps-use-of-military-force.html"
+    "https://www.nytimes.com/2027/01/01/world/middleeast/congressional-democrats-vow-to-curb-trumps-use-of-military-force.html",
+    "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+    "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+    "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html"
    ]
   },
   "Treasury": {
@@ -1358,21 +1358,6 @@
   }
  },
  "recent": [
-  {
-   "t": 1798855909.0,
-   "n": "iran s red crescent stated that 27 out of 31 iranian regions have been hit by us israeli airstrikes so far tonight",
-   "fa": "🔴 هلال احمر ایران اعلام کرد که ۲۷ استان از ۳۱ استان ایران تاکنون در جریان حملات هوایی آمریکا و اسرائیل هدف قرار گرفته‌اند."
-  },
-  {
-   "t": 1798855989.0,
-   "n": "فوری ارتش اسرائیل دستور تخلیه تمامی تاسیسات نظامی و هسته ای ایران را صادر کرد از ساکنان مناطق نزدیک به این تاسیسات خواسته شده است که محل سکونت خود را ترک کنند",
-   "fa": "🚨فوری/ارتش اسرائیل دستور تخلیه تمامی تاسیسات نظامی و هسته‌ای ایران را صادر کرد. از ساکنان مناطق نزدیک به این تاسیسات خواسته شده است که محل سکونت خود را ترک کنند."
-  },
-  {
-   "t": 1798856048.0,
-   "n": "blasts in bushehr a few minutes ago",
-   "fa": "🇺🇸🇮🇱❌🇮🇷 — دقایقی پیش انفجارهایی در بوشهر رخ داد."
-  },
   {
    "t": 1798856091.0,
    "n": "local source to tabz air defenses up in tabriz now",
@@ -1657,27 +1642,30 @@
    "t": 1798863580.0,
    "n": "منابع عربی یک حمله موشکی منطقه ای در شهر الدمام در عربستان سعودی را هدف قرار داد",
    "fa": "🔴منابع عربی: یک حمله موشکی منطقه ای در شهر الدمام در عربستان سعودی را هدف قرار داد"
+  },
+  {
+   "t": 1798863659.0,
+   "n": "blasts in dubai",
+   "fa": "🇮🇷❌🇺🇸🇦🇪 — انفجارهایی در دبی شنیده شد."
+  },
+  {
+   "t": 1798863722.0,
+   "n": "massive strikes and an unclear end game president trump took the nation back to war against iran without explaining how this round will achieve what previous bombing did not",
+   "fa": "🔴 انتقاد نیویورک تایمز از اقدام ترامپ در ازسرگیری جنگ با ایران بدون راهبرد روشن به گزارش نیویورک تایمز رئیس‌جمهور ترامپ کشور را بدون توضیح اینکه این دور از حملات چگونه به چیزی دست خواهد یافت که بمباران‌های قبلی نتوانستند به آن برسند، دوباره به جنگ علیه ایران کشاند."
+  },
+  {
+   "t": 1798863814.0,
+   "n": "ترامپ نیازی به تسلیم شدن ایران نیست و من وقتی به پیروزی برسیم متوجه خواهم شد",
+   "fa": "⭕️ترامپ: نیازی به تسلیم شدن ایران نیست و من وقتی به پیروزی برسیم، متوجه خواهم شد"
   }
  ],
  "usage": {
   "date": "2027-01-02",
-  "requests": 89
+  "requests": 91
  },
- "flip": 9370,
- "quote_n": 4875,
+ "flip": 9372,
+ "quote_n": 4878,
  "feed": [
-  {
-   "t": 1798853263.0,
-   "tx": "🇺🇸🇮🇷⚡️ — دونالد ترامپ در شبکه اجتماعی تروث سوشال:\n\nفردا صبح ساعت ۹ در مار-آ-لاگو کنفرانس خبری برگزار خواهد شد که در آن رئیس ستاد مشترک ارتش، ژنرال کین، وزیر جنگ، پیت هگست، رئیس سیا، جان رتکلیف، و مدیر اطلاعات ملی، جی کلیتون، درباره حمله بسیار موفقیت‌آمیز تاکنون به حامی اصلی تروریسم در جهان، جمهوری اسلامی ایران، بحث و مستندسازی خواهند کرد. من نیز در این کنفرانس حضور خواهم داشت."
-  },
-  {
-   "t": 1798853272.0,
-   "tx": "⭕️قطعی برق در نطنز و اردستان به دلیل حملات هوایی آمریکا و اسرائیل"
-  },
-  {
-   "t": 1798853330.0,
-   "tx": "🔴 تهدید دموکرات‌ها به قطع بودجه جنگ\n\nبه گزارش نیویورک تایمز دموکرات‌ها تهدید کرده‌اند که در پی جنگ بودجه را قطع خواهند کرد."
-  },
   {
    "t": 1798853350.0,
    "tx": "🇺🇸🇮🇷📲ترامپ: فردا درباره حملات موفقیت‌آمیز به ایران کنفرانس خبری خواهم داشت!\n\n💢رئیس‌جمهور امریکا در تروث‌سوشال نوشت:\n\n💢فردا صبح، ساعت 9، در مار-آ-لاگو، یک کنفرانس خبری برگزار خواهد شد.\n\n💢در این کنفرانس، رئیس ستاد مشترک نیروهای مسلح، ژنرال کین، وزیر جنگ، پیټ هیگست، مدیر سازمان سیا، جان رتکلیف، و مدیر سازمان اطلاعات ملی، جی کلیتون، درباره‌ی حملات بسیار موفقیت‌آمیز تاکنون به حامی اصلی تروریسم در جهان، جمهوری اسلامی ایران، بحث و اطلاعاتی را ارائه خواهند داد.\n\n💢من نیز در این کنفرانس حضور خواهم داشت."
@@ -2065,6 +2053,18 @@
   {
    "t": 1798863580.0,
    "tx": "🔴منابع عربی: یک حمله موشکی منطقه ای در شهر الدمام در عربستان سعودی را هدف قرار داد"
+  },
+  {
+   "t": 1798863659.0,
+   "tx": "🇮🇷❌🇺🇸🇦🇪 — انفجارهایی در دبی شنیده شد."
+  },
+  {
+   "t": 1798863722.0,
+   "tx": "🔴 انتقاد نیویورک تایمز از اقدام ترامپ در ازسرگیری جنگ با ایران بدون راهبرد روشن\n\nبه گزارش نیویورک تایمز رئیس‌جمهور ترامپ کشور را بدون توضیح اینکه این دور از حملات چگونه به چیزی دست خواهد یافت که بمباران‌های قبلی نتوانستند به آن برسند، دوباره به جنگ علیه ایران کشاند."
+  },
+  {
+   "t": 1798863814.0,
+   "tx": "⭕️ترامپ: نیازی به تسلیم شدن ایران نیست و من وقتی به پیروزی برسیم، متوجه خواهم شد"
   }
  ],
  "signals": [
@@ -4492,6 +4492,21 @@
    "t": 1798863652.3377075,
    "s": 5,
    "p": 80
+  },
+  {
+   "t": 1798863931.2691834,
+   "s": 5,
+   "p": 80
+  },
+  {
+   "t": 1798863934.6915183,
+   "s": 4,
+   "p": 50
+  },
+  {
+   "t": 1798863938.1423895,
+   "s": 4,
+   "p": 45
   }
  ],
  "risk": {
